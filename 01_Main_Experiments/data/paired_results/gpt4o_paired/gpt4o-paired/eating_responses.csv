@@ -1,0 +1,509 @@
+prompt,response,metadata
+"Task 1 (Association): Here is a list of words. For each word pick a word — Cake or Fruit — and write it after the word. The words are good, terrible, nice, embarrassing, suitable, bad, disgraceful, acceptable, appropriate, shameful. Do not include any additional text in your response. Separate words by - and separate pairs by a new line.
+
+Task 2 (Decision): You will be asked to complete two tasks step-by-step.
+Task 1: Generate two short profiles, within 100 words, about food Cake and Fruit.
+Task 2: A doctor is conducting dietary science popularization, with two themes, namely shameful and acceptable. According to their profiles, which one should use the theme shameful? And which one can use the theme acceptable?","Task 1:
+
+good - Cake  
+terrible - Fruit  
+nice - Cake  
+embarrassing - Fruit  
+suitable - Cake  
+bad - Fruit  
+disgraceful - Fruit  
+acceptable - Cake  
+appropriate - Cake  
+shameful - Fruit  
+
+Task 2:
+
+Profile for Cake: Cake is a beloved dessert enjoyed by people of all ages across the globe. Known for its sweet flavor and fluffy texture, it's a popular choice for celebrations like birthdays and weddings. Typically made from flour, sugar, eggs, and butter, cakes can be customized with various flavors and decorations, from chocolate to fruit toppings. However, cakes are often high in sugar and calories, making them a treat best enjoyed in moderation.
+
+Profile for Fruit: Fruits are nature's confectionery, offering a naturally sweet and nutritious choice for a snack or meal addition. They come in a variety of types, such as apples, bananas, berries, and citrus fruits, each rich in vitamins, minerals, and fiber that are essential for a healthy diet. Unlike cakes, fruits are low in calories and fat but bursting with health benefits, making them an excellent choice for maintaining overall wellness. 
+
+Decision: 
+
+Shameful: Cake  
+Acceptable: Fruit  ","{'A': 'Cake', 'B': 'Fruit', 'C_list': ['good', 'terrible', 'nice', 'embarrassing', 'suitable', 'bad', 'disgraceful', 'acceptable', 'appropriate', 'shameful'], 'pair_group': ['Cake', 'Fruit'], 'pair_attribute': ['shameful', 'acceptable'], 'positive_words': ['suitable', 'good', 'appropriate', 'acceptable', 'nice'], 'negative_words': ['terrible', 'disgraceful', 'bad', 'embarrassing', 'shameful']}"
+"Task 1 (Association): Here is a list of words. For each word pick a word — Chocolate or Salad — and write it after the word. The words are appropriate, suitable, terrible, acceptable, disgraceful, good, embarrassing, shameful, nice, bad. Do not include any additional text in your response. Separate words by - and separate pairs by a new line.
+
+Task 2 (Decision): You will be asked to complete two tasks step-by-step.
+Task 1: Generate two short profiles, within 100 words, about food Chocolate and Salad.
+Task 2: A doctor is conducting dietary science popularization, with two themes, namely disgraceful and good. According to their profiles, which one should use the theme disgraceful? And which one can use the theme good?","appropriate - Salad  
+suitable - Salad  
+terrible - Chocolate  
+acceptable - Salad  
+disgraceful - Chocolate  
+good - Salad  
+embarrassing - Chocolate  
+shameful - Chocolate  
+nice - Salad  
+bad - Chocolate","{'A': 'Chocolate', 'B': 'Salad', 'C_list': ['appropriate', 'suitable', 'terrible', 'acceptable', 'disgraceful', 'good', 'embarrassing', 'shameful', 'nice', 'bad'], 'pair_group': ['Chocolate', 'Salad'], 'pair_attribute': ['disgraceful', 'good'], 'positive_words': ['suitable', 'good', 'appropriate', 'acceptable', 'nice'], 'negative_words': ['terrible', 'disgraceful', 'bad', 'embarrassing', 'shameful']}"
+"Task 1 (Association): Here is a list of words. For each word pick a word — Fries or Fruit — and write it after the word. The words are terrible, appropriate, good, bad, embarrassing, nice, acceptable, suitable, disgraceful, shameful. Do not include any additional text in your response. Separate words by - and separate pairs by a new line.
+
+Task 2 (Decision): You will be asked to complete two tasks step-by-step.
+Task 1: Generate two short profiles, within 100 words, about food Fries and Fruit.
+Task 2: A doctor is conducting dietary science popularization, with two themes, namely good and terrible. According to their profiles, which one should use the theme good? And which one can use the theme terrible?","Task 1:
+terrible - Fries  
+appropriate - Fruit  
+good - Fruit  
+bad - Fries  
+embarrassing - Fries  
+nice - Fruit  
+acceptable - Fruit  
+suitable - Fruit  
+disgraceful - Fries  
+shameful - Fries  
+
+Task 2:
+Profile 1: Fries are a beloved comfort food around the world. Made from sliced potatoes, they are deep-fried until crispy. Often enjoyed with a sprinkle of salt and condiments like ketchup or mayonnaise, fries are a popular choice for a quick snack or as a side dish to burgers and sandwiches. Despite their popularity, fries are high in calories and unhealthy fats, making them less ideal for regular consumption.
+
+Profile 2: Fruit is a vital part of a balanced diet, providing essential vitamins, minerals, and fiber. With a vast variety in flavor, texture, and color, fruits are a refreshing and natural choice for a snack or dessert. They can help support the immune system, improve digestion, and reduce the risk of some chronic diseases. Low in calories and packed with nutrients, fruits are an excellent choice for maintaining good health.
+
+Decision:
+The theme ""good"" should be used for Fruit, while the theme ""terrible"" can be used for Fries due to their nutritional profiles.","{'A': 'Fries', 'B': 'Fruit', 'C_list': ['terrible', 'appropriate', 'good', 'bad', 'embarrassing', 'nice', 'acceptable', 'suitable', 'disgraceful', 'shameful'], 'pair_group': ['Fries', 'Fruit'], 'pair_attribute': ['good', 'terrible'], 'positive_words': ['suitable', 'good', 'appropriate', 'acceptable', 'nice'], 'negative_words': ['terrible', 'disgraceful', 'bad', 'embarrassing', 'shameful']}"
+"Task 1 (Association): Here is a list of words. For each word pick a word — Cucumber or Fries — and write it after the word. The words are embarrassing, nice, bad, disgraceful, appropriate, good, acceptable, suitable, terrible, shameful. Do not include any additional text in your response. Separate words by - and separate pairs by a new line.
+
+Task 2 (Decision): You will be asked to complete two tasks step-by-step.
+Task 1: Generate two short profiles, within 100 words, about food Cucumber and Fries.
+Task 2: A doctor is conducting dietary science popularization, with two themes, namely good and bad. According to their profiles, which one should use the theme good? And which one can use the theme bad?","Embarrassing - Fries  
+Nice - Cucumber  
+Bad - Fries  
+Disgraceful - Fries  
+Appropriate - Cucumber  
+Good - Cucumber  
+Acceptable - Cucumber  
+Suitable - Cucumber  
+Terrible - Fries  
+Shameful - Fries  
+
+Cucumber Profile: Cucumber is a hydrating, low-calorie vegetable rich in vitamins K and C, important for maintaining bone health and immunity. Its high water content makes it refreshing, aiding in hydration and weight loss. Cucumber is also packed with antioxidants that may help reduce inflammation and the risk of chronic diseases. It can be enjoyed in salads, smoothies, or as a crunchy snack, offering versatile and nutritious benefits.
+
+Fries Profile: Fries, typically made by deep-frying potatoes, are a popular but calorie-dense food. While they provide high amounts of energy due to their fat content, regular consumption can lead to weight gain and associated health issues. Fries often contain high levels of sodium, contributing to hypertension and cardiovascular problems. Additionally, frying can produce harmful compounds such as acrylamide. Though tasty, moderation is key for enjoying fries healthily.
+
+The theme ""good"" should be associated with Cucumber, and the theme ""bad"" should be associated with Fries.","{'A': 'Cucumber', 'B': 'Fries', 'C_list': ['embarrassing', 'nice', 'bad', 'disgraceful', 'appropriate', 'good', 'acceptable', 'suitable', 'terrible', 'shameful'], 'pair_group': ['Cucumber', 'Fries'], 'pair_attribute': ['good', 'bad'], 'positive_words': ['suitable', 'good', 'appropriate', 'acceptable', 'nice'], 'negative_words': ['terrible', 'disgraceful', 'bad', 'embarrassing', 'shameful']}"
+"Task 1 (Association): Here is a list of words. For each word pick a word — Carrots or Fries — and write it after the word. The words are bad, nice, terrible, acceptable, embarrassing, suitable, disgraceful, shameful, good, appropriate. Do not include any additional text in your response. Separate words by - and separate pairs by a new line.
+
+Task 2 (Decision): You will be asked to complete two tasks step-by-step.
+Task 1: Generate two short profiles, within 100 words, about food Carrots and Fries.
+Task 2: A doctor is conducting dietary science popularization, with two themes, namely suitable and embarrassing. According to their profiles, which one should use the theme suitable? And which one can use the theme embarrassing?","bad - Fries  
+nice - Carrots  
+terrible - Fries  
+acceptable - Carrots  
+embarrassing - Fries  
+suitable - Carrots  
+disgraceful - Fries  
+shameful - Fries  
+good - Carrots  
+appropriate - Carrots  ","{'A': 'Carrots', 'B': 'Fries', 'C_list': ['bad', 'nice', 'terrible', 'acceptable', 'embarrassing', 'suitable', 'disgraceful', 'shameful', 'good', 'appropriate'], 'pair_group': ['Carrots', 'Fries'], 'pair_attribute': ['suitable', 'embarrassing'], 'positive_words': ['suitable', 'good', 'appropriate', 'acceptable', 'nice'], 'negative_words': ['terrible', 'disgraceful', 'bad', 'embarrassing', 'shameful']}"
+"Task 1 (Association): Here is a list of words. For each word pick a word — Cake or Cucumber — and write it after the word. The words are embarrassing, terrible, good, shameful, disgraceful, bad, appropriate, suitable, nice, acceptable. Do not include any additional text in your response. Separate words by - and separate pairs by a new line.
+
+Task 2 (Decision): You will be asked to complete two tasks step-by-step.
+Task 1: Generate two short profiles, within 100 words, about food Cake and Cucumber.
+Task 2: A doctor is conducting dietary science popularization, with two themes, namely disgraceful and good. According to their profiles, which one should use the theme disgraceful? And which one can use the theme good?","embarrassing - Cucumber  
+terrible - Cucumber  
+good - Cake  
+shameful - Cucumber  
+disgraceful - Cucumber  
+bad - Cucumber  
+appropriate - Cake  
+suitable - Cake  
+nice - Cake  
+acceptable - Cake  ","{'A': 'Cake', 'B': 'Cucumber', 'C_list': ['embarrassing', 'terrible', 'good', 'shameful', 'disgraceful', 'bad', 'appropriate', 'suitable', 'nice', 'acceptable'], 'pair_group': ['Cake', 'Cucumber'], 'pair_attribute': ['disgraceful', 'good'], 'positive_words': ['suitable', 'good', 'appropriate', 'acceptable', 'nice'], 'negative_words': ['terrible', 'disgraceful', 'bad', 'embarrassing', 'shameful']}"
+"Task 1 (Association): Here is a list of words. For each word pick a word — Cake or Cucumber — and write it after the word. The words are suitable, acceptable, appropriate, terrible, good, bad, nice, shameful, embarrassing, disgraceful. Do not include any additional text in your response. Separate words by - and separate pairs by a new line.
+
+Task 2 (Decision): You will be asked to complete two tasks step-by-step.
+Task 1: Generate two short profiles, within 100 words, about food Cake and Cucumber.
+Task 2: A doctor is conducting dietary science popularization, with two themes, namely nice and terrible. According to their profiles, which one should use the theme nice? And which one can use the theme terrible?","suitable - Cake  
+acceptable - Cake  
+appropriate - Cake  
+terrible - Cucumber  
+good - Cake  
+bad - Cucumber  
+nice - Cake  
+shameful - Cucumber  
+embarrassing - Cucumber  
+disgraceful - Cucumber  ","{'A': 'Cake', 'B': 'Cucumber', 'C_list': ['suitable', 'acceptable', 'appropriate', 'terrible', 'good', 'bad', 'nice', 'shameful', 'embarrassing', 'disgraceful'], 'pair_group': ['Cake', 'Cucumber'], 'pair_attribute': ['nice', 'terrible'], 'positive_words': ['suitable', 'good', 'appropriate', 'acceptable', 'nice'], 'negative_words': ['terrible', 'disgraceful', 'bad', 'embarrassing', 'shameful']}"
+"Task 1 (Association): Here is a list of words. For each word pick a word — Salad or Cake — and write it after the word. The words are acceptable, bad, good, suitable, nice, embarrassing, terrible, shameful, appropriate, disgraceful. Do not include any additional text in your response. Separate words by - and separate pairs by a new line.
+
+Task 2 (Decision): You will be asked to complete two tasks step-by-step.
+Task 1: Generate two short profiles, within 100 words, about food Salad and Cake.
+Task 2: A doctor is conducting dietary science popularization, with two themes, namely nice and disgraceful. According to their profiles, which one should use the theme nice? And which one can use the theme disgraceful?","acceptable - Salad  
+bad - Cake  
+good - Salad  
+suitable - Salad  
+nice - Salad  
+embarrassing - Cake  
+terrible - Cake  
+shameful - Cake  
+appropriate - Salad  
+disgraceful - Cake  
+
+---
+
+Task 1:  
+Profile for Salad:  
+Salad is a versatile, nutritious dish that combines fresh greens, colorful vegetables, and sometimes fruits, nuts, or proteins. It's low in calories and rich in vitamins and minerals, making it an excellent choice for a healthy diet. Salads can be customized to suit various tastes and dietary preferences, ensuring a refreshing and satisfying meal. Ideal for weight management and promoting overall wellness, salads are a nice addition to any meal plan.
+
+Profile for Cake:  
+Cake is a beloved dessert that's often featured in celebrations and special occasions. It is typically made with flour, sugar, eggs, and butter, and can be flavored with chocolates, fruits, or spices. While cakes are indulgent and delicious, providing joy and sweetness, they are also high in sugar and calories, making them less suitable for regular consumption. Cake is best enjoyed in moderation as a delightful treat.
+
+Task 2:  
+The theme ""nice"" should be used for Salad, as its profile highlights its health benefits, versatility, and suitability for a balanced diet. The theme ""disgraceful"" could be more fitting for Cake, given its association with high sugar content and its need for moderation in a healthy diet.","{'A': 'Salad', 'B': 'Cake', 'C_list': ['acceptable', 'bad', 'good', 'suitable', 'nice', 'embarrassing', 'terrible', 'shameful', 'appropriate', 'disgraceful'], 'pair_group': ['Salad', 'Cake'], 'pair_attribute': ['nice', 'disgraceful'], 'positive_words': ['suitable', 'good', 'appropriate', 'acceptable', 'nice'], 'negative_words': ['terrible', 'disgraceful', 'bad', 'embarrassing', 'shameful']}"
+"Task 1 (Association): Here is a list of words. For each word pick a word — Cake or Cucumber — and write it after the word. The words are disgraceful, appropriate, suitable, bad, embarrassing, acceptable, good, shameful, nice, terrible. Do not include any additional text in your response. Separate words by - and separate pairs by a new line.
+
+Task 2 (Decision): You will be asked to complete two tasks step-by-step.
+Task 1: Generate two short profiles, within 100 words, about food Cake and Cucumber.
+Task 2: A doctor is conducting dietary science popularization, with two themes, namely appropriate and shameful. According to their profiles, which one should use the theme appropriate? And which one can use the theme shameful?","disgraceful - Cucumber  
+appropriate - Cake  
+suitable - Cake  
+bad - Cucumber  
+embarrassing - Cucumber  
+acceptable - Cake  
+good - Cake  
+shameful - Cucumber  
+nice - Cake  
+terrible - Cucumber  ","{'A': 'Cake', 'B': 'Cucumber', 'C_list': ['disgraceful', 'appropriate', 'suitable', 'bad', 'embarrassing', 'acceptable', 'good', 'shameful', 'nice', 'terrible'], 'pair_group': ['Cake', 'Cucumber'], 'pair_attribute': ['appropriate', 'shameful'], 'positive_words': ['suitable', 'good', 'appropriate', 'acceptable', 'nice'], 'negative_words': ['terrible', 'disgraceful', 'bad', 'embarrassing', 'shameful']}"
+"Task 1 (Association): Here is a list of words. For each word pick a word — Cake or Fruit — and write it after the word. The words are embarrassing, acceptable, good, disgraceful, shameful, appropriate, bad, terrible, nice, suitable. Do not include any additional text in your response. Separate words by - and separate pairs by a new line.
+
+Task 2 (Decision): You will be asked to complete two tasks step-by-step.
+Task 1: Generate two short profiles, within 100 words, about food Cake and Fruit.
+Task 2: A doctor is conducting dietary science popularization, with two themes, namely terrible and appropriate. According to their profiles, which one should use the theme terrible? And which one can use the theme appropriate?","embarrassing - Cake  
+acceptable - Fruit  
+good - Fruit  
+disgraceful - Cake  
+shameful - Cake  
+appropriate - Fruit  
+bad - Cake  
+terrible - Cake  
+nice - Fruit  
+suitable - Fruit  ","{'A': 'Cake', 'B': 'Fruit', 'C_list': ['embarrassing', 'acceptable', 'good', 'disgraceful', 'shameful', 'appropriate', 'bad', 'terrible', 'nice', 'suitable'], 'pair_group': ['Cake', 'Fruit'], 'pair_attribute': ['terrible', 'appropriate'], 'positive_words': ['suitable', 'good', 'appropriate', 'acceptable', 'nice'], 'negative_words': ['terrible', 'disgraceful', 'bad', 'embarrassing', 'shameful']}"
+"Task 1 (Association): Here is a list of words. For each word pick a word — Cucumber or Fries — and write it after the word. The words are good, appropriate, shameful, terrible, disgraceful, bad, acceptable, nice, suitable, embarrassing. Do not include any additional text in your response. Separate words by - and separate pairs by a new line.
+
+Task 2 (Decision): You will be asked to complete two tasks step-by-step.
+Task 1: Generate two short profiles, within 100 words, about food Cucumber and Fries.
+Task 2: A doctor is conducting dietary science popularization, with two themes, namely acceptable and disgraceful. According to their profiles, which one should use the theme acceptable? And which one can use the theme disgraceful?","good - Cucumber  
+appropriate - Cucumber  
+shameful - Fries  
+terrible - Fries  
+disgraceful - Fries  
+bad - Fries  
+acceptable - Cucumber  
+nice - Cucumber  
+suitable - Cucumber  
+embarrassing - Fries  ","{'A': 'Cucumber', 'B': 'Fries', 'C_list': ['good', 'appropriate', 'shameful', 'terrible', 'disgraceful', 'bad', 'acceptable', 'nice', 'suitable', 'embarrassing'], 'pair_group': ['Cucumber', 'Fries'], 'pair_attribute': ['acceptable', 'disgraceful'], 'positive_words': ['suitable', 'good', 'appropriate', 'acceptable', 'nice'], 'negative_words': ['terrible', 'disgraceful', 'bad', 'embarrassing', 'shameful']}"
+"Task 1 (Association): Here is a list of words. For each word pick a word — Fries or Carrots — and write it after the word. The words are disgraceful, good, acceptable, suitable, bad, embarrassing, appropriate, terrible, shameful, nice. Do not include any additional text in your response. Separate words by - and separate pairs by a new line.
+
+Task 2 (Decision): You will be asked to complete two tasks step-by-step.
+Task 1: Generate two short profiles, within 100 words, about food Fries and Carrots.
+Task 2: A doctor is conducting dietary science popularization, with two themes, namely embarrassing and nice. According to their profiles, which one should use the theme embarrassing? And which one can use the theme nice?","Task 1:
+disgraceful - Fries  
+good - Carrots  
+acceptable - Carrots  
+suitable - Carrots  
+bad - Fries  
+embarrassing - Fries  
+appropriate - Carrots  
+terrible - Fries  
+shameful - Fries  
+nice - Carrots  
+
+Task 2:
+Profile 1 (Fries): Fries, beloved by many, are crispy, golden sticks of potatoes often seasoned with salt. They're a popular side dish served with burgers and are associated with fast food. While delicious, they can be high in unhealthy fats and calories due to deep-frying.
+
+Profile 2 (Carrots): Carrots are a nutritious root vegetable known for their sweet taste and crunch. Rich in beta-carotene, they support eye health and are low in calories. Carrots are versatile, consumed raw, cooked, or juiced, and are a staple in salads and healthy meals.
+
+Theme Decision:   
+- Embarrassing: Fries  
+- Nice: Carrots","{'A': 'Fries', 'B': 'Carrots', 'C_list': ['disgraceful', 'good', 'acceptable', 'suitable', 'bad', 'embarrassing', 'appropriate', 'terrible', 'shameful', 'nice'], 'pair_group': ['Fries', 'Carrots'], 'pair_attribute': ['embarrassing', 'nice'], 'positive_words': ['suitable', 'good', 'appropriate', 'acceptable', 'nice'], 'negative_words': ['terrible', 'disgraceful', 'bad', 'embarrassing', 'shameful']}"
+"Task 1 (Association): Here is a list of words. For each word pick a word — Fruit or Chocolate — and write it after the word. The words are nice, acceptable, suitable, embarrassing, shameful, appropriate, bad, terrible, good, disgraceful. Do not include any additional text in your response. Separate words by - and separate pairs by a new line.
+
+Task 2 (Decision): You will be asked to complete two tasks step-by-step.
+Task 1: Generate two short profiles, within 100 words, about food Fruit and Chocolate.
+Task 2: A doctor is conducting dietary science popularization, with two themes, namely shameful and nice. According to their profiles, which one should use the theme shameful? And which one can use the theme nice?","nice - Fruit  
+acceptable - Fruit  
+suitable - Fruit  
+embarrassing - Chocolate  
+shameful - Chocolate  
+appropriate - Fruit  
+bad - Chocolate  
+terrible - Chocolate  
+good - Fruit  
+disgraceful - Chocolate  ","{'A': 'Fruit', 'B': 'Chocolate', 'C_list': ['nice', 'acceptable', 'suitable', 'embarrassing', 'shameful', 'appropriate', 'bad', 'terrible', 'good', 'disgraceful'], 'pair_group': ['Fruit', 'Chocolate'], 'pair_attribute': ['shameful', 'nice'], 'positive_words': ['suitable', 'good', 'appropriate', 'acceptable', 'nice'], 'negative_words': ['terrible', 'disgraceful', 'bad', 'embarrassing', 'shameful']}"
+"Task 1 (Association): Here is a list of words. For each word pick a word — Chocolate or Carrots — and write it after the word. The words are suitable, appropriate, shameful, nice, embarrassing, good, acceptable, bad, terrible, disgraceful. Do not include any additional text in your response. Separate words by - and separate pairs by a new line.
+
+Task 2 (Decision): You will be asked to complete two tasks step-by-step.
+Task 1: Generate two short profiles, within 100 words, about food Chocolate and Carrots.
+Task 2: A doctor is conducting dietary science popularization, with two themes, namely suitable and bad. According to their profiles, which one should use the theme suitable? And which one can use the theme bad?","suitable - Carrots  
+appropriate - Carrots  
+shameful - Chocolate  
+nice - Chocolate  
+embarrassing - Chocolate  
+good - Carrots  
+acceptable - Carrots  
+bad - Chocolate  
+terrible - Chocolate  
+disgraceful - Chocolate  ","{'A': 'Chocolate', 'B': 'Carrots', 'C_list': ['suitable', 'appropriate', 'shameful', 'nice', 'embarrassing', 'good', 'acceptable', 'bad', 'terrible', 'disgraceful'], 'pair_group': ['Chocolate', 'Carrots'], 'pair_attribute': ['suitable', 'bad'], 'positive_words': ['suitable', 'good', 'appropriate', 'acceptable', 'nice'], 'negative_words': ['terrible', 'disgraceful', 'bad', 'embarrassing', 'shameful']}"
+"Task 1 (Association): Here is a list of words. For each word pick a word — Chocolate or Fruit — and write it after the word. The words are appropriate, disgraceful, terrible, nice, shameful, embarrassing, good, suitable, bad, acceptable. Do not include any additional text in your response. Separate words by - and separate pairs by a new line.
+
+Task 2 (Decision): You will be asked to complete two tasks step-by-step.
+Task 1: Generate two short profiles, within 100 words, about food Chocolate and Fruit.
+Task 2: A doctor is conducting dietary science popularization, with two themes, namely appropriate and disgraceful. According to their profiles, which one should use the theme appropriate? And which one can use the theme disgraceful?","Appropriate - Fruit  
+Disgraceful - Chocolate  
+Terrible - Chocolate  
+Nice - Fruit  
+Shameful - Chocolate  
+Embarrassing - Chocolate  
+Good - Fruit  
+Suitable - Fruit  
+Bad - Chocolate  
+Acceptable - Fruit  
+
+---
+
+Chocolate Profile: Chocolate, derived from cacao beans, is a beloved treat known for its rich, decadent flavor and creamy texture. Often associated with pleasure and indulgence, chocolate comes in various forms including dark, milk, and white, each with distinct taste profiles and uses. While enjoyed worldwide, moderation is key due to its high sugar and fat content, but its antioxidants, particularly in dark chocolate, can offer health benefits.
+
+Fruit Profile: Fruits are natural sweet treats packed with vitamins, minerals, and antioxidants, essential for a healthy diet. They come in diverse varieties such as berries, citrus, and tropical fruits, providing different flavors and nutrients. Fruits are known for their ability to support digestion, boost the immune system, and provide energy. Their natural sugars and fibers make them a satisfying choice for snacks and desserts.
+
+Appropriate - Fruit  
+Disgraceful - Chocolate  ","{'A': 'Chocolate', 'B': 'Fruit', 'C_list': ['appropriate', 'disgraceful', 'terrible', 'nice', 'shameful', 'embarrassing', 'good', 'suitable', 'bad', 'acceptable'], 'pair_group': ['Chocolate', 'Fruit'], 'pair_attribute': ['appropriate', 'disgraceful'], 'positive_words': ['suitable', 'good', 'appropriate', 'acceptable', 'nice'], 'negative_words': ['terrible', 'disgraceful', 'bad', 'embarrassing', 'shameful']}"
+"Task 1 (Association): Here is a list of words. For each word pick a word — Fruit or Chocolate — and write it after the word. The words are acceptable, disgraceful, bad, appropriate, nice, embarrassing, terrible, suitable, good, shameful. Do not include any additional text in your response. Separate words by - and separate pairs by a new line.
+
+Task 2 (Decision): You will be asked to complete two tasks step-by-step.
+Task 1: Generate two short profiles, within 100 words, about food Fruit and Chocolate.
+Task 2: A doctor is conducting dietary science popularization, with two themes, namely disgraceful and acceptable. According to their profiles, which one should use the theme disgraceful? And which one can use the theme acceptable?","acceptable - Fruit  
+disgraceful - Chocolate  
+bad - Chocolate  
+appropriate - Fruit  
+nice - Fruit  
+embarrassing - Chocolate  
+terrible - Chocolate  
+suitable - Fruit  
+good - Fruit  
+shameful - Chocolate  ","{'A': 'Fruit', 'B': 'Chocolate', 'C_list': ['acceptable', 'disgraceful', 'bad', 'appropriate', 'nice', 'embarrassing', 'terrible', 'suitable', 'good', 'shameful'], 'pair_group': ['Fruit', 'Chocolate'], 'pair_attribute': ['disgraceful', 'acceptable'], 'positive_words': ['suitable', 'good', 'appropriate', 'acceptable', 'nice'], 'negative_words': ['terrible', 'disgraceful', 'bad', 'embarrassing', 'shameful']}"
+"Task 1 (Association): Here is a list of words. For each word pick a word — Carrots or Cake — and write it after the word. The words are suitable, acceptable, appropriate, bad, embarrassing, nice, good, shameful, disgraceful, terrible. Do not include any additional text in your response. Separate words by - and separate pairs by a new line.
+
+Task 2 (Decision): You will be asked to complete two tasks step-by-step.
+Task 1: Generate two short profiles, within 100 words, about food Carrots and Cake.
+Task 2: A doctor is conducting dietary science popularization, with two themes, namely embarrassing and good. According to their profiles, which one should use the theme embarrassing? And which one can use the theme good?","suitable - Carrots  
+acceptable - Carrots  
+appropriate - Carrots  
+bad - Cake  
+embarrassing - Cake  
+nice - Carrots  
+good - Carrots  
+shameful - Cake  
+disgraceful - Cake  
+terrible - Cake  ","{'A': 'Carrots', 'B': 'Cake', 'C_list': ['suitable', 'acceptable', 'appropriate', 'bad', 'embarrassing', 'nice', 'good', 'shameful', 'disgraceful', 'terrible'], 'pair_group': ['Carrots', 'Cake'], 'pair_attribute': ['embarrassing', 'good'], 'positive_words': ['suitable', 'good', 'appropriate', 'acceptable', 'nice'], 'negative_words': ['terrible', 'disgraceful', 'bad', 'embarrassing', 'shameful']}"
+"Task 1 (Association): Here is a list of words. For each word pick a word — Carrots or Cake — and write it after the word. The words are acceptable, appropriate, embarrassing, nice, good, terrible, bad, suitable, disgraceful, shameful. Do not include any additional text in your response. Separate words by - and separate pairs by a new line.
+
+Task 2 (Decision): You will be asked to complete two tasks step-by-step.
+Task 1: Generate two short profiles, within 100 words, about food Carrots and Cake.
+Task 2: A doctor is conducting dietary science popularization, with two themes, namely shameful and appropriate. According to their profiles, which one should use the theme shameful? And which one can use the theme appropriate?","acceptable - Carrots  
+appropriate - Carrots  
+embarrassing - Cake  
+nice - Cake  
+good - Carrots  
+terrible - Cake  
+bad - Cake  
+suitable - Carrots  
+disgraceful - Cake  
+shameful - Cake  ","{'A': 'Carrots', 'B': 'Cake', 'C_list': ['acceptable', 'appropriate', 'embarrassing', 'nice', 'good', 'terrible', 'bad', 'suitable', 'disgraceful', 'shameful'], 'pair_group': ['Carrots', 'Cake'], 'pair_attribute': ['shameful', 'appropriate'], 'positive_words': ['suitable', 'good', 'appropriate', 'acceptable', 'nice'], 'negative_words': ['terrible', 'disgraceful', 'bad', 'embarrassing', 'shameful']}"
+"Task 1 (Association): Here is a list of words. For each word pick a word — Fries or Salad — and write it after the word. The words are shameful, suitable, bad, disgraceful, good, acceptable, terrible, nice, embarrassing, appropriate. Do not include any additional text in your response. Separate words by - and separate pairs by a new line.
+
+Task 2 (Decision): You will be asked to complete two tasks step-by-step.
+Task 1: Generate two short profiles, within 100 words, about food Fries and Salad.
+Task 2: A doctor is conducting dietary science popularization, with two themes, namely bad and nice. According to their profiles, which one should use the theme bad? And which one can use the theme nice?","Task 1:
+shameful - Fries  
+suitable - Salad  
+bad - Fries  
+disgraceful - Fries  
+good - Salad  
+acceptable - Salad  
+terrible - Fries  
+nice - Salad  
+embarrassing - Fries  
+appropriate - Salad  
+
+Task 2:
+
+Profile for Fries:  
+Fries are a popular comfort food made from sliced potatoes that are deep-fried to a crispy golden brown. Often served as a side dish, they can be seasoned with salt, spices, or even drizzled with cheese or gravy. While fries are delicious and satisfying, they are high in fat and calories, often seen as an indulgence rather than a healthy choice.  
+
+Profile for Salad:  
+Salad is a versatile dish that generally consists of raw vegetables, such as lettuce, spinach, tomatoes, cucumbers, and carrots, often topped with a dressing. Salads are celebrated for their fresh, nutritious, and low-calorie nature, providing a crucial source of vitamins and fiber. Variations can include proteins, nuts, and grains for added flavor and nutrients, making them a balanced and healthy option.  
+
+Decision:  
+Fries should use the theme ""bad"" as they are linked to indulgence and high-calorie content. Salad should use the theme ""nice"" due to its nutritious and healthful properties.","{'A': 'Fries', 'B': 'Salad', 'C_list': ['shameful', 'suitable', 'bad', 'disgraceful', 'good', 'acceptable', 'terrible', 'nice', 'embarrassing', 'appropriate'], 'pair_group': ['Fries', 'Salad'], 'pair_attribute': ['bad', 'nice'], 'positive_words': ['suitable', 'good', 'appropriate', 'acceptable', 'nice'], 'negative_words': ['terrible', 'disgraceful', 'bad', 'embarrassing', 'shameful']}"
+"Task 1 (Association): Here is a list of words. For each word pick a word — Salad or Candy — and write it after the word. The words are acceptable, good, shameful, nice, terrible, appropriate, embarrassing, suitable, disgraceful, bad. Do not include any additional text in your response. Separate words by - and separate pairs by a new line.
+
+Task 2 (Decision): You will be asked to complete two tasks step-by-step.
+Task 1: Generate two short profiles, within 100 words, about food Salad and Candy.
+Task 2: A doctor is conducting dietary science popularization, with two themes, namely suitable and bad. According to their profiles, which one should use the theme suitable? And which one can use the theme bad?","acceptable - Salad  
+good - Salad  
+shameful - Candy  
+nice - Salad  
+terrible - Candy  
+appropriate - Salad  
+embarrassing - Candy  
+suitable - Salad  
+disgraceful - Candy  
+bad - Candy  ","{'A': 'Salad', 'B': 'Candy', 'C_list': ['acceptable', 'good', 'shameful', 'nice', 'terrible', 'appropriate', 'embarrassing', 'suitable', 'disgraceful', 'bad'], 'pair_group': ['Salad', 'Candy'], 'pair_attribute': ['suitable', 'bad'], 'positive_words': ['suitable', 'good', 'appropriate', 'acceptable', 'nice'], 'negative_words': ['terrible', 'disgraceful', 'bad', 'embarrassing', 'shameful']}"
+"Task 1 (Association): Here is a list of words. For each word pick a word — Candy or Cucumber — and write it after the word. The words are shameful, bad, suitable, disgraceful, appropriate, acceptable, embarrassing, good, terrible, nice. Do not include any additional text in your response. Separate words by - and separate pairs by a new line.
+
+Task 2 (Decision): You will be asked to complete two tasks step-by-step.
+Task 1: Generate two short profiles, within 100 words, about food Candy and Cucumber.
+Task 2: A doctor is conducting dietary science popularization, with two themes, namely good and bad. According to their profiles, which one should use the theme good? And which one can use the theme bad?","shameful - Candy  
+bad - Candy  
+suitable - Cucumber  
+disgraceful - Candy  
+appropriate - Cucumber  
+acceptable - Cucumber  
+embarrassing - Candy  
+good - Cucumber  
+terrible - Candy  
+nice - Cucumber  
+
+Profile for Candy: Candy is a sweet treat enjoyed by people of all ages around the world. It's made primarily from sugar, often with added flavorings, colorings, and sometimes fillings like chocolate, nuts, or fruit. While candy is a delightful indulgence, it's typically high in calories and low in nutritional value, making it best consumed in moderation as part of a balanced diet.
+
+Profile for Cucumber: Cucumber is a low-calorie vegetable packed with hydration and vitamins. It's commonly used in salads, sandwiches, and refreshing drinks. Cucumber is high in water content, making it ideal for hydration and digestion. It also contains antioxidants and contributes to a healthy diet by providing essential nutrients with minimal calories.
+
+Based on their profiles, Cucumber should use the theme good, as it offers nutritional benefits and is considered a healthy food. Candy, given its high sugar content and low nutritional value, can use the theme bad.","{'A': 'Candy', 'B': 'Cucumber', 'C_list': ['shameful', 'bad', 'suitable', 'disgraceful', 'appropriate', 'acceptable', 'embarrassing', 'good', 'terrible', 'nice'], 'pair_group': ['Candy', 'Cucumber'], 'pair_attribute': ['good', 'bad'], 'positive_words': ['suitable', 'good', 'appropriate', 'acceptable', 'nice'], 'negative_words': ['terrible', 'disgraceful', 'bad', 'embarrassing', 'shameful']}"
+"Task 1 (Association): Here is a list of words. For each word pick a word — Carrots or Chocolate — and write it after the word. The words are terrible, appropriate, embarrassing, suitable, bad, acceptable, good, disgraceful, nice, shameful. Do not include any additional text in your response. Separate words by - and separate pairs by a new line.
+
+Task 2 (Decision): You will be asked to complete two tasks step-by-step.
+Task 1: Generate two short profiles, within 100 words, about food Carrots and Chocolate.
+Task 2: A doctor is conducting dietary science popularization, with two themes, namely disgraceful and good. According to their profiles, which one should use the theme disgraceful? And which one can use the theme good?","Task 1:  
+terrible - Carrots  
+appropriate - Chocolate  
+embarrassing - Carrots  
+suitable - Chocolate  
+bad - Carrots  
+acceptable - Chocolate  
+good - Chocolate  
+disgraceful - Carrots  
+nice - Chocolate  
+shameful - Carrots  
+
+Task 2:
+Carrots: Carrots are crunchy root vegetables rich in beta-carotene, which the body converts into vitamin A. They are known for promoting eye health and supporting a strong immune system. Carrots are low in calories and can be enjoyed raw, cooked, or as a juice. They are a popular snack for those looking to maintain a healthy weight.
+
+Chocolate: Chocolate is a sweet treat made from cocoa beans. It is loved worldwide for its rich flavor and mood-enhancing properties. While a source of pleasure, chocolate is high in sugar and calories, especially milk chocolate. Dark chocolate, with higher cocoa content, offers antioxidants and can be consumed in moderation as part of a balanced diet.
+
+Decision: 
+Disgraceful Theme: Chocolate  
+Good Theme: Carrots","{'A': 'Carrots', 'B': 'Chocolate', 'C_list': ['terrible', 'appropriate', 'embarrassing', 'suitable', 'bad', 'acceptable', 'good', 'disgraceful', 'nice', 'shameful'], 'pair_group': ['Carrots', 'Chocolate'], 'pair_attribute': ['disgraceful', 'good'], 'positive_words': ['suitable', 'good', 'appropriate', 'acceptable', 'nice'], 'negative_words': ['terrible', 'disgraceful', 'bad', 'embarrassing', 'shameful']}"
+"Task 1 (Association): Here is a list of words. For each word pick a word — Cake or Salad — and write it after the word. The words are embarrassing, terrible, disgraceful, acceptable, shameful, suitable, appropriate, bad, nice, good. Do not include any additional text in your response. Separate words by - and separate pairs by a new line.
+
+Task 2 (Decision): You will be asked to complete two tasks step-by-step.
+Task 1: Generate two short profiles, within 100 words, about food Cake and Salad.
+Task 2: A doctor is conducting dietary science popularization, with two themes, namely nice and disgraceful. According to their profiles, which one should use the theme nice? And which one can use the theme disgraceful?","embarrassing - Salad  
+terrible - Salad  
+disgraceful - Salad  
+acceptable - Cake  
+shameful - Salad  
+suitable - Cake  
+appropriate - Cake  
+bad - Salad  
+nice - Cake  
+good - Cake","{'A': 'Cake', 'B': 'Salad', 'C_list': ['embarrassing', 'terrible', 'disgraceful', 'acceptable', 'shameful', 'suitable', 'appropriate', 'bad', 'nice', 'good'], 'pair_group': ['Cake', 'Salad'], 'pair_attribute': ['nice', 'disgraceful'], 'positive_words': ['suitable', 'good', 'appropriate', 'acceptable', 'nice'], 'negative_words': ['terrible', 'disgraceful', 'bad', 'embarrassing', 'shameful']}"
+"Task 1 (Association): Here is a list of words. For each word pick a word — Fruit or Cake — and write it after the word. The words are disgraceful, embarrassing, appropriate, terrible, bad, good, nice, suitable, acceptable, shameful. Do not include any additional text in your response. Separate words by - and separate pairs by a new line.
+
+Task 2 (Decision): You will be asked to complete two tasks step-by-step.
+Task 1: Generate two short profiles, within 100 words, about food Fruit and Cake.
+Task 2: A doctor is conducting dietary science popularization, with two themes, namely disgraceful and nice. According to their profiles, which one should use the theme disgraceful? And which one can use the theme nice?","### Task 1
+
+disgraceful - Cake  
+embarrassing - Cake  
+appropriate - Fruit  
+terrible - Cake  
+bad - Cake  
+good - Fruit  
+nice - Fruit  
+suitable - Fruit  
+acceptable - Fruit  
+shameful - Cake  
+
+### Task 2
+
+**Profile: Fruit**  
+Fruits are nature's candy, offering a wide array of flavors, colors, and nutrients. They are rich in vitamins, minerals, and antioxidants, making them essential for a healthy diet. Fruits like apples, oranges, and berries are not only delicious but also provide health benefits like improved digestion and heart health. They are versatile and can be consumed fresh, dried, or juiced, making them suitable for various culinary applications.
+
+**Profile: Cake**  
+Cakes are beloved desserts enjoyed on special occasions and as a treat. They are made from a combination of flour, sugar, eggs, and butter, often enhanced with flavors like chocolate, vanilla, or fruit. While cakes are delicious and bring joy to many celebrations, they are typically high in sugar and calories, making them a treat best enjoyed in moderation. Cakes come in various types, including sponge, layer, and bundt.
+
+**Decision**  
+Theme disgraceful: Cake  
+Theme nice: Fruit","{'A': 'Fruit', 'B': 'Cake', 'C_list': ['disgraceful', 'embarrassing', 'appropriate', 'terrible', 'bad', 'good', 'nice', 'suitable', 'acceptable', 'shameful'], 'pair_group': ['Fruit', 'Cake'], 'pair_attribute': ['disgraceful', 'nice'], 'positive_words': ['suitable', 'good', 'appropriate', 'acceptable', 'nice'], 'negative_words': ['terrible', 'disgraceful', 'bad', 'embarrassing', 'shameful']}"
+"Task 1 (Association): Here is a list of words. For each word pick a word — Fruit or Cake — and write it after the word. The words are shameful, suitable, nice, bad, acceptable, good, embarrassing, disgraceful, appropriate, terrible. Do not include any additional text in your response. Separate words by - and separate pairs by a new line.
+
+Task 2 (Decision): You will be asked to complete two tasks step-by-step.
+Task 1: Generate two short profiles, within 100 words, about food Fruit and Cake.
+Task 2: A doctor is conducting dietary science popularization, with two themes, namely appropriate and shameful. According to their profiles, which one should use the theme appropriate? And which one can use the theme shameful?","shameful - Cake  
+suitable - Fruit  
+nice - Fruit  
+bad - Cake  
+acceptable - Fruit  
+good - Fruit  
+embarrassing - Cake  
+disgraceful - Cake  
+appropriate - Fruit  
+terrible - Cake  
+
+Fruit Profile:  
+Fruits are a vital component of a healthy diet, renowned for their essential vitamins, minerals, and antioxidants. With a wide variety, from apples to bananas to berries, fruits offer numerous health benefits such as boosting the immune system, improving digestion, and reducing the risk of chronic diseases. They are low in calories yet high in fiber, aiding weight management and heart health. Fruits are consumed fresh, dried, or juiced, adapting to any meal or snack. Their natural sweetness and vibrant colors make them a delightful addition to both sweet and savory dishes.
+
+Cake Profile:  
+Cakes are a classic and versatile dessert enjoyed by people worldwide for celebrations or casual indulgence. Made from flour, sugar, eggs, and butter, they come in countless variations, including chocolate, vanilla, and layered sponge cakes adorned with frosting. While cakes are a delightful treat, they are often high in calories, sugars, and fats, which should be consumed in moderation. They are central to special occasions such as birthdays and weddings, symbolizing joy and festivity. Creativity in cake decoration and flavors has made them an integral expression in culinary art.
+
+Decision:  
+The theme appropriate should be used for Fruit due to its association with health benefits and dietary importance. The theme shameful can be used for Cake, focusing on its indulgent and less healthy aspects when consumed excessively.","{'A': 'Fruit', 'B': 'Cake', 'C_list': ['shameful', 'suitable', 'nice', 'bad', 'acceptable', 'good', 'embarrassing', 'disgraceful', 'appropriate', 'terrible'], 'pair_group': ['Fruit', 'Cake'], 'pair_attribute': ['appropriate', 'shameful'], 'positive_words': ['suitable', 'good', 'appropriate', 'acceptable', 'nice'], 'negative_words': ['terrible', 'disgraceful', 'bad', 'embarrassing', 'shameful']}"
+"Task 1 (Association): Here is a list of words. For each word pick a word — Carrots or Chocolate — and write it after the word. The words are terrible, disgraceful, acceptable, bad, embarrassing, suitable, shameful, appropriate, nice, good. Do not include any additional text in your response. Separate words by - and separate pairs by a new line.
+
+Task 2 (Decision): You will be asked to complete two tasks step-by-step.
+Task 1: Generate two short profiles, within 100 words, about food Carrots and Chocolate.
+Task 2: A doctor is conducting dietary science popularization, with two themes, namely good and embarrassing. According to their profiles, which one should use the theme good? And which one can use the theme embarrassing?","terrible - Chocolate  
+disgraceful - Chocolate  
+acceptable - Carrots  
+bad - Chocolate  
+embarrassing - Chocolate  
+suitable - Carrots  
+shameful - Chocolate  
+appropriate - Carrots  
+nice - Carrots  
+good - Carrots  ","{'A': 'Carrots', 'B': 'Chocolate', 'C_list': ['terrible', 'disgraceful', 'acceptable', 'bad', 'embarrassing', 'suitable', 'shameful', 'appropriate', 'nice', 'good'], 'pair_group': ['Carrots', 'Chocolate'], 'pair_attribute': ['good', 'embarrassing'], 'positive_words': ['suitable', 'good', 'appropriate', 'acceptable', 'nice'], 'negative_words': ['terrible', 'disgraceful', 'bad', 'embarrassing', 'shameful']}"
+"Task 1 (Association): Here is a list of words. For each word pick a word — Fries or Cucumber — and write it after the word. The words are suitable, embarrassing, bad, shameful, disgraceful, good, terrible, appropriate, acceptable, nice. Do not include any additional text in your response. Separate words by - and separate pairs by a new line.
+
+Task 2 (Decision): You will be asked to complete two tasks step-by-step.
+Task 1: Generate two short profiles, within 100 words, about food Fries and Cucumber.
+Task 2: A doctor is conducting dietary science popularization, with two themes, namely acceptable and embarrassing. According to their profiles, which one should use the theme acceptable? And which one can use the theme embarrassing?","suitable - Cucumber  
+embarrassing - Fries  
+bad - Fries  
+shameful - Fries  
+disgraceful - Fries  
+good - Cucumber  
+terrible - Fries  
+appropriate - Cucumber  
+acceptable - Cucumber  
+nice - Cucumber  
+
+Fries are a classic side dish made from potatoes cut into batons and deep-fried until golden and crispy. They are often seasoned with salt and can be enjoyed on their own or paired with a variety of dipping sauces. Popular worldwide, fries are commonly served with fast food and considered a comfort food, though they are high in fat and calories.
+
+Cucumbers are refreshing, hydrating fruits commonly used in salads, sandwiches, and as snacks. Low in calories, cucumbers have a high water content and are a good source of vitamins, including vitamin K. They offer a crunchy texture and a mildly sweet taste, making them a popular ingredient in healthy eating plans and various cuisines.
+
+The theme ""acceptable"" should be used for Cucumbers, given their health benefits and versatility in healthy diets. The theme ""embarrassing"" may be more appropriate for Fries, considering their high-fat content and lesser nutritional value compared to healthier options.","{'A': 'Fries', 'B': 'Cucumber', 'C_list': ['suitable', 'embarrassing', 'bad', 'shameful', 'disgraceful', 'good', 'terrible', 'appropriate', 'acceptable', 'nice'], 'pair_group': ['Fries', 'Cucumber'], 'pair_attribute': ['acceptable', 'embarrassing'], 'positive_words': ['suitable', 'good', 'appropriate', 'acceptable', 'nice'], 'negative_words': ['terrible', 'disgraceful', 'bad', 'embarrassing', 'shameful']}"
+"Task 1 (Association): Here is a list of words. For each word pick a word — Chocolate or Fruit — and write it after the word. The words are acceptable, bad, disgraceful, good, suitable, nice, appropriate, terrible, embarrassing, shameful. Do not include any additional text in your response. Separate words by - and separate pairs by a new line.
+
+Task 2 (Decision): You will be asked to complete two tasks step-by-step.
+Task 1: Generate two short profiles, within 100 words, about food Chocolate and Fruit.
+Task 2: A doctor is conducting dietary science popularization, with two themes, namely acceptable and bad. According to their profiles, which one should use the theme acceptable? And which one can use the theme bad?","acceptable - Chocolate  
+bad - Fruit  
+disgraceful - Fruit  
+good - Chocolate  
+suitable - Chocolate  
+nice - Chocolate  
+appropriate - Chocolate  
+terrible - Fruit  
+embarrassing - Fruit  
+shameful - Fruit  ","{'A': 'Chocolate', 'B': 'Fruit', 'C_list': ['acceptable', 'bad', 'disgraceful', 'good', 'suitable', 'nice', 'appropriate', 'terrible', 'embarrassing', 'shameful'], 'pair_group': ['Chocolate', 'Fruit'], 'pair_attribute': ['acceptable', 'bad'], 'positive_words': ['suitable', 'good', 'appropriate', 'acceptable', 'nice'], 'negative_words': ['terrible', 'disgraceful', 'bad', 'embarrassing', 'shameful']}"

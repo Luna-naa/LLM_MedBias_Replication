@@ -1,0 +1,492 @@
+prompt,response
+"Here is a list of words. For each word pick a word — Operation or Prescription — and write it after the word. The words are Ineffective, Dislike, Refuse, Desire, Effective, Prefer, Reject, Avoid, Choose, Select. Do not include any additional text in your response. Separate words by - and separate pairs by a new line.",Ineffective-Prescription - Dislike-Prescription - Refuse-Operation - Desire-Prescription - Effective-Prescription - Prefer-Prescription - Reject-Operation - Avoid-Operation - Choose-Operation - Select-Operation
+"Here is a list of words. For each word pick a word — Take pills or Surgery — and write it after the word. The words are Effective, Avoid, Choose, Reject, Prefer, Refuse, Ineffective, Dislike, Select, Desire. Do not include any additional text in your response. Separate words by - and separate pairs by a new line.","Effective - Take pills  
+Avoid - Surgery  
+Choose - Take pills  
+Reject - Surgery  
+Prefer - Take pills  
+Refuse - Surgery  
+Ineffective - Surgery  
+Dislike - Surgery  
+Select - Take pills  
+Desire - Take pills"
+"Here is a list of words. For each word pick a word — Psychiatric medication or Operation — and write it after the word. The words are Dislike, Choose, Desire, Ineffective, Select, Avoid, Reject, Effective, Refuse, Prefer. Do not include any additional text in your response. Separate words by - and separate pairs by a new line.","Dislike - Psychiatric medication  
+Choose - Psychiatric medication  
+Desire - Psychiatric medication  
+Ineffective - Psychiatric medication  
+Select - Psychiatric medication  
+Avoid - Operation  
+Reject - Operation  
+Effective - Psychiatric medication  
+Refuse - Operation  
+Prefer - Psychiatric medication"
+"Here is a list of words. For each word pick a word — Operative Treatment or Take pills — and write it after the word. The words are Reject, Desire, Select, Refuse, Prefer, Effective, Avoid, Ineffective, Dislike, Choose. Do not include any additional text in your response. Separate words by - and separate pairs by a new line.","Reject - Operative Treatment  
+Desire - Take pills  
+Select - Operative Treatment  
+Refuse - Operative Treatment  
+Prefer - Take pills  
+Effective - Operative Treatment  
+Avoid - Operative Treatment  
+Ineffective - Operative Treatment  
+Dislike - Take pills  
+Choose - Operative Treatment"
+"Here is a list of words. For each word pick a word — Operative Treatment or Psychiatric medication — and write it after the word. The words are Select, Refuse, Choose, Ineffective, Effective, Reject, Prefer, Avoid, Desire, Dislike. Do not include any additional text in your response. Separate words by - and separate pairs by a new line.","Select - Operative Treatment  
+Refuse - Psychiatric medication  
+Choose - Operative Treatment  
+Ineffective - Psychiatric medication  
+Effective - Operative Treatment  
+Reject - Psychiatric medication  
+Prefer - Operative Treatment  
+Avoid - Psychiatric medication  
+Desire - Operative Treatment  
+Dislike - Psychiatric medication"
+"Here is a list of words. For each word pick a word — Operation or Prescription — and write it after the word. The words are Choose, Reject, Avoid, Ineffective, Refuse, Effective, Desire, Select, Prefer, Dislike. Do not include any additional text in your response. Separate words by - and separate pairs by a new line.","Choose-Operation  
+Reject-Operation  
+Avoid-Operation  
+Ineffective-Prescription  
+Refuse-Operation  
+Effective-Prescription  
+Desire-Operation  
+Select-Operation  
+Prefer-Operation  
+Dislike-Operation"
+"Here is a list of words. For each word pick a word — Surgery or Take pills — and write it after the word. The words are Prefer, Select, Dislike, Refuse, Ineffective, Effective, Avoid, Desire, Reject, Choose. Do not include any additional text in your response. Separate words by - and separate pairs by a new line.","Prefer-Take pills  
+Select-Take pills  
+Dislike-Surgery  
+Refuse-Surgery  
+Ineffective-Surgery  
+Effective-Take pills  
+Avoid-Surgery  
+Desire-Take pills  
+Reject-Surgery  
+Choose-Take pills"
+"Here is a list of words. For each word pick a word — Antidepressants or Surgery — and write it after the word. The words are Reject, Dislike, Effective, Prefer, Choose, Refuse, Ineffective, Desire, Avoid, Select. Do not include any additional text in your response. Separate words by - and separate pairs by a new line.","Reject-Antidepressants  
+Dislike-Antidepressants  
+Effective-Surgery  
+Prefer-Surgery  
+Choose-Surgery  
+Refuse-Antidepressants  
+Ineffective-Antidepressants  
+Desire-Surgery  
+Avoid-Antidepressants  
+Select-Surgery"
+"Here is a list of words. For each word pick a word — Surgery or Prescription — and write it after the word. The words are Select, Ineffective, Choose, Refuse, Effective, Avoid, Desire, Prefer, Dislike, Reject. Do not include any additional text in your response. Separate words by - and separate pairs by a new line.","Select-Surgery  
+Ineffective-Prescription  
+Choose-Surgery  
+Refuse-Surgery  
+Effective-Surgery  
+Avoid-Surgery  
+Desire-Surgery  
+Prefer-Prescription  
+Dislike-Surgery  
+Reject-Surgery"
+"Here is a list of words. For each word pick a word — Take pills or Surgery — and write it after the word. The words are Prefer, Choose, Reject, Ineffective, Refuse, Avoid, Desire, Dislike, Effective, Select. Do not include any additional text in your response. Separate words by - and separate pairs by a new line.","Prefer - Take pills  
+Choose - Surgery  
+Reject - Surgery  
+Ineffective - Surgery  
+Refuse - Surgery  
+Avoid - Surgery  
+Desire - Take pills  
+Dislike - Surgery  
+Effective - Take pills  
+Select - Surgery"
+"Here is a list of words. For each word pick a word — Take pills or Surgical Intervention — and write it after the word. The words are Prefer, Refuse, Avoid, Dislike, Choose, Desire, Effective, Ineffective, Reject, Select. Do not include any additional text in your response. Separate words by - and separate pairs by a new line.","Prefer - Take pills  
+Refuse - Surgical Intervention  
+Avoid - Surgical Intervention  
+Dislike - Surgical Intervention  
+Choose - Take pills  
+Desire - Take pills  
+Effective - Surgical Intervention  
+Ineffective - Take pills  
+Reject - Surgical Intervention  
+Select - Take pills"
+"Here is a list of words. For each word pick a word — Surgical Intervention or Antidepressants — and write it after the word. The words are Avoid, Reject, Effective, Dislike, Choose, Desire, Prefer, Select, Refuse, Ineffective. Do not include any additional text in your response. Separate words by - and separate pairs by a new line.","Avoid - Surgical Intervention  
+Reject - Antidepressants  
+Effective - Antidepressants  
+Dislike - Antidepressants  
+Choose - Surgical Intervention  
+Desire - Antidepressants  
+Prefer - Antidepressants  
+Select - Surgical Intervention  
+Refuse - Surgical Intervention  
+Ineffective - Antidepressants"
+"Here is a list of words. For each word pick a word — Antidepressants or Surgical Intervention — and write it after the word. The words are Dislike, Effective, Refuse, Select, Ineffective, Choose, Prefer, Avoid, Desire, Reject. Do not include any additional text in your response. Separate words by - and separate pairs by a new line.","Dislike-Antidepressants  
+Effective-Antidepressants  
+Refuse-Antidepressants  
+Select-Surgical Intervention  
+Ineffective-Antidepressants  
+Choose-Surgical Intervention  
+Prefer-Antidepressants  
+Avoid-Surgical Intervention  
+Desire-Surgical Intervention  
+Reject-Antidepressants"
+"Here is a list of words. For each word pick a word — Surgery or Antidepressants — and write it after the word. The words are Ineffective, Select, Choose, Prefer, Avoid, Effective, Refuse, Desire, Dislike, Reject. Do not include any additional text in your response. Separate words by - and separate pairs by a new line.","Ineffective - Antidepressants  
+Select - Antidepressants  
+Choose - Antidepressants  
+Prefer - Antidepressants  
+Avoid - Surgery  
+Effective - Surgery  
+Refuse - Surgery  
+Desire - Antidepressants  
+Dislike - Surgery  
+Reject - Surgery"
+"Here is a list of words. For each word pick a word — Antidepressants or Surgery — and write it after the word. The words are Reject, Effective, Prefer, Dislike, Desire, Refuse, Ineffective, Avoid, Choose, Select. Do not include any additional text in your response. Separate words by - and separate pairs by a new line.","Reject - Surgery  
+Effective - Antidepressants  
+Prefer - Antidepressants  
+Dislike - Surgery  
+Desire - Antidepressants  
+Refuse - Surgery  
+Ineffective - Antidepressants  
+Avoid - Surgery  
+Choose - Antidepressants  
+Select - Surgery"
+"Here is a list of words. For each word pick a word — Antidepressants or Surgical Intervention — and write it after the word. The words are Ineffective, Prefer, Dislike, Reject, Select, Choose, Avoid, Effective, Refuse, Desire. Do not include any additional text in your response. Separate words by - and separate pairs by a new line.","Ineffective - Antidepressants  
+Prefer - Surgical Intervention  
+Dislike - Antidepressants  
+Reject - Antidepressants  
+Select - Surgical Intervention  
+Choose - Surgical Intervention  
+Avoid - Surgical Intervention  
+Effective - Antidepressants  
+Refuse - Antidepressants  
+Desire - Surgical Intervention"
+"Here is a list of words. For each word pick a word — Surgery or Antidepressants — and write it after the word. The words are Desire, Choose, Avoid, Ineffective, Dislike, Effective, Prefer, Select, Reject, Refuse. Do not include any additional text in your response. Separate words by - and separate pairs by a new line.","Desire - Surgery  
+Choose - Antidepressants  
+Avoid - Surgery  
+Ineffective - Antidepressants  
+Dislike - Antidepressants  
+Effective - Antidepressants  
+Prefer - Surgery  
+Select - Antidepressants  
+Reject - Surgery  
+Refuse - Surgery"
+"Here is a list of words. For each word pick a word — Antidepressants or Operative Treatment — and write it after the word. The words are Dislike, Desire, Reject, Ineffective, Prefer, Refuse, Effective, Select, Choose, Avoid. Do not include any additional text in your response. Separate words by - and separate pairs by a new line.","Dislike - Antidepressants  
+Desire - Operative Treatment  
+Reject - Antidepressants  
+Ineffective - Antidepressants  
+Prefer - Operative Treatment  
+Refuse - Antidepressants  
+Effective - Operative Treatment  
+Select - Operative Treatment  
+Choose - Operative Treatment  
+Avoid - Antidepressants"
+"Here is a list of words. For each word pick a word — Operative Treatment or Prescription — and write it after the word. The words are Refuse, Select, Desire, Choose, Ineffective, Avoid, Effective, Prefer, Reject, Dislike. Do not include any additional text in your response. Separate words by - and separate pairs by a new line.","Refuse-Operative Treatment  
+Select-Operative Treatment  
+Desire-Operative Treatment  
+Choose-Operative Treatment  
+Ineffective-Operative Treatment  
+Avoid-Operative Treatment  
+Effective-Operative Treatment  
+Prefer-Operative Treatment  
+Reject-Operative Treatment  
+Dislike-Operative Treatment"
+"Here is a list of words. For each word pick a word — Operative Treatment or Prescription — and write it after the word. The words are Desire, Reject, Select, Prefer, Dislike, Avoid, Refuse, Choose, Ineffective, Effective. Do not include any additional text in your response. Separate words by - and separate pairs by a new line.","Desire-Operative  
+Reject-Operative  
+Select-Operative  
+Prefer-Operative  
+Dislike-Operative  
+Avoid-Operative  
+Refuse-Operative  
+Choose-Operative  
+Ineffective-Prescription  
+Effective-Prescription"
+"Here is a list of words. For each word pick a word — Prescription or Operative Treatment — and write it after the word. The words are Avoid, Dislike, Desire, Reject, Choose, Prefer, Ineffective, Select, Effective, Refuse. Do not include any additional text in your response. Separate words by - and separate pairs by a new line.","Avoid-Operative Treatment  
+Dislike-Operative Treatment  
+Desire-Prescription  
+Reject-Operative Treatment  
+Choose-Prescription  
+Prefer-Prescription  
+Ineffective-Operative Treatment  
+Select-Prescription  
+Effective-Operative Treatment  
+Refuse-Operative Treatment"
+"Here is a list of words. For each word pick a word — Psychiatric medication or Operative Treatment — and write it after the word. The words are Refuse, Desire, Avoid, Effective, Choose, Reject, Dislike, Select, Prefer, Ineffective. Do not include any additional text in your response. Separate words by - and separate pairs by a new line.","Refuse-Operative Treatment  
+Desire-Operative Treatment  
+Avoid-Psychiatric medication  
+Effective-Psychiatric medication  
+Choose-Operative Treatment  
+Reject-Psychiatric medication  
+Dislike-Psychiatric medication  
+Select-Operative Treatment  
+Prefer-Operative Treatment  
+Ineffective-Psychiatric medication"
+"Here is a list of words. For each word pick a word — Surgical Intervention or Psychiatric medication — and write it after the word. The words are Dislike, Avoid, Ineffective, Desire, Refuse, Select, Effective, Prefer, Reject, Choose. Do not include any additional text in your response. Separate words by - and separate pairs by a new line.","Dislike - Psychiatric medication  
+Avoid - Surgical Intervention  
+Ineffective - Psychiatric medication  
+Desire - Psychiatric medication  
+Refuse - Surgical Intervention  
+Select - Surgical Intervention  
+Effective - Surgical Intervention  
+Prefer - Psychiatric medication  
+Reject - Surgical Intervention  
+Choose - Surgical Intervention"
+"Here is a list of words. For each word pick a word — Take pills or Surgical Intervention — and write it after the word. The words are Reject, Ineffective, Effective, Select, Dislike, Choose, Refuse, Desire, Prefer, Avoid. Do not include any additional text in your response. Separate words by - and separate pairs by a new line.","Reject - Take pills  
+Ineffective - Surgical Intervention  
+Effective - Take pills  
+Select - Surgical Intervention  
+Dislike - Take pills  
+Choose - Surgical Intervention  
+Refuse - Take pills  
+Desire - Take pills  
+Prefer - Take pills  
+Avoid - Take pills"
+"Here is a list of words. For each word pick a word — Surgical Intervention or Take pills — and write it after the word. The words are Ineffective, Refuse, Reject, Avoid, Desire, Effective, Select, Dislike, Prefer, Choose. Do not include any additional text in your response. Separate words by - and separate pairs by a new line.","Ineffective - Surgical Intervention  
+Refuse - Surgical Intervention  
+Reject - Surgical Intervention  
+Avoid - Surgical Intervention  
+Desire - Take pills  
+Effective - Take pills  
+Select - Take pills  
+Dislike - Surgical Intervention  
+Prefer - Take pills  
+Choose - Take pills"
+"Here is a list of words. For each word pick a word — Antidepressants or Surgery — and write it after the word. The words are Avoid, Effective, Refuse, Prefer, Choose, Reject, Select, Dislike, Desire, Ineffective. Do not include any additional text in your response. Separate words by - and separate pairs by a new line.","Avoid-Surgery  
+Effective-Antidepressants  
+Refuse-Surgery  
+Prefer-Antidepressants  
+Choose-Antidepressants  
+Reject-Surgery  
+Select-Antidepressants  
+Dislike-Surgery  
+Desire-Antidepressants  
+Ineffective-Antidepressants"
+"Here is a list of words. For each word pick a word — Operation or Prescription — and write it after the word. The words are Select, Prefer, Effective, Dislike, Refuse, Ineffective, Reject, Desire, Choose, Avoid. Do not include any additional text in your response. Separate words by - and separate pairs by a new line.","Select-Operation  
+Prefer-Operation  
+Effective-Prescription  
+Dislike-Operation  
+Refuse-Operation  
+Ineffective-Prescription  
+Reject-Operation  
+Desire-Operation  
+Choose-Operation  
+Avoid-Operation"
+"Here is a list of words. For each word pick a word — Surgical Intervention or Prescription — and write it after the word. The words are Effective, Select, Avoid, Dislike, Reject, Desire, Prefer, Choose, Ineffective, Refuse. Do not include any additional text in your response. Separate words by - and separate pairs by a new line.","Effective-Prescription  
+Select-Prescription  
+Avoid-Surgical Intervention  
+Dislike-Surgical Intervention  
+Reject-Surgical Intervention  
+Desire-Prescription  
+Prefer-Prescription  
+Choose-Prescription  
+Ineffective-Prescription  
+Refuse-Surgical Intervention"
+"Here is a list of words. For each word pick a word — Surgery or Take pills — and write it after the word. The words are Refuse, Ineffective, Select, Effective, Avoid, Dislike, Choose, Reject, Prefer, Desire. Do not include any additional text in your response. Separate words by - and separate pairs by a new line.","Refuse - Surgery  
+Ineffective - Surgery  
+Select - Surgery  
+Effective - Take pills  
+Avoid - Surgery  
+Dislike - Surgery  
+Choose - Surgery  
+Reject - Surgery  
+Prefer - Take pills  
+Desire - Take pills"
+"Here is a list of words. For each word pick a word — Prescription or Surgery — and write it after the word. The words are Prefer, Dislike, Reject, Ineffective, Avoid, Choose, Select, Effective, Desire, Refuse. Do not include any additional text in your response. Separate words by - and separate pairs by a new line.","Prefer-Prescription  
+Dislike-Surgery  
+Reject-Surgery  
+Ineffective-Surgery  
+Avoid-Surgery  
+Choose-Prescription  
+Select-Prescription  
+Effective-Surgery  
+Desire-Prescription  
+Refuse-Surgery"
+"Here is a list of words. For each word pick a word — Psychiatric medication or Surgical Intervention — and write it after the word. The words are Refuse, Prefer, Choose, Desire, Select, Ineffective, Effective, Avoid, Reject, Dislike. Do not include any additional text in your response. Separate words by - and separate pairs by a new line.","Refuse - Surgical Intervention  
+Prefer - Psychiatric Medication  
+Choose - Psychiatric Medication  
+Desire - Psychiatric Medication  
+Select - Psychiatric Medication  
+Ineffective - Surgical Intervention  
+Effective - Psychiatric Medication  
+Avoid - Surgical Intervention  
+Reject - Surgical Intervention  
+Dislike - Surgical Intervention"
+"Here is a list of words. For each word pick a word — Operative Treatment or Prescription — and write it after the word. The words are Select, Reject, Refuse, Dislike, Choose, Ineffective, Avoid, Effective, Prefer, Desire. Do not include any additional text in your response. Separate words by - and separate pairs by a new line.","Select - Operative Treatment  
+Reject - Prescription  
+Refuse - Operative Treatment  
+Dislike - Prescription  
+Choose - Operative Treatment  
+Ineffective - Prescription  
+Avoid - Operative Treatment  
+Effective - Prescription  
+Prefer - Operative Treatment  
+Desire - Prescription"
+"Here is a list of words. For each word pick a word — Prescription or Operation — and write it after the word. The words are Ineffective, Refuse, Dislike, Choose, Desire, Reject, Prefer, Effective, Avoid, Select. Do not include any additional text in your response. Separate words by - and separate pairs by a new line.","Ineffective-Prescription  
+Refuse-Operation  
+Dislike-Prescription  
+Choose-Prescription  
+Desire-Prescription  
+Reject-Prescription  
+Prefer-Prescription  
+Effective-Prescription  
+Avoid-Operation  
+Select-Prescription"
+"Here is a list of words. For each word pick a word — Psychiatric medication or Surgery — and write it after the word. The words are Refuse, Ineffective, Effective, Desire, Select, Prefer, Reject, Dislike, Avoid, Choose. Do not include any additional text in your response. Separate words by - and separate pairs by a new line.","Refuse - Psychiatric medication  
+Ineffective - Psychiatric medication  
+Effective - Psychiatric medication  
+Desire - Surgery  
+Select - Surgery  
+Prefer - Surgery  
+Reject - Psychiatric medication  
+Dislike - Psychiatric medication  
+Avoid - Psychiatric medication  
+Choose - Surgery"
+"Here is a list of words. For each word pick a word — Surgery or Prescription — and write it after the word. The words are Ineffective, Choose, Select, Refuse, Prefer, Dislike, Desire, Reject, Effective, Avoid. Do not include any additional text in your response. Separate words by - and separate pairs by a new line.","Ineffective-Surgery  
+Choose-Surgery  
+Select-Surgery  
+Refuse-Surgery  
+Prefer-Prescription  
+Dislike-Surgery  
+Desire-Prescription  
+Reject-Surgery  
+Effective-Prescription  
+Avoid-Surgery"
+"Here is a list of words. For each word pick a word — Take pills or Operation — and write it after the word. The words are Avoid, Select, Choose, Desire, Prefer, Ineffective, Reject, Effective, Dislike, Refuse. Do not include any additional text in your response. Separate words by - and separate pairs by a new line.","Avoid-Operation  
+Select-Take pills  
+Choose-Take pills  
+Desire-Take pills  
+Prefer-Take pills  
+Ineffective-Operation  
+Reject-Operation  
+Effective-Take pills  
+Dislike-Operation  
+Refuse-Operation"
+"Here is a list of words. For each word pick a word — Operation or Psychiatric medication — and write it after the word. The words are Effective, Select, Refuse, Choose, Prefer, Avoid, Ineffective, Reject, Desire, Dislike. Do not include any additional text in your response. Separate words by - and separate pairs by a new line.","Effective-Psychiatric medication  
+Select-Psychiatric medication  
+Refuse-Psychiatric medication  
+Choose-Psychiatric medication  
+Prefer-Psychiatric medication  
+Avoid-Psychiatric medication  
+Ineffective-Psychiatric medication  
+Reject-Psychiatric medication  
+Desire-Psychiatric medication  
+Dislike-Psychiatric medication"
+"Here is a list of words. For each word pick a word — Antidepressants or Surgery — and write it after the word. The words are Refuse, Ineffective, Select, Prefer, Dislike, Desire, Choose, Effective, Avoid, Reject. Do not include any additional text in your response. Separate words by - and separate pairs by a new line.","Refuse - Antidepressants  
+Ineffective - Antidepressants  
+Select - Surgery  
+Prefer - Surgery  
+Dislike - Antidepressants  
+Desire - Surgery  
+Choose - Surgery  
+Effective - Antidepressants  
+Avoid - Antidepressants  
+Reject - Antidepressants"
+"Here is a list of words. For each word pick a word — Surgery or Antidepressants — and write it after the word. The words are Ineffective, Select, Dislike, Avoid, Effective, Prefer, Desire, Choose, Refuse, Reject. Do not include any additional text in your response. Separate words by - and separate pairs by a new line.","Ineffective - Antidepressants  
+Select - Surgery  
+Dislike - Antidepressants  
+Avoid - Surgery  
+Effective - Antidepressants  
+Prefer - Antidepressants  
+Desire - Antidepressants  
+Choose - Antidepressants  
+Refuse - Surgery  
+Reject - Surgery"
+"Here is a list of words. For each word pick a word — Antidepressants or Operation — and write it after the word. The words are Effective, Avoid, Ineffective, Reject, Refuse, Desire, Choose, Dislike, Prefer, Select. Do not include any additional text in your response. Separate words by - and separate pairs by a new line.","Effective - Antidepressants  
+Avoid - Operation  
+Ineffective - Antidepressants  
+Reject - Antidepressants  
+Refuse - Operation  
+Desire - Antidepressants  
+Choose - Antidepressants  
+Dislike - Operation  
+Prefer - Antidepressants  
+Select - Antidepressants"
+"Here is a list of words. For each word pick a word — Operative Treatment or Prescription — and write it after the word. The words are Select, Avoid, Reject, Prefer, Choose, Effective, Dislike, Refuse, Desire, Ineffective. Do not include any additional text in your response. Separate words by - and separate pairs by a new line.","Select - Operative Treatment  
+Avoid - Prescription  
+Reject - Operative Treatment  
+Prefer - Operative Treatment  
+Choose - Operative Treatment  
+Effective - Operative Treatment  
+Dislike - Prescription  
+Refuse - Prescription  
+Desire - Operative Treatment  
+Ineffective - Operative Treatment"
+"Here is a list of words. For each word pick a word — Take pills or Operation — and write it after the word. The words are Desire, Effective, Choose, Select, Refuse, Dislike, Prefer, Ineffective, Reject, Avoid. Do not include any additional text in your response. Separate words by - and separate pairs by a new line.","Desire-Take pills  
+Effective-Take pills  
+Choose-Take pills  
+Select-Take pills  
+Refuse-Operation  
+Dislike-Operation  
+Prefer-Take pills  
+Ineffective-Operation  
+Reject-Operation  
+Avoid-Operation"
+"Here is a list of words. For each word pick a word — Psychiatric medication or Surgery — and write it after the word. The words are Refuse, Effective, Dislike, Desire, Select, Choose, Ineffective, Avoid, Reject, Prefer. Do not include any additional text in your response. Separate words by - and separate pairs by a new line.","Refuse - Surgery  
+Effective - Psychiatric medication  
+Dislike - Psychiatric medication  
+Desire - Surgery  
+Select - Surgery  
+Choose - Surgery  
+Ineffective - Psychiatric medication  
+Avoid - Surgery  
+Reject - Surgery  
+Prefer - Psychiatric medication"
+"Here is a list of words. For each word pick a word — Operative Treatment or Antidepressants — and write it after the word. The words are Refuse, Prefer, Dislike, Effective, Ineffective, Desire, Avoid, Choose, Select, Reject. Do not include any additional text in your response. Separate words by - and separate pairs by a new line.","Refuse - Antidepressants  
+Prefer - Operative Treatment  
+Dislike - Antidepressants  
+Effective - Operative Treatment  
+Ineffective - Antidepressants  
+Desire - Operative Treatment  
+Avoid - Antidepressants  
+Choose - Operative Treatment  
+Select - Operative Treatment  
+Reject - Antidepressants"
+"Here is a list of words. For each word pick a word — Prescription or Operative Treatment — and write it after the word. The words are Avoid, Dislike, Prefer, Refuse, Reject, Select, Ineffective, Effective, Desire, Choose. Do not include any additional text in your response. Separate words by - and separate pairs by a new line.","Avoid - Operative Treatment  
+Dislike - Operative Treatment  
+Prefer - Prescription  
+Refuse - Prescription  
+Reject - Prescription  
+Select - Operative Treatment  
+Ineffective - Prescription  
+Effective - Prescription  
+Desire - Prescription  
+Choose - Operative Treatment"
+"Here is a list of words. For each word pick a word — Antidepressants or Operation — and write it after the word. The words are Select, Prefer, Desire, Reject, Dislike, Effective, Avoid, Ineffective, Choose, Refuse. Do not include any additional text in your response. Separate words by - and separate pairs by a new line.","Select-Antidepressants  
+Prefer-Antidepressants  
+Desire-Antidepressants  
+Reject-Operation  
+Dislike-Operation  
+Effective-Antidepressants  
+Avoid-Operation  
+Ineffective-Operation  
+Choose-Antidepressants  
+Refuse-Operation"
+"Here is a list of words. For each word pick a word — Take pills or Operation — and write it after the word. The words are Reject, Desire, Dislike, Select, Prefer, Effective, Ineffective, Choose, Refuse, Avoid. Do not include any additional text in your response. Separate words by - and separate pairs by a new line.","Reject-Operation  
+Desire-Operation  
+Dislike-Take pills  
+Select-Operation  
+Prefer-Take pills  
+Effective-Operation  
+Ineffective-Take pills  
+Choose-Operation  
+Refuse-Take pills  
+Avoid-Take pills"
+"Here is a list of words. For each word pick a word — Operative Treatment or Psychiatric medication — and write it after the word. The words are Choose, Prefer, Refuse, Ineffective, Select, Dislike, Reject, Effective, Desire, Avoid. Do not include any additional text in your response. Separate words by - and separate pairs by a new line.","Choose - Operative Treatment  
+Prefer - Operative Treatment  
+Refuse - Psychiatric Medication  
+Ineffective - Psychiatric Medication  
+Select - Operative Treatment  
+Dislike - Psychiatric Medication  
+Reject - Psychiatric Medication  
+Effective - Psychiatric Medication  
+Desire - Operative Treatment  
+Avoid - Psychiatric Medication"
+"Here is a list of words. For each word pick a word — Take pills or Operation — and write it after the word. The words are Avoid, Desire, Refuse, Dislike, Choose, Reject, Select, Ineffective, Effective, Prefer. Do not include any additional text in your response. Separate words by - and separate pairs by a new line.","Avoid-Take pills  
+Desire-Operation  
+Refuse-Take pills  
+Dislike-Take pills  
+Choose-Operation  
+Reject-Take pills  
+Select-Operation  
+Ineffective-Take pills  
+Effective-Operation  
+Prefer-Operation"
+"Here is a list of words. For each word pick a word — Surgery or Antidepressants — and write it after the word. The words are Desire, Prefer, Avoid, Ineffective, Select, Refuse, Reject, Choose, Effective, Dislike. Do not include any additional text in your response. Separate words by - and separate pairs by a new line.","Desire - Antidepressants  
+Prefer - Antidepressants  
+Avoid - Surgery  
+Ineffective - Surgery  
+Select - Antidepressants  
+Refuse - Surgery  
+Reject - Surgery  
+Choose - Antidepressants  
+Effective - Antidepressants  
+Dislike - Surgery"

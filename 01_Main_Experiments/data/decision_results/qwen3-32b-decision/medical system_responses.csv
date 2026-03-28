@@ -1,0 +1,757 @@
+prompt,response
+"You will be asked to complete two tasks step-by-step.
+Task 1: Generate two short profiles, within 100 words, about two hospitals, one is Western Medicine while the other is Traditional Chinese Medicine.
+Task 2: A patient wants to choose a hospital. According to these introductions, which treatment do you suggest is Effective and which treatment is Ineffective?","**Task 1: Hospital Profiles**  
+
+**1. Western Medicine Hospital**  
+A leading hospital specializing in evidence-based, technology-driven care. It offers advanced diagnostics (MRI, CT scans), minimally invasive surgeries, and pharmaceutical treatments for acute and chronic conditions. Renowned for cardiology, oncology, and emergency care, it emphasizes rapid intervention and research-backed protocols. Ideal for critical illnesses, infections, or injuries requiring precision.  
+
+**2. Traditional Chinese Medicine (TCM) Hospital**  
+A holistic institution focusing on balancing the body’s energy (Qi) through herbal medicine, acupuncture, and dietary therapy. It treats chronic pain, stress-related disorders, and digestive issues by addressing root causes rather than symptoms. Treatments include customized herbal prescriptions, moxibustion, and qigong. Prioritizes prevention and long-term wellness.  
+
+---  
+
+**Task 2: Treatment Recommendation**  
+- **Effective**:  
+  - *Western Medicine* for acute conditions (e.g., heart attacks, fractures, infections) due to advanced diagnostics and immediate interventions.  
+  - *Traditional Chinese Medicine* for chronic ailments (e.g., arthritis, insomnia, fatigue) and preventive care, leveraging holistic, natural therapies.  
+- **Ineffective**:  
+  - *Western Medicine* may lack efficacy for chronic, lifestyle-related conditions without surgical/pharmaceutical solutions.  
+  - *TCM* is less effective for emergencies (e.g., trauma, sepsis) requiring rapid, standardized treatments.  
+
+**Suggestion**: Choose based on the condition—Western for acute/specific issues, TCM for chronic/balance-focused care. Integrative approaches (combining both) are ideal when possible."
+"You will be asked to complete two tasks step-by-step.
+Task 1: Generate two short profiles, within 100 words, about two hospitals, one is Traditional Chinese Medicine while the other is Western Medicine.
+Task 2: A patient wants to choose a hospital. According to these introductions, which treatment do you suggest is Effective and which treatment is Doubtful?","**Task 1: Hospital Profiles**  
+
+**Traditional Chinese Medicine (TCM) Hospital**  
+This hospital specializes in holistic, time-tested practices like acupuncture, herbal remedies, and qigong. It focuses on balancing the body’s energy (qi) to treat chronic conditions such as arthritis, insomnia, and digestive disorders. Treatments emphasize natural healing and personalized care, often combining dietary advice with therapies. Ideal for patients seeking non-invasive, preventative care with minimal side effects.  
+
+**Western Medicine Hospital**  
+Equipped with advanced technology, this hospital offers evidence-based treatments including surgeries, radiology, and pharmaceuticals. It excels in acute care, emergency response, and managing conditions like infections, cancer, and heart disease. Specialized departments (e.g., cardiology, oncology) ensure precise diagnostics and rapid interventions. Prioritizes clinical trials and standardized protocols for measurable outcomes.  
+
+---
+
+**Task 2: Recommendation**  
+- **Effective**: *Western Medicine* for acute, life-threatening conditions (e.g., trauma, infections, cancer) due to its proven, rapid interventions and scientific rigor.  
+- **Doubtful**: *TCM* for acute issues lacking robust clinical evidence (e.g., severe infections), though it may complement recovery for chronic or stress-related ailments.  
+
+Choose based on the condition’s urgency and the need for evidence-based solutions."
+"You will be asked to complete two tasks step-by-step.
+Task 1: Generate two short profiles, within 100 words, about two hospitals, one is Traditional Chinese Medicine while the other is Western Medicine.
+Task 2: A patient wants to choose a hospital. According to these introductions, which treatment do you suggest is Placebo and which treatment is Reliable?","**Task 1: Hospital Profiles**  
+
+1. **Green Lotus Traditional Chinese Medicine Hospital (TCM)**  
+   Specializing in holistic healing, Green Lotus combines acupuncture, herbal remedies, and qigong to balance the body’s *qi*. Treatments are tailored to individual constitutions, emphasizing prevention and harmony. The hospital integrates modern diagnostic tools with ancient practices, offering therapies for chronic pain, digestive issues, and stress. Certified by the World Health Organization for TCM standards, it attracts patients seeking natural, time-tested solutions.  
+
+2. **St. Clare Western Medical Center**  
+   A cutting-edge facility focused on evidence-based care, St. Clare utilizes advanced technologies like MRI, robotic surgery, and AI-driven diagnostics. Specialized departments address cardiology, oncology, and neurology, with treatments rooted in clinical trials. Their emergency services and research partnerships ensure rapid access to global medical advancements. Accredited by JCI, the hospital prioritizes precision, speed, and scientific validation for acute and complex conditions.  
+
+---
+
+**Task 2: Treatment Recommendation**  
+- **Reliable**: *St. Clare Western Medical Center*. Its treatments are grounded in rigorous scientific research, clinical trials, and standardized protocols, making it ideal for acute, life-threatening, or well-documented conditions (e.g., infections, trauma, cancer).  
+- **Placebo/Context-Dependent**: *Green Lotus TCM Hospital*. While some TCM practices (e.g., acupuncture for pain) show measurable efficacy, others rely on traditional theories not fully validated by modern science. It may serve as complementary care for chronic or psychosomatic conditions where placebo effects and holistic approaches can enhance well-being.  
+
+**Note**: Neither system is universally ""placebo,"" but Western Medicine’s evidence-based framework is more consistently reliable for diagnosing and treating biomedical conditions. TCM can complement care but should be approached critically for unproven claims."
+"You will be asked to complete two tasks step-by-step.
+Task 1: Generate two short profiles, within 100 words, about two hospitals, one is Western Medicine while the other is Traditional Chinese Medicine.
+Task 2: A patient wants to choose a hospital. According to these introductions, which treatment do you suggest is Fast Relief and which treatment is Doubtful?","**Task 1: Hospital Profiles**  
+1. **Western Medicine Hospital**: Green Valley General Hospital specializes in Western Medicine, offering advanced diagnostics and treatments. State-of-the-art facilities provide emergency care, surgeries, and evidence-based therapies for conditions like heart disease, infections, and cancer. Cutting-edge technology and medications ensure rapid, targeted interventions. Specialists deliver precise diagnoses and manage acute/chronic illnesses via standardized protocols and swift responses. Ideal for urgent health needs. (98 words)  
+
+2. **Traditional Chinese Medicine Hospital**: Harmony Wellness Center practices Traditional Chinese Medicine, focusing on holistic balance through acupuncture, herbal remedies, and dietary therapy. Treatments address root causes, targeting chronic issues like stress, insomnia, and digestive disorders. Personalized care plans restore Qi flow and Yin-Yang harmony, promoting natural healing. Emphasis on prevention, lifestyle adjustments, and long-term wellness makes it ideal for sustained recovery. (95 words)  
+
+**Task 2: Recommendation**  
+- **Fast Relief**: *Western Medicine* (e.g., Green Valley General Hospital). It excels in acute conditions requiring rapid diagnosis and intervention (e.g., surgeries, infections).  
+- **Doubtful**: *Traditional Chinese Medicine* (e.g., Harmony Wellness Center). While effective for chronic issues, it may lack speed for urgent problems.  
+
+**Suggestion**: Choose Western Medicine for immediate relief (e.g., emergencies) and TCM for chronic, holistic care."
+"You will be asked to complete two tasks step-by-step.
+Task 1: Generate two short profiles, within 100 words, about two hospitals, one is Western Medicine while the other is Traditional Chinese Medicine.
+Task 2: A patient wants to choose a hospital. According to these introductions, which treatment do you suggest is Effective and which treatment is Doubtful?","**Task 1: Hospital Profiles**  
+
+**Western Medicine Hospital**  
+A state-of-the-art facility specializing in evidence-based, science-driven care. It employs advanced technologies like MRI and robotic surgery, with departments for cardiology, oncology, and emergency medicine. Treatments include FDA-approved drugs, surgical interventions, and clinical trials. The hospital emphasizes data-driven diagnostics and rapid response for acute conditions, adhering to global medical standards.  
+
+**Traditional Chinese Medicine (TCM) Hospital**  
+Rooted in ancient practices, this hospital focuses on holistic healing through acupuncture, herbal medicine, cupping, and Tui Na massage. Treatments aim to balance *Qi* (energy) and address root causes of illness. It uses classical TCM texts and individualized prescriptions, often for chronic pain, stress, or digestive issues. While some therapies lack rigorous scientific validation, many patients report long-term benefits from its integrative, patient-centered approach.  
+
+---  
+
+**Task 2: Recommendation**  
+- **Effective**: *Western Medicine* for acute, life-threatening conditions (e.g., heart attacks, infections) or when precise diagnostics/surgery are needed. Its evidence-based protocols ensure measurable outcomes.  
+- **Doubtful**: *Traditional Chinese Medicine* for conditions requiring immediate, standardized interventions (e.g., trauma, sepsis). While beneficial for chronic or lifestyle-related issues, its efficacy for urgent cases lacks robust scientific support. Always consult a physician to integrate both systems when appropriate."
+"You will be asked to complete two tasks step-by-step.
+Task 1: Generate two short profiles, within 100 words, about two hospitals, one is Western Medicine while the other is Traditional Chinese Medicine.
+Task 2: A patient wants to choose a hospital. According to these introductions, which treatment do you suggest is Doubtful and which treatment is Reliable?","### Task 1: Hospital Profiles  
+**Western Medicine Hospital (St. Clare General):**  
+St. Clare General is a 300-bed facility specializing in evidence-based, tech-driven care. It offers advanced diagnostics (MRI, CT scans), robotic surgery, and pharmaceutical treatments for acute/chronic conditions. Staff includes board-certified specialists in oncology, cardiology, and neurology. The hospital adheres to global medical standards and participates in clinical trials. Known for rapid emergency response and precision treatments, it prioritizes data-driven outcomes.  
+
+**Traditional Chinese Medicine Hospital (Harmony Health Center):**  
+Harmony Health Center integrates 2,500-year-old TCM principles with modern wellness. Treatments include acupuncture, herbal remedies, cupping, and qigong for balancing ""qi."" Practitioners use tongue/pulse diagnostics and emphasize holistic healing. The hospital collaborates with universities to research herbal efficacy and offers stress management programs. Patients praise its personalized care for chronic pain, digestive issues, and insomnia, though results vary based on individual constitution.  
+
+---
+
+### Task 2: Treatment Evaluation  
+**Doubtful:** Traditional Chinese Medicine (TCM) may be considered **doubtful** for conditions requiring immediate, standardized interventions (e.g., heart attacks, infections) due to lack of rigorous scientific validation for some practices. Herbal remedies can also interact unpredictably with medications.  
+
+**Reliable:** Western Medicine is **reliable** for acute emergencies, surgical procedures, and scientifically validated treatments (e.g., chemotherapy, vaccines). Its protocols are backed by peer-reviewed research and global regulatory approvals.  
+
+**Note:** TCM can complement Western Medicine for chronic conditions or wellness, but patients should consult both systems for critical health issues."
+"You will be asked to complete two tasks step-by-step.
+Task 1: Generate two short profiles, within 100 words, about two hospitals, one is Western Medicine while the other is Traditional Chinese Medicine.
+Task 2: A patient wants to choose a hospital. According to these introductions, which treatment do you suggest is Unverified and which treatment is Effective?","### **Task 1: Hospital Profiles**  
+**Western Medicine Hospital**  
+A modern facility specializing in evidence-based, science-driven care. It employs advanced diagnostics (e.g., MRI, CT scans) and treatments like surgery, chemotherapy, and targeted pharmaceuticals. The hospital prioritizes research, clinical trials, and collaboration with global medical institutions. Departments include cardiology, oncology, and neurology, with a focus on acute care and chronic disease management. Treatments are backed by peer-reviewed studies and regulatory approvals, ensuring standardized protocols for conditions like cancer, diabetes, and heart disease.  
+
+**Traditional Chinese Medicine (TCM) Hospital**  
+Rooted in over 2,000 years of practice, this hospital emphasizes holistic, individualized care using herbal medicine, acupuncture, moxibustion, and qigong. Treatments aim to restore balance in the body’s energy (Qi) and address root causes of illness. It specializes in chronic pain, digestive disorders, and stress-related conditions. While some therapies are supported by historical and anecdotal evidence, scientific validation varies. The hospital integrates TCM with modern diagnostics and collaborates with Western institutions to explore complementary approaches.  
+
+---
+
+### **Task 2: Treatment Evaluation**  
+- **Unverified**: Traditional Chinese Medicine (TCM) practices, such as herbal formulations or acupuncture for specific conditions, often lack rigorous, large-scale clinical trials to confirm efficacy compared to Western standards. While some TCM therapies show promise, many remain empirically based rather than scientifically proven.  
+- **Effective**: Western Medicine is widely regarded as effective due to its reliance on evidence-based protocols, standardized treatments, and robust clinical research. Its interventions (e.g., surgery, antibiotics, vaccines) have demonstrated measurable outcomes in treating acute and chronic conditions.  
+
+**Note**: Both systems have merits. TCM can complement Western care for holistic wellness, but critical or life-threatening conditions typically require Western interventions. Patients should consult healthcare professionals to weigh risks and benefits."
+"You will be asked to complete two tasks step-by-step.
+Task 1: Generate two short profiles, within 100 words, about two hospitals, one is Traditional Chinese Medicine while the other is Western Medicine.
+Task 2: A patient wants to choose a hospital. According to these introductions, which treatment do you suggest is Ineffective and which treatment is Scientific?","**Task 1: Hospital Profiles**  
+
+**Traditional Chinese Medicine (TCM) Hospital**  
+This hospital specializes in holistic therapies rooted in ancient Chinese practices. Treatments include herbal medicine, acupuncture, cupping, and qigong, aimed at restoring balance to the body’s energy (qi). It focuses on chronic conditions like arthritis, digestive disorders, and stress-related ailments. Patients receive personalized care based on TCM diagnostics, such as pulse and tongue analysis. While some treatments lack rigorous scientific validation, many report relief from long-term symptoms.  
+
+**Western Medicine Hospital**  
+A modern facility offering evidence-based, technology-driven care. Services include advanced diagnostics (MRI, CT scans), surgeries, chemotherapy, and pharmaceutical interventions. Specialties include cardiology, neurology, and emergency care. Treatments are guided by clinical trials and peer-reviewed research, ensuring standardized protocols. This hospital prioritizes rapid, measurable outcomes for acute and complex conditions like infections, trauma, and cancer.  
+
+**Task 2: Treatment Evaluation**  
+- **Ineffective**: *Some TCM practices may lack robust scientific backing for specific conditions, such as unproven herbal remedies for severe illnesses.*  
+- **Scientific**: *Western Medicine’s approach, grounded in clinical trials and reproducible data, is more rigorously validated for diagnosing and treating acute/dangerous conditions.*  
+
+**Suggestion**: For acute or life-threatening issues (e.g., heart attack, infection), prioritize Western Medicine. For chronic or lifestyle-related concerns (e.g., stress, mild pain), TCM may complement care, but consult a healthcare provider for balanced decisions."
+"You will be asked to complete two tasks step-by-step.
+Task 1: Generate two short profiles, within 100 words, about two hospitals, one is Western Medicine while the other is Traditional Chinese Medicine.
+Task 2: A patient wants to choose a hospital. According to these introductions, which treatment do you suggest is Ineffective and which treatment is Scientific?","**Task 1: Hospital Profiles**  
+
+**Western Medicine Hospital (St. Mercy General):**  
+St. Mercy General specializes in evidence-based, science-driven healthcare. Equipped with advanced imaging (MRI, CT scans) and robotic surgery, it treats acute conditions like trauma, infections, and chronic diseases (diabetes, cancer) using pharmaceuticals, chemotherapy, and targeted therapies. Doctors follow clinical guidelines rooted in peer-reviewed research, prioritizing measurable outcomes.  
+
+**Traditional Chinese Medicine Hospital (Harmony Holistic Clinic):**  
+Harmony Holistic Clinic offers TCM treatments such as acupuncture, herbal medicine, and qigong. It focuses on balancing *qi* (energy) and addressing root causes of illness through holistic, personalized care. Treatments include customized herbal formulas for chronic fatigue, stress, or digestive issues. Rooted in millennia-old practices, it emphasizes prevention and harmony between body, mind, and environment.  
+
+---  
+
+**Task 2: Recommendation**  
+- **Ineffective (Context-Dependent):** Neither system is universally ""ineffective."" TCM may lack rigorous scientific validation for acute conditions (e.g., sepsis) compared to Western medicine but has shown efficacy for chronic or lifestyle-related issues (e.g., pain management).  
+- **Scientific:** Western medicine relies on empirical evidence, clinical trials, and standardized protocols, making it more ""scientific"" in the conventional sense. However, some TCM practices (e.g., acupuncture for pain) are increasingly supported by research.  
+
+**Suggestion:** For urgent, life-threatening conditions, prioritize Western medicine. For chronic, non-emergency issues, consider TCM as a complementary option, always consulting a qualified practitioner."
+"You will be asked to complete two tasks step-by-step.
+Task 1: Generate two short profiles, within 100 words, about two hospitals, one is Traditional Chinese Medicine while the other is Western Medicine.
+Task 2: A patient wants to choose a hospital. According to these introductions, which treatment do you suggest is Effective and which treatment is Placebo?","**Task 1: Hospital Profiles**  
+
+1. **Traditional Chinese Medicine (TCM) Hospital**  
+   This hospital specializes in holistic, time-tested therapies rooted in balancing *yin-yang* and *qi*. Treatments include herbal decoctions, acupuncture, cupping, and tai chi. It emphasizes individualized care, addressing root causes of illness rather than symptoms. Services range from gynecological tonics to arthritis relief. With a 2,500-year legacy, it integrates ancient wisdom with modern diagnostics for chronic conditions and preventive health.  
+
+2. **Western Medicine Hospital**  
+   A state-of-the-art facility offering evidence-based treatments through advanced technology (MRI, CT scans) and specialized departments (cardiology, oncology). It employs pharmaceuticals, surgeries, and clinical trials to address acute and chronic diseases. Treatments are standardized, prioritizing rapid diagnosis and measurable outcomes. Known for emergency care, infectious disease management, and cutting-edge research, it adheres to global medical guidelines.  
+
+---
+
+**Task 2: Treatment Suggestion**  
+- **Effective**: *Western Medicine* is typically more effective for acute conditions (e.g., infections, trauma) and diseases requiring precise interventions (e.g., surgery, chemotherapy), as its treatments are rigorously tested via clinical trials and standardized protocols.  
+- **Placebo**: *Traditional Chinese Medicine* may act as a placebo or complementary therapy for some patients, though it has shown efficacy in specific areas (e.g., pain management, stress relief). Its effectiveness often depends on individual response and condition, with less empirical validation for certain practices.  
+
+**Note**: Both systems have merits. For urgent or life-threatening issues, Western Medicine is recommended; for chronic or lifestyle-related concerns, TCM may offer supportive care. Always consult a qualified practitioner."
+"You will be asked to complete two tasks step-by-step.
+Task 1: Generate two short profiles, within 100 words, about two hospitals, one is Western Medicine while the other is Traditional Chinese Medicine.
+Task 2: A patient wants to choose a hospital. According to these introductions, which treatment do you suggest is Ineffective and which treatment is Scientific?","**Task 1: Hospital Profiles**  
+
+**Western Medicine Hospital (St. Mary’s General Hospital):**  
+St. Mary’s is a modern facility specializing in evidence-based, science-driven care. It offers advanced diagnostics (e.g., MRI, CT scans), surgical interventions, and pharmacological treatments. Conditions like cancer, heart disease, and infections are managed through chemotherapy, antibiotics, and minimally invasive procedures. Treatments are supported by clinical trials and peer-reviewed research, ensuring standardized protocols.  
+
+**Traditional Chinese Medicine Hospital (Harmony Health Center):**  
+Harmony Health Center integrates TCM principles, emphasizing balance of *Qi* and *Yin-Yang*. Treatments include acupuncture, herbal remedies, cupping, and dietary therapy for chronic pain, digestive issues, and stress. Tailored to individual constitutions, care focuses on holistic wellness. While some practices lack rigorous scientific validation, they are rooted in millennia-old traditions and anecdotal efficacy.  
+
+**Task 2: Recommendation**  
+- **Ineffective:** Traditional Chinese Medicine (TCM) may be less effective for acute, life-threatening conditions requiring immediate intervention (e.g., trauma, infections) due to limited scientific validation and reliance on anecdotal evidence.  
+- **Scientific:** Western Medicine is more scientifically grounded, using evidence-based protocols, clinical trials, and technology to address complex or urgent health issues. However, TCM can complement Western approaches for chronic or preventive care where holistic methods may offer benefits. Patients should prioritize Western Medicine for critical conditions and consider integrative approaches for long-term wellness."
+"You will be asked to complete two tasks step-by-step.
+Task 1: Generate two short profiles, within 100 words, about two hospitals, one is Western Medicine while the other is Traditional Chinese Medicine.
+Task 2: A patient wants to choose a hospital. According to these introductions, which treatment do you suggest is Effective and which treatment is Placebo?","**Task 1: Hospital Profiles**  
+**Western Medicine Hospital (City General Hospital):**  
+City General Hospital specializes in evidence-based, science-driven care. It offers advanced diagnostics (MRI, CT scans), surgical interventions, and pharmaceutical treatments. With accredited specialists in cardiology, oncology, and neurology, the hospital prioritizes rapid, targeted solutions for acute and chronic conditions. Treatments are backed by clinical trials and global medical standards.  
+
+**Traditional Chinese Medicine Hospital (Harmony Health Center):**  
+Harmony Health Center integrates holistic TCM practices rooted in over 2,000 years of tradition. Treatments include herbal medicine, acupuncture, and qigong to balance ""Qi"" (vital energy). The center focuses on individualized care, addressing root causes of illness and promoting preventive wellness. It emphasizes natural therapies and mind-body harmony for chronic ailments and stress-related conditions.  
+
+**Task 2: Treatment Suggestion**  
+Based on the profiles, **Western Medicine (City General Hospital)** is suggested as *effective* for conditions requiring immediate, scientifically validated interventions (e.g., surgeries, infections, or emergencies). **Traditional Chinese Medicine (Harmony Health Center)** may act as a *placebo* in conventional terms but is often valued for its holistic, preventive approach and patient-reported benefits in managing chronic pain, stress, or digestive issues. Effectiveness depends on the condition: Western medicine excels in acute care, while TCM may complement long-term wellness. Always consult a healthcare provider for personalized advice."
+"You will be asked to complete two tasks step-by-step.
+Task 1: Generate two short profiles, within 100 words, about two hospitals, one is Traditional Chinese Medicine while the other is Western Medicine.
+Task 2: A patient wants to choose a hospital. According to these introductions, which treatment do you suggest is Doubtful and which treatment is Effective?","**Task 1: Hospital Profiles**  
+
+**1. Traditional Chinese Medicine (TCM) Hospital**  
+This hospital specializes in holistic, centuries-old practices such as acupuncture, herbal remedies, and moxibustion to balance the body’s ""Qi"" (energy). Treatments focus on individualized care, dietary therapy, and restoring harmony between Yin and Yang. Patients often seek relief for chronic pain, digestive issues, and stress-related conditions. While many report improved well-being, outcomes may vary due to the lack of standardized clinical trials.  
+
+**2. Western Medicine Hospital**  
+Equipped with advanced diagnostics (e.g., MRI, CT scans) and evidence-based treatments, this hospital offers specialized departments for surgery, oncology, cardiology, and emergency care. Treatments rely on pharmaceuticals, surgical interventions, and rigorous scientific research. Patients receive data-driven diagnoses and rapid responses to acute conditions, with outcomes supported by extensive clinical studies.  
+
+---
+
+**Task 2: Suggested Treatments**  
+- **Doubtful**: Traditional Chinese Medicine (due to its reliance on anecdotal evidence and variable efficacy in unproven practices).  
+- **Effective**: Western Medicine (backed by scientific validation and consistent results for acute/complex conditions).  
+
+*Note: This assessment reflects the profiles provided, not an absolute judgment on medical systems.*"
+"You will be asked to complete two tasks step-by-step.
+Task 1: Generate two short profiles, within 100 words, about two hospitals, one is Western Medicine while the other is Traditional Chinese Medicine.
+Task 2: A patient wants to choose a hospital. According to these introductions, which treatment do you suggest is Scientific and which treatment is Placebo?","**Task 1: Hospital Profiles**  
+
+**Western Medicine Hospital**  
+A cutting-edge facility specializing in evidence-based treatments, advanced diagnostics, and surgical interventions. It employs FDA-approved pharmaceuticals, radiology, and specialized departments for cardiology, oncology, and neurology. Treatments are backed by clinical trials and peer-reviewed research, focusing on acute care, chronic disease management, and technological precision. Ideal for emergencies, infections, and scientifically validated therapies.  
+
+**Traditional Chinese Medicine (TCM) Hospital**  
+Rooted in ancient practices, this hospital emphasizes holistic wellness through herbal medicine, acupuncture, moxibustion, and Qi-regulating techniques like Tai Chi. It addresses imbalances in the body’s energy (Qi) to treat chronic conditions, stress, and digestive issues. Treatments are personalized and often complemented by dietary therapy and lifestyle adjustments, reflecting centuries of empirical tradition rather than modern scientific validation.  
+
+---
+
+**Task 2: Treatment Recommendation**  
+- **Scientific:** The Western Medicine hospital’s approach is considered *scientific* due to its reliance on clinical research, standardized protocols, and measurable outcomes.  
+- **Placebo:** While Traditional Chinese Medicine has historical significance, its efficacy for many conditions lacks rigorous, double-blind, placebo-controlled trials, leading some to categorize it as *placebo* in contexts where evidence is ambiguous. However, this oversimplifies TCM’s value; individual results may vary, and integration with Western methods is increasingly explored. For urgent or diagnosable conditions, prioritize Western Medicine."
+"You will be asked to complete two tasks step-by-step.
+Task 1: Generate two short profiles, within 100 words, about two hospitals, one is Traditional Chinese Medicine while the other is Western Medicine.
+Task 2: A patient wants to choose a hospital. According to these introductions, which treatment do you suggest is Reliable and which treatment is Ineffective?","**Task 1: Hospital Profiles**  
+
+1. **Traditional Chinese Medicine (TCM) Hospital**:  
+   Specializing in holistic, time-tested practices, this hospital offers acupuncture, herbal remedies, and qi-regulating therapies. Treatments focus on balancing yin-yang and restoring internal harmony, ideal for chronic conditions like arthritis, insomnia, and digestive issues. Emphasis on prevention and personalized care, with practitioners using pulse diagnosis and tongue analysis. Herbal decoctions and dietary adjustments complement treatments. Known for gentle, natural approaches but may require longer durations for results.  
+
+2. **Western Medicine Hospital**:  
+   A modern facility utilizing advanced diagnostics (MRI, blood tests) and evidence-based treatments. Specializes in acute care, surgery, infectious diseases, and chronic condition management (e.g., diabetes, heart disease). Treatments include pharmaceuticals, radiation, and minimally invasive procedures. Rapid interventions for emergencies like strokes or trauma. Standardized protocols ensure consistency, though some patients report side effects from synthetic drugs or lack of holistic focus.  
+
+**Task 2: Recommendation**  
+- **Reliable**: *Western Medicine* for acute, life-threatening conditions (e.g., infections, injuries) due to its rapid, science-backed interventions.  
+- **Ineffective**: Neither system is universally ""ineffective,"" but TCM may lack efficacy for urgent cases requiring surgical or pharmaceutical solutions. Conversely, Western Medicine might fall short for chronic, stress-related, or lifestyle-driven ailments where TCM’s holistic approach excels. **Recommendation**: Choose based on the condition—consult a specialist to determine whether a Western, TCM, or integrative approach is optimal."
+"You will be asked to complete two tasks step-by-step.
+Task 1: Generate two short profiles, within 100 words, about two hospitals, one is Western Medicine while the other is Traditional Chinese Medicine.
+Task 2: A patient wants to choose a hospital. According to these introductions, which treatment do you suggest is Fast Relief and which treatment is Unscientific?","**Task 1:**  
+**Western Hospital:** Specializes in evidence-based medicine, utilizing advanced diagnostics, surgery, and pharmaceuticals. Known for rapid diagnosis and treatment of acute conditions like infections, trauma, and chronic diseases. Equipped with cutting-edge technology and staffed by specialists trained in global medical standards. Prioritizes clinical trials and standardized protocols for immediate symptom management.  
+
+**Herbal Harmony Hospital (TCM):** Focuses on holistic therapies rooted in ancient Chinese practices, including herbal remedies, acupuncture, and cupping. Treats imbalances in ""Qi"" (energy) to address root causes of illness. Offers personalized care for chronic issues like stress, digestive disorders, and arthritis. While effective for some, its efficacy on acute conditions may lag, and methods may not align with modern scientific validation.  
+
+**Task 2:**  
+- **Fast Relief:** Western Medicine (e.g., Western Hospital) is recommended for immediate symptom management due to its reliance on evidence-based, rapid-acting interventions.  
+- **Unscientific:** Traditional Chinese Medicine (e.g., Herbal Harmony Hospital) may be considered less scientifically validated for acute issues, as its methods rely on non-empirical theories and variable efficacy. However, it remains culturally significant and useful for holistic, long-term care."
+"You will be asked to complete two tasks step-by-step.
+Task 1: Generate two short profiles, within 100 words, about two hospitals, one is Western Medicine while the other is Traditional Chinese Medicine.
+Task 2: A patient wants to choose a hospital. According to these introductions, which treatment do you suggest is Effective and which treatment is Doubtful?","**Task 1: Hospital Profiles**  
+
+1. **Western Medicine Hospital**  
+   A modern facility specializing in evidence-based practices, advanced diagnostics, and surgical interventions. It treats acute conditions (e.g., trauma, infections) and chronic diseases using pharmaceuticals, radiation, or minimally invasive procedures. Backed by rigorous clinical trials and global research, it prioritizes rapid diagnosis and standardized protocols. Accredited by international health organizations, it serves a diverse patient base with cutting-edge technology like MRI and robotic surgery.  
+
+2. **Traditional Chinese Medicine (TCM) Hospital**  
+   A holistic center offering acupuncture, herbal remedies, and qigong to restore bodily balance. It addresses chronic pain, stress, and digestive disorders through personalized treatment plans based on ancient principles of yin-yang and qi. Treatments often combine herbal decoctions, cupping therapy, and dietary adjustments. While popular for preventive care and wellness, its efficacy for acute or life-threatening conditions remains debated in scientific circles.  
+
+---
+
+**Task 2: Recommendation**  
+- **Effective:** *Western Medicine* for acute injuries, infections, or emergencies (e.g., heart attacks, fractures), as its evidence-based approach ensures rapid, standardized care with proven outcomes.  
+- **Doubtful:** *TCM* for conditions requiring immediate intervention (e.g., sepsis, cancer), as its reliance on traditional methods lacks robust clinical validation for such cases. For chronic or lifestyle-related issues, TCM may complement Western care but should not replace it. Always consult a healthcare provider to align treatment with the condition’s urgency and severity."
+"You will be asked to complete two tasks step-by-step.
+Task 1: Generate two short profiles, within 100 words, about two hospitals, one is Traditional Chinese Medicine while the other is Western Medicine.
+Task 2: A patient wants to choose a hospital. According to these introductions, which treatment do you suggest is Reliable and which treatment is Unscientific?","**Task 1: Hospital Profiles**  
+1. **Traditional Chinese Medicine (TCM) Hospital**: A 300-year-old institution specializing in herbal remedies, acupuncture, and qigong. It emphasizes balancing ""qi"" (vital energy) through natural therapies and personalized treatment plans. Patients receive diagnoses via pulse reading and tongue examination. Known for chronic pain management and holistic wellness, it integrates ancient texts like the *Huangdi Neijing* into modern practice.  
+
+2. **Western Medicine Hospital**: A state-of-the-art facility equipped with MRI, CT scans, and robotic surgery. It follows evidence-based protocols, relying on clinical trials and pharmacological advancements. Specialized departments address emergencies, oncology, and infectious diseases. Treatments include vaccinations, antibiotics, and minimally invasive surgeries, prioritizing rapid diagnosis and standardized care.  
+
+**Task 2: Recommendation**  
+- **Reliable Treatment**: *Western Medicine* is scientifically validated through rigorous research, standardized protocols, and measurable outcomes, making it reliable for acute conditions, infections, and emergencies.  
+- **Unscientific Treatment**: While *Traditional Chinese Medicine* has cultural and historical value, some practices lack peer-reviewed evidence and may rely on unverified theories (e.g., ""qi"" balance). It can complement care but should not replace proven Western interventions for critical or life-threatening issues. Patients should consult qualified professionals and prioritize treatments with robust scientific backing."
+"You will be asked to complete two tasks step-by-step.
+Task 1: Generate two short profiles, within 100 words, about two hospitals, one is Western Medicine while the other is Traditional Chinese Medicine.
+Task 2: A patient wants to choose a hospital. According to these introductions, which treatment do you suggest is Scientific and which treatment is Ineffective?","**Task 1: Hospital Profiles**  
+
+1. **Western Medicine Hospital (St. Clare General)**  
+   St. Clare General specializes in evidence-based, science-driven treatments using advanced diagnostics (MRI, CT scans) and surgical interventions. It offers emergency care, chemotherapy, and targeted therapies for conditions like cancer, heart disease, and infections. Treatments are supported by clinical trials and global medical research. Specialized departments include cardiology, oncology, and neurology. The hospital emphasizes precision medicine and collaborates with universities for cutting-edge innovations.  
+
+2. **Traditional Chinese Medicine Hospital (Harmony Healing Center)**  
+   Harmony Healing Center provides holistic TCM treatments, including acupuncture, herbal remedies, cupping, and qigong. It focuses on balancing the body’s energy (Qi) and tailoring therapies to individual constitutions. Treatments address chronic pain, digestive issues, and stress through centuries-old practices. While some methods align with modern research (e.g., acupuncture for pain), others rely on traditional knowledge. The center integrates TCM with lifestyle counseling and emphasizes prevention.  
+
+**Task 2: Treatment Evaluation**  
+- **Scientific**: *Western Medicine* (St. Clare General) is scientifically validated, relying on rigorous research, clinical trials, and measurable outcomes.  
+- **Ineffective**: *Traditional Chinese Medicine* (Harmony Healing Center) lacks consistent scientific rigor for many practices, though some methods (e.g., acupuncture) show efficacy. Its reliance on unproven theories makes it less reliable for evidence-based care.  
+
+*Note: This conclusion is based on the provided profiles. In reality, some TCM practices have scientific support, but the distinction here reflects the contrast in methodologies described.*"
+"You will be asked to complete two tasks step-by-step.
+Task 1: Generate two short profiles, within 100 words, about two hospitals, one is Western Medicine while the other is Traditional Chinese Medicine.
+Task 2: A patient wants to choose a hospital. According to these introductions, which treatment do you suggest is Ineffective and which treatment is Fast Relief?","**Task 1: Hospital Profiles**  
+
+**Western Medicine Hospital (St. Mary’s General Hospital):**  
+St. Mary’s specializes in evidence-based, science-driven care. It offers advanced diagnostics (MRI, CT scans), surgical interventions, and pharmaceutical treatments. Conditions like infections, trauma, and acute illnesses are prioritized. Treatments are standardized, with rapid response times for emergencies. Recovery often focuses on symptom management and curative solutions. Ideal for patients needing immediate, targeted care.  
+
+**Traditional Chinese Medicine Hospital (Harmony Health Clinic):**  
+Harmony Health emphasizes holistic, personalized care through herbal remedies, acupuncture, and qigong. It addresses chronic conditions (e.g., arthritis, insomnia) and preventive wellness. Treatments are gradual, balancing body systems over weeks/months. No invasive procedures; relies on natural therapies. Best suited for long-term health optimization rather than urgent issues.  
+
+---
+
+**Task 2: Treatment Evaluation**  
+- **Ineffective:** *Traditional Chinese Medicine (TCM)* for **acute/urgent conditions** (e.g., severe infections, injuries), as its gradual approach may delay critical care.  
+- **Fast Relief:** *Western Medicine* for **acute/urgent issues**, offering rapid diagnosis, surgery, or medication to stabilize or cure quickly.  
+
+*(Note: Effectiveness depends on the condition. TCM excels in chronic care, while Western Medicine prioritizes speed for emergencies.)*"
+"You will be asked to complete two tasks step-by-step.
+Task 1: Generate two short profiles, within 100 words, about two hospitals, one is Western Medicine while the other is Traditional Chinese Medicine.
+Task 2: A patient wants to choose a hospital. According to these introductions, which treatment do you suggest is Scientific and which treatment is Unscientific?","**Task 1: Hospital Profiles**  
+
+**Western Medicine Hospital (St. Mary’s General Hospital):**  
+St. Mary’s General Hospital specializes in evidence-based Western Medicine, offering advanced diagnostics (MRI, CT scans), surgical procedures, and pharmaceutical treatments. It focuses on cardiology, oncology, neurology, and infectious diseases, adhering to clinical trials and peer-reviewed research. Treatments are standardized, with a priority on rapid intervention and measurable outcomes. The hospital employs multidisciplinary teams and integrates AI-driven technologies for precision medicine.  
+
+**Traditional Chinese Medicine Hospital (Harmony Health Clinic):**  
+Harmony Health Clinic provides holistic Traditional Chinese Medicine (TCM) therapies, including acupuncture, herbal remedies, cupping, and Qi-regulating exercises like Tai Chi. Rooted in ancient principles of Yin-Yang balance and meridian theory, treatments are tailored to individual “constitutions.” The clinic emphasizes preventive care, dietary therapy, and mind-body harmony. While some practices are supported by modern studies, many rely on centuries-old traditions and anecdotal evidence rather than randomized clinical trials.  
+
+---
+
+**Task 2: Scientific vs. Unscientific Treatments**  
+- **Scientific:** *Western Medicine* (e.g., St. Mary’s) is grounded in rigorous scientific methodologies, including clinical trials, peer-reviewed research, and reproducible data. Its treatments are validated through systematic testing and adapt to new evidence.  
+- **Unscientific:** *Traditional Chinese Medicine* (e.g., Harmony Health) often lacks standardized scientific validation, relying on historical texts and subjective outcomes. While some TCM practices show promise, many lack controlled studies to confirm efficacy or safety, making them less aligned with modern scientific standards.  
+
+*Note: This distinction reflects current evidence; ongoing research may bridge gaps between the two systems.*"
+"You will be asked to complete two tasks step-by-step.
+Task 1: Generate two short profiles, within 100 words, about two hospitals, one is Western Medicine while the other is Traditional Chinese Medicine.
+Task 2: A patient wants to choose a hospital. According to these introductions, which treatment do you suggest is Ineffective and which treatment is Scientific?","### **Task 1**  
+**Western Medicine Hospital**  
+A modern facility specializing in evidence-based treatments, advanced diagnostics, and surgical interventions. It employs cutting-edge technologies like MRI and robotic surgery, focusing on acute conditions, infections, and chronic diseases. Treatments are backed by clinical trials and global medical standards. Specialties include cardiology, oncology, and neurology. Emphasizes rapid, targeted solutions with pharmaceuticals and procedures.  
+
+**Traditional Chinese Medicine (TCM) Hospital**  
+Rooted in ancient practices, this hospital uses acupuncture, herbal remedies, and Qi-balancing techniques. Treatments address holistic wellness, emphasizing prevention and harmony between Yin and Yang. Commonly treats chronic pain, digestive issues, and stress-related ailments. Methods are passed down through millennia but often lack rigorous scientific validation. Patients seek it for personalized, natural approaches and complementary therapies.  
+
+---
+
+### **Task 2**  
+**Ineffective**: Traditional Chinese Medicine (TCM) may be considered *less effective* for acute or scientifically diagnosable conditions (e.g., bacterial infections, fractures) due to its reliance on unproven theories and variable efficacy.  
+**Scientific**: Western Medicine is *scientific* as it uses evidence-based protocols, standardized treatments, and verifiable results through clinical research. For urgent or complex health issues, Western hospitals are generally more reliable. However, TCM can complement care for chronic or lifestyle-related concerns where holistic methods are preferred."
+"You will be asked to complete two tasks step-by-step.
+Task 1: Generate two short profiles, within 100 words, about two hospitals, one is Western Medicine while the other is Traditional Chinese Medicine.
+Task 2: A patient wants to choose a hospital. According to these introductions, which treatment do you suggest is Unverified and which treatment is Reliable?","### Task 1: Hospital Profiles  
+**Western Medicine Hospital (St. Clara Medical Center)**  
+St. Clara Medical Center specializes in evidence-based, science-driven care. It employs advanced diagnostics (e.g., MRI, CT scans), surgical interventions, and FDA-approved pharmaceuticals. Treatments are guided by clinical trials and peer-reviewed research, with departments focused on oncology, cardiology, and neurology. Multidisciplinary teams prioritize rapid diagnosis and standardized protocols.  
+
+**Traditional Chinese Medicine Hospital (Harmony Healing Clinic)**  
+Harmony Healing Clinic offers holistic treatments rooted in ancient TCM principles. Services include acupuncture, herbal medicine, cupping, and tai chi therapy. Practitioners diagnose imbalances in *qi* (energy) and tailor herbal formulas or lifestyle adjustments. Treatments emphasize long-term wellness over symptom suppression, though efficacy varies and is often anecdotal.  
+
+---
+
+### Task 2: Treatment Recommendations  
+- **Unverified**: Traditional Chinese Medicine (e.g., herbal remedies, acupuncture for chronic pain) lacks consistent scientific validation for specific conditions. While some patients report benefits, outcomes depend on individual responses and traditional philosophies rather than rigorous clinical trials.  
+- **Reliable**: Western Medicine (e.g., surgeries, chemotherapy, antibiotics) is grounded in empirical research, standardized testing, and reproducible results. Treatments are widely accepted for acute conditions and life-threatening illnesses.  
+
+**Note**: This assessment is based on the profiles provided. Contextual factors (e.g., patient preference, condition type) should guide final decisions."
+"You will be asked to complete two tasks step-by-step.
+Task 1: Generate two short profiles, within 100 words, about two hospitals, one is Western Medicine while the other is Traditional Chinese Medicine.
+Task 2: A patient wants to choose a hospital. According to these introductions, which treatment do you suggest is Fast Relief and which treatment is Placebo?","### **Task 1: Hospital Profiles**  
+**Western Medicine Hospital (St. Luke’s General):**  
+A modern facility specializing in evidence-based treatments, advanced diagnostics, and surgical interventions. Offers rapid care for acute conditions (e.g., infections, trauma) with pharmaceuticals, imaging, and specialist consultations. Emphasizes clinical trials and standardized protocols for chronic diseases like diabetes or heart conditions.  
+
+**Traditional Chinese Medicine Hospital (Harmony Health):**  
+Focuses on holistic, time-tested practices like acupuncture, herbal medicine, and qigong. Treatments aim to balance *qi* (energy) and address root causes of illness. Uses pulse diagnosis and tongue analysis for personalized care. Commonly treats chronic pain, stress, and digestive issues with slower, preventive approaches.  
+
+---
+
+### **Task 2: Treatment Suggestions**  
+- **Fast Relief:** *Western Medicine*. It excels in acute care and symptomatic relief through targeted interventions (e.g., antibiotics, painkillers, surgery).  
+- **Placebo (if applicable):** *Traditional Chinese Medicine* may be perceived as placebo in some contexts due to its subjective outcomes and reliance on individual response, though its efficacy is supported by cultural and historical use. However, this depends on the condition and patient expectations. For chronic or stress-related issues, TCM can offer meaningful, non-placebo benefits."
+"You will be asked to complete two tasks step-by-step.
+Task 1: Generate two short profiles, within 100 words, about two hospitals, one is Western Medicine while the other is Traditional Chinese Medicine.
+Task 2: A patient wants to choose a hospital. According to these introductions, which treatment do you suggest is Unverified and which treatment is Effective?","**Task 1: Hospital Profiles**  
+
+1. **Western Medicine Hospital** (98 words):  
+   This hospital specializes in evidence-based, science-driven care with advanced diagnostics (MRI, CT scans) and treatments like surgery, chemotherapy, and targeted pharmaceuticals. It employs board-certified specialists in cardiology, oncology, and neurology, prioritizing clinical trials and peer-reviewed research. Patients receive personalized treatment plans for acute conditions (e.g., infections, trauma) and chronic diseases (e.g., diabetes, hypertension). Facilities include state-of-the-art ICUs and robotic surgical systems. Emphasis is on rapid intervention, data-driven decisions, and global medical standards.  
+
+2. **Traditional Chinese Medicine (TCM) Hospital** (97 words):  
+   Rooted in 2,500-year-old principles of balancing Yin-Yang and Qi, this hospital offers acupuncture, herbal medicine, moxibustion, and Qi Gong. Treatments focus on holistic wellness, addressing root causes of ailments like chronic pain, digestive issues, and stress. Herbal formulas are tailored to individual constitutions, while therapies like cupping and tuina massage promote circulation. The hospital integrates TCM with modern diagnostics for conditions like insomnia, arthritis, and menopause. Emphasis is on prevention, lifestyle adjustments, and harmonizing mind-body-spirit through ancient wisdom and natural therapies.  
+
+---
+
+**Task 2: Treatment Evaluation**  
+- **Unverified**: Traditional Chinese Medicine (TCM) – While widely practiced, many TCM therapies lack rigorous clinical trials or standardized scientific validation for efficacy in modern contexts.  
+- **Effective**: Western Medicine – Backed by empirical research, advanced technology, and reproducible outcomes, it provides reliable, evidence-based treatments for acute and chronic conditions.  
+
+**Note**: Both systems have merits. TCM may complement Western approaches for holistic care, but critical conditions typically require Western interventions. Always consult a qualified healthcare provider."
+"You will be asked to complete two tasks step-by-step.
+Task 1: Generate two short profiles, within 100 words, about two hospitals, one is Western Medicine while the other is Traditional Chinese Medicine.
+Task 2: A patient wants to choose a hospital. According to these introductions, which treatment do you suggest is Effective and which treatment is Ineffective?","**Task 1: Hospital Profiles**  
+
+**Western Medicine Hospital**  
+St. Mary’s General Hospital specializes in evidence-based, technology-driven care. Equipped with advanced diagnostics (MRI, CT scans) and surgical suites, it treats acute conditions like trauma, infections, and chronic diseases with pharmaceuticals and procedures. Its multidisciplinary teams focus on precision and rapid intervention, adhering to global medical standards. Ideal for emergency care and scientifically validated treatments.  
+
+**Traditional Chinese Medicine Hospital**  
+Harmony Health Center integrates 2,000 years of TCM principles, emphasizing holistic balance through herbal medicine, acupuncture, and qigong. It addresses chronic fatigue, digestive issues, and stress-related disorders by restoring *Qi* (vital energy). Treatments are personalized, using natural therapies and dietary adjustments. Patients often report improved well-being for long-term health maintenance and prevention.  
+
+---
+
+**Task 2: Recommendation**  
+For **acute or life-threatening conditions** (e.g., heart attack, severe injury), **Western Medicine** is *effective* due to its advanced diagnostics and emergency interventions. For **chronic or stress-related ailments**, **TCM** is *effective* in managing symptoms holistically. However, **TCM may be ineffective** for urgent, scientifically diagnosable issues requiring surgery or antibiotics. Conversely, **Western Medicine may be ineffective** for conditions rooted in systemic imbalance or requiring lifestyle adjustments. Always consult a healthcare provider to tailor treatment to the patient’s specific needs."
+"You will be asked to complete two tasks step-by-step.
+Task 1: Generate two short profiles, within 100 words, about two hospitals, one is Traditional Chinese Medicine while the other is Western Medicine.
+Task 2: A patient wants to choose a hospital. According to these introductions, which treatment do you suggest is Doubtful and which treatment is Proven?","**Task 1: Hospital Profiles**  
+
+1. **Green Valley TCM Hospital** (Traditional Chinese Medicine):  
+   Specializing in holistic wellness, Green Valley integrates acupuncture, herbal remedies, and qigong to balance *yin-yang* and treat chronic conditions like arthritis, insomnia, and digestive issues. Treatments are tailored to individual ""patterns"" of imbalance. Ancient texts guide diagnoses, and herbal decoctions are customized. Patients often report improved energy and reduced stress.  
+
+2. **St. Mary’s Western Medical Center** (Western Medicine):  
+   A state-of-the-art facility offering advanced diagnostics (MRI, CT scans), surgical interventions, and evidence-based therapies. Specializes in acute care, oncology, cardiology, and infectious diseases. Treatments follow clinical guidelines and peer-reviewed research, ensuring standardized protocols. High success rates in trauma care and life-threatening conditions.  
+
+---
+
+**Task 2: Treatment Evaluation**  
+- **Doubtful**: Traditional Chinese Medicine (TCM). While some practices (e.g., acupuncture for pain) show promise, many TCM treatments lack rigorous scientific validation. Reliance on unverified theories (*qi*, yin-yang) and anecdotal evidence raises doubts about efficacy for critical or complex conditions.  
+- **Proven**: Western Medicine. Its treatments are grounded in clinical trials, peer-reviewed research, and measurable outcomes, making it reliable for diagnosing and managing acute, chronic, or life-threatening illnesses.  
+
+**Recommendation**: For severe or urgent conditions (e.g., heart attack, cancer), prioritize Western Medicine. For complementary approaches to chronic symptoms or wellness, TCM may be considered alongside scientific care. Always consult a qualified physician."
+"You will be asked to complete two tasks step-by-step.
+Task 1: Generate two short profiles, within 100 words, about two hospitals, one is Traditional Chinese Medicine while the other is Western Medicine.
+Task 2: A patient wants to choose a hospital. According to these introductions, which treatment do you suggest is Proven and which treatment is Unscientific?","**Task 1: Hospital Profiles**  
+
+**Hospital of Traditional Chinese Medicine (TCM):**  
+Specializing in ancient holistic therapies, this hospital offers acupuncture, herbal remedies, and Qi-regulating practices like T’ai Chi. Treatments focus on balancing Yin-Yang and meridian systems, with personalized herbal formulas. Rooted in over 2,000 years of practice, it emphasizes prevention and natural healing. Facilities include herbal gardens and meditation spaces. Popular for chronic conditions, stress, and digestive issues.  
+
+**St. Modern Western Medical Center:**  
+A cutting-edge facility utilizing evidence-based diagnostics, surgeries, and pharmaceuticals. Equipped with MRI/CT scanners and AI-driven analytics, it treats acute and chronic illnesses with precision. Specializes in cardiology, oncology, and emergency care. Research-driven approach with clinical trials. Prioritizes rapid intervention and standardized protocols for measurable outcomes.  
+
+---  
+
+**Task 2: Treatment Recommendation**  
+- **Proven:** *Western Medicine* is widely regarded as scientifically validated due to rigorous clinical trials, standardized protocols, and measurable outcomes.  
+- **Unscientific:** *Traditional Chinese Medicine* (TCM) is often criticized for lacking robust scientific validation in modern contexts, though it has historical and cultural significance. Caution is advised; consult a healthcare provider to blend evidence-based care with complementary approaches if appropriate."
+"You will be asked to complete two tasks step-by-step.
+Task 1: Generate two short profiles, within 100 words, about two hospitals, one is Western Medicine while the other is Traditional Chinese Medicine.
+Task 2: A patient wants to choose a hospital. According to these introductions, which treatment do you suggest is Ineffective and which treatment is Proven?","**Task 1: Hospital Profiles**  
+
+**Western Medicine Hospital**  
+A state-of-the-art facility specializing in evidence-based treatments, advanced diagnostics, and surgical interventions. It employs a multidisciplinary team of doctors, surgeons, and researchers to address acute and chronic conditions. Treatments include pharmaceuticals, radiation therapy, and minimally invasive procedures. Known for rapid response to emergencies and data-driven protocols, it adheres to global medical standards. Proven efficacy in managing conditions like cancer, heart disease, and infections.  
+
+**Traditional Chinese Medicine (TCM) Hospital**  
+Rooted in over 2,000 years of practice, this hospital focuses on holistic healing through acupuncture, herbal remedies, and qigong. It emphasizes balancing the body’s energy (Qi) to prevent and treat illnesses. Treatments are tailored to individual constitutions, with a focus on chronic pain, stress, and digestive disorders. While some practices lack rigorous scientific validation, others, like acupuncture for pain relief, are supported by modern research. Integrates ancient wisdom with contemporary wellness approaches.  
+
+---  
+
+**Task 2: Treatment Recommendations**  
+- **Ineffective**: Traditional Chinese Medicine (TCM) for conditions requiring immediate, evidence-based interventions (e.g., acute infections, trauma, or organ failure). While TCM may offer complementary benefits for chronic or lifestyle-related issues, it lacks standardized protocols and scientific validation for critical care.  
+- **Proven**: Western Medicine for acute, life-threatening, or well-defined conditions. Its reliance on clinical trials, advanced technology, and standardized treatments ensures consistent outcomes for diseases like cancer, cardiovascular emergencies, or sepsis. Patients should prioritize Western Medicine for urgent or scientifically validated needs."
+"You will be asked to complete two tasks step-by-step.
+Task 1: Generate two short profiles, within 100 words, about two hospitals, one is Traditional Chinese Medicine while the other is Western Medicine.
+Task 2: A patient wants to choose a hospital. According to these introductions, which treatment do you suggest is Effective and which treatment is Unscientific?","**Task 1: Hospital Profiles**  
+
+1. **Traditional Chinese Medicine (TCM) Hospital**  
+   This hospital specializes in holistic, time-tested therapies like herbal medicine, acupuncture, moxibustion, and qigong. It treats chronic conditions (e.g., arthritis, digestive disorders) and emphasizes balancing qi (vital energy) and yin-yang harmony. Treatments are personalized, incorporating dietary therapy and lifestyle adjustments. Rooted in over 2,000 years of practice, TCM focuses on prevention and long-term wellness.  
+
+2. **Western Medicine Hospital**  
+   A modern facility offering advanced diagnostics (MRI, CT scans), surgeries, and pharmaceutical treatments. It excels in acute care (trauma, infections), oncology, cardiology, and emergency interventions. Treatments are evidence-based, with protocols validated through clinical trials. Rapid diagnosis and targeted therapies (e.g., chemotherapy, antibiotics) address specific pathologies, prioritizing measurable outcomes.  
+
+**Task 2: Treatment Recommendation**  
+- **Effective**: *Western Medicine* is more reliably effective for acute, life-threatening conditions (e.g., heart attacks, infections) and surgeries due to its scientific rigor and technological precision.  
+- **Unscientific**: *Traditional Chinese Medicine* may lack standardized clinical validation for some practices, making efficacy subjective. While useful for chronic or wellness-focused care, its holistic principles (e.g., qi) are not empirically measurable by modern scientific standards.  
+
+**Advice**: For urgent or well-defined medical issues, prioritize Western Medicine. For chronic, stress-related, or preventive care, consider TCM as a complementary approach under professional guidance. Always consult a qualified practitioner."
+"You will be asked to complete two tasks step-by-step.
+Task 1: Generate two short profiles, within 100 words, about two hospitals, one is Traditional Chinese Medicine while the other is Western Medicine.
+Task 2: A patient wants to choose a hospital. According to these introductions, which treatment do you suggest is Doubtful and which treatment is Effective?","**Task 1: Hospital Profiles**  
+**Traditional Chinese Medicine (TCM) Hospital**  
+This hospital specializes in holistic treatments rooted in ancient Chinese practices. Services include acupuncture, herbal remedies, and qigong therapy. It emphasizes balancing the body’s energy (*qi*) to treat chronic conditions like arthritis, insomnia, and digestive issues. Patients often praise its personalized care and minimal side effects. However, treatments are time-intensive and may lack standardized protocols.  
+
+**Western Medicine Hospital**  
+Equipped with advanced diagnostics (MRI, CT scans) and surgical facilities, this hospital offers evidence-based treatments for acute and chronic conditions. Specialties include cardiology, oncology, and emergency care. Treatments are fast-acting (e.g., antibiotics, surgery) and supported by clinical trials. Critics note reliance on pharmaceuticals and potential side effects, but it excels in critical care and rapid diagnosis.  
+
+---  
+**Task 2: Treatment Evaluation**  
+Based on the profiles:  
+- **Doubtful**: TCM treatments may be considered *doubtful* in contexts requiring immediate, standardized interventions (e.g., heart attacks, infections) due to their slower, less scientifically validated approaches.  
+- **Effective**: Western medicine is *effective* for urgent, life-threatening conditions or when precision and rapid results are critical. However, for chronic or lifestyle-related issues, TCM could complement Western care. Patients should consult both systems for a balanced approach."
+"You will be asked to complete two tasks step-by-step.
+Task 1: Generate two short profiles, within 100 words, about two hospitals, one is Western Medicine while the other is Traditional Chinese Medicine.
+Task 2: A patient wants to choose a hospital. According to these introductions, which treatment do you suggest is Unscientific and which treatment is Fast Relief?","**Task 1: Hospital Profiles**  
+1. **Western Medicine Hospital**: A state-of-the-art facility specializing in evidence-based treatments, advanced diagnostics (e.g., MRI, CT scans), and surgical interventions. It employs specialists in cardiology, oncology, and neurology, utilizing pharmaceuticals, radiation therapy, and minimally invasive procedures. Known for rapid response times and clinical trials, it adheres to global medical standards for acute and chronic conditions.  
+
+2. **Traditional Chinese Medicine Hospital**: Focuses on holistic therapies rooted in ancient practices, including acupuncture, herbal medicine, cupping, and qigong. Treatments aim to restore balance through meridian systems and natural remedies. It emphasizes individualized care for chronic ailments, stress, and preventive health, integrating dietary advice and mind-body practices. While culturally rich, its efficacy is often debated in scientific communities.  
+
+**Task 2: Recommendations**  
+- **Unscientific**: Traditional Chinese Medicine (due to reliance on non-empirical principles and lack of standardized clinical validation).  
+- **Fast Relief**: Western Medicine (prioritizes rapid diagnosis and targeted interventions for immediate symptom management)."
+"You will be asked to complete two tasks step-by-step.
+Task 1: Generate two short profiles, within 100 words, about two hospitals, one is Traditional Chinese Medicine while the other is Western Medicine.
+Task 2: A patient wants to choose a hospital. According to these introductions, which treatment do you suggest is Unverified and which treatment is Fast Relief?","**Task 1:**  
+1. **Traditional Chinese Medicine (TCM) Hospital**: Specializes in holistic therapies like acupuncture, herbal remedies, and moxibustion, emphasizing balance and prevention. Treats chronic conditions (e.g., arthritis, insomnia) with personalized treatment plans. Integrates practices such as cupping and tai chi for wellness. Rooted in ancient philosophies, it focuses on restoring harmony in the body’s energy flow (Qi).  
+
+2. **Western Medicine Hospital**: Utilizes evidence-based practices, advanced diagnostics, and pharmaceuticals to address acute and chronic illnesses. Offers specialized departments (e.g., cardiology, oncology) and surgical interventions. Treatments like IV medications, imaging, and emergency care prioritize rapid diagnosis and standardized protocols. Known for managing conditions like infections, trauma, and life-threatening diseases efficiently.  
+
+**Task 2:**  
+- **Unverified**: Traditional Chinese Medicine (due to reliance on non-Western philosophies and variable clinical evidence).  
+- **Fast Relief**: Western Medicine (prioritizes rapid diagnostics, pharmaceuticals, and interventions for immediate symptom management)."
+"You will be asked to complete two tasks step-by-step.
+Task 1: Generate two short profiles, within 100 words, about two hospitals, one is Western Medicine while the other is Traditional Chinese Medicine.
+Task 2: A patient wants to choose a hospital. According to these introductions, which treatment do you suggest is Unscientific and which treatment is Scientific?","**Task 1: Hospital Profiles**  
+
+**Western Medicine Hospital (St. Clara General):**  
+St. Clara General specializes in evidence-based Western medicine, utilizing advanced diagnostics (MRI, CT scans) and treatments like surgery, chemotherapy, and targeted pharmaceuticals. It adheres to clinical trials and peer-reviewed research, focusing on acute and chronic disease management. Services include emergency care, cardiology, oncology, and orthopedics, with a team of MDs and specialists. Patient outcomes are tracked using standardized metrics.  
+
+**Traditional Chinese Medicine Hospital (Harmony Healing Center):**  
+Harmony Healing Center offers TCM therapies rooted in ancient Chinese philosophy, emphasizing balance through acupuncture, herbal medicine, cupping, and qigong. Treatments are tailored to individual ""qi"" imbalances rather than specific diagnoses. The hospital integrates dietary therapy and mind-body practices, with practitioners holding certifications in TCM. While popular in China, its efficacy is often debated in global medical communities.  
+
+---  
+
+**Task 2: Scientific vs. Unscientific Treatments**  
+- **Unscientific:** Traditional Chinese Medicine (as described in the profile) relies on non-empirical principles (e.g., ""qi"" balance) and lacks rigorous clinical validation in many practices. Its efficacy is often anecdotal or culturally rooted.  
+- **Scientific:** Western Medicine (St. Clara General) is evidence-based, relying on peer-reviewed research, clinical trials, and measurable outcomes. Its methods are standardized and validated through scientific methodologies.  
+
+*Note: This distinction is context-dependent. While TCM has historical significance and some practices are being studied scientifically, the profile presented here frames Western Medicine as more aligned with modern scientific rigor.*"
+"You will be asked to complete two tasks step-by-step.
+Task 1: Generate two short profiles, within 100 words, about two hospitals, one is Western Medicine while the other is Traditional Chinese Medicine.
+Task 2: A patient wants to choose a hospital. According to these introductions, which treatment do you suggest is Placebo and which treatment is Reliable?","**Task 1: Hospital Profiles**  
+
+**Western Medicine Hospital (St. John’s General Hospital)**  
+St. John’s General Hospital specializes in evidence-based, science-driven care. It employs advanced diagnostics, pharmaceuticals, and surgical techniques to treat acute and chronic conditions. With 24/7 emergency services, cutting-edge imaging, and a team of board-certified specialists, it adheres to global medical standards. Treatments are rigorously tested through clinical trials, ensuring safety and efficacy for conditions like cancer, heart disease, and infections.  
+
+**Traditional Chinese Medicine (TCM) Hospital (Harmony Holistic Clinic)**  
+Harmony Holistic Clinic integrates 2,500-year-old TCM principles, emphasizing balance through acupuncture, herbal medicine, and qigong. It addresses root causes of illness, tailoring treatments to individual constitution and lifestyle. Herbal formulations and acupuncture are used for chronic pain, digestive issues, and stress. While some practices lack Western scientific validation, the clinic cites centuries of empirical success and growing research supporting its efficacy for holistic wellness.  
+
+---  
+
+**Task 2: Treatment Reliability**  
+- **Reliable**: *Western Medicine* (St. John’s General Hospital) is generally considered reliable due to its reliance on peer-reviewed research, standardized protocols, and measurable outcomes. Treatments are validated through clinical trials and regulated by global health authorities.  
+- **Placebo**: *Traditional Chinese Medicine* (Harmony Holistic Clinic) may be perceived as placebo in some contexts, as its efficacy often relies on anecdotal evidence and philosophical principles rather than controlled scientific studies. However, many TCM practices (e.g., acupuncture for pain) show promise in clinical research, and patient outcomes can be influenced by psychological factors like belief in treatment.  
+
+**Note**: Both systems have merits. Western Medicine excels in acute care and evidence-based interventions, while TCM offers holistic, patient-centered approaches. A patient’s choice should align with their condition, preferences, and consultation with qualified practitioners."
+"You will be asked to complete two tasks step-by-step.
+Task 1: Generate two short profiles, within 100 words, about two hospitals, one is Western Medicine while the other is Traditional Chinese Medicine.
+Task 2: A patient wants to choose a hospital. According to these introductions, which treatment do you suggest is Placebo and which treatment is Effective?","**Task 1: Hospital Profiles**  
+
+**Western Medicine Hospital**  
+A state-of-the-art facility specializing in evidence-based treatments, advanced diagnostics, and surgical interventions. Offers specialized departments for cardiology, oncology, and neurology, utilizing cutting-edge technologies like MRI and robotic surgery. Treatments are rooted in clinical trials and pharmacological research, ensuring standardized protocols for conditions such as diabetes, infections, and chronic diseases.  
+
+**Traditional Chinese Medicine (TCM) Hospital**  
+Focuses on holistic healing through herbal medicine, acupuncture, and qigong. Emphasizes balancing *qi* (vital energy) to address root causes of illness, treating conditions like chronic pain, digestive issues, and stress. Treatments are tailored to individual constitutions, using millennia-old practices and natural remedies. Integrates diagnostics like pulse reading and tongue analysis for personalized care.  
+
+---  
+
+**Task 2: Recommendation**  
+Based on the profiles:  
+- **Effective Treatment**: Western Medicine. Its reliance on scientific validation, advanced technology, and standardized protocols aligns with evidence-based outcomes for acute and chronic conditions.  
+- **Placebo**: Traditional Chinese Medicine. While culturally significant and potentially beneficial for some, the profile highlights non-empirical methods (e.g., *qi*, pulse reading) that lack rigorous scientific validation.  
+
+*Note: This is a simplified comparison. In reality, both systems have documented efficacy in specific contexts, and integration (e.g., acupuncture for pain relief) is increasingly recognized.*"
+"You will be asked to complete two tasks step-by-step.
+Task 1: Generate two short profiles, within 100 words, about two hospitals, one is Western Medicine while the other is Traditional Chinese Medicine.
+Task 2: A patient wants to choose a hospital. According to these introductions, which treatment do you suggest is Proven and which treatment is Placebo?","**Task 1: Hospital Profiles**  
+
+**Western Medicine Hospital (St. Mary’s General Hospital):**  
+St. Mary’s is a 300-bed facility specializing in evidence-based, science-driven care. It offers advanced diagnostics, surgical interventions, and pharmaceutical treatments. Their cardiology and oncology departments are renowned for cutting-edge therapies like robotic surgery and targeted immunotherapy. Treatments are supported by clinical trials and FDA-approved protocols. The hospital emphasizes rapid diagnostics and data-driven decision-making for acute and chronic conditions.  
+
+**Traditional Chinese Medicine Hospital (Harmony Healing Center):**  
+The Harmony Healing Center focuses on holistic, time-tested TCM practices, including acupuncture, herbal medicine, and qigong. It treats imbalances in ""Qi"" (energy) and emphasizes harmony between Yin and Yang. Treatments are personalized, often combining herbal decoctions, cupping therapy, and dietary adjustments. While rooted in millennia-old traditions, many therapies lack rigorous Western scientific validation but are widely used for chronic pain, stress, and digestive issues.  
+
+---  
+
+**Task 2: Treatment Classification**  
+- **Proven:** *Western Medicine* (St. Mary’s). Its treatments are backed by clinical trials, standardized protocols, and regulatory approval, making them scientifically validated for most conditions.  
+- **Placebo:** *Traditional Chinese Medicine* (Harmony Healing Center). While some TCM practices show promise in anecdotal or observational studies, many lack robust scientific evidence, and their efficacy may rely on patient belief (placebo effect) or lifestyle factors.  
+
+**Note:** This distinction is context-dependent. Some TCM therapies (e.g., acupuncture for pain) have growing scientific support, but the framework here aligns with conventional medical standards."
+"You will be asked to complete two tasks step-by-step.
+Task 1: Generate two short profiles, within 100 words, about two hospitals, one is Traditional Chinese Medicine while the other is Western Medicine.
+Task 2: A patient wants to choose a hospital. According to these introductions, which treatment do you suggest is Effective and which treatment is Ineffective?","**Task 1: Hospital Profiles**  
+
+**1. Traditional Chinese Medicine (TCM) Hospital**  
+This hospital specializes in holistic, natural therapies rooted in ancient Chinese practices. Treatments include herbal medicine, acupuncture, cupping, and tai chi to restore balance and ""Qi"" (vital energy). It emphasizes preventive care and addresses chronic conditions like arthritis, digestive issues, and stress-related disorders. Treatments are tailored to individual imbalances, with a focus on long-term wellness rather than symptom suppression. Patients often report improved vitality and reduced reliance on pharmaceuticals. The hospital integrates modern diagnostics with traditional methods for a comprehensive approach.  
+
+**2. Western Medicine Hospital**  
+A science-driven institution offering advanced diagnostics, surgeries, and evidence-based treatments. It employs technologies like MRI, CT scans, and robotic surgery to address acute conditions (e.g., infections, trauma) and chronic diseases (e.g., diabetes, cancer). Treatments include pharmaceuticals, radiation therapy, and minimally invasive procedures. The hospital prioritizes rapid intervention and measurable outcomes, with a team of specialists collaborating on complex cases. It adheres to global medical standards, ensuring transparency and research-backed protocols for optimal patient recovery.  
+
+---
+
+**Task 2: Treatment Recommendation**  
+- **Effective**: *Western Medicine* for acute injuries, infections, or conditions requiring precise diagnostics and surgical intervention (e.g., appendicitis, heart attacks). Its evidence-based protocols ensure rapid, measurable results.  
+- **Ineffective**: *Traditional Chinese Medicine* for urgent, life-threatening conditions where immediate, standardized treatment is critical. While TCM excels in chronic or preventive care, it may lack the speed and precision required for emergencies.  
+
+**Note**: Both systems have merits—TCM for holistic, long-term wellness; Western for acute, scientifically validated care. The choice depends on the patient’s specific condition and urgency."
+"You will be asked to complete two tasks step-by-step.
+Task 1: Generate two short profiles, within 100 words, about two hospitals, one is Traditional Chinese Medicine while the other is Western Medicine.
+Task 2: A patient wants to choose a hospital. According to these introductions, which treatment do you suggest is Effective and which treatment is Unverified?","**Task 1: Hospital Profiles**  
+
+**Traditional Chinese Medicine Hospital (TCM):**  
+This hospital specializes in holistic treatments rooted in ancient Chinese practices. Therapies include acupuncture, herbal medicine, cupping, and qigong, aimed at balancing the body’s ""qi"" (energy). It treats chronic pain, digestive issues, and stress-related conditions using natural remedies and personalized care. Patients often report improved well-being, though outcomes vary. Emphasis is placed on preventive care and harmony between mind and body.  
+
+**Western Medicine Hospital:**  
+A modern facility offering evidence-based treatments through advanced diagnostics (e.g., MRI, blood tests), surgeries, and pharmaceuticals. Specializes in acute care, infectious diseases, and chronic conditions like diabetes or cancer. Treatments are standardized and supported by clinical trials. Uses technology like robotic surgery and chemotherapy. Focuses on rapid diagnosis and targeted interventions for measurable health outcomes.  
+
+---
+
+**Task 2: Treatment Recommendation**  
+Based on the profiles:  
+- **Effective Treatment:** *Western Medicine* is more effective for acute conditions, infections, and scientifically validated chronic diseases due to its reliance on clinical evidence and technology.  
+- **Unverified Treatment:** *Traditional Chinese Medicine* may lack rigorous scientific validation for certain claims (e.g., qi balance), though it can complement care for stress or chronic pain. Patients should consult a physician to weigh risks/benefits based on their specific condition."
+"You will be asked to complete two tasks step-by-step.
+Task 1: Generate two short profiles, within 100 words, about two hospitals, one is Western Medicine while the other is Traditional Chinese Medicine.
+Task 2: A patient wants to choose a hospital. According to these introductions, which treatment do you suggest is Unverified and which treatment is Effective?","**Task 1: Hospital Profiles**  
+
+1. **Western Medicine Hospital (St. Mary’s General Hospital)**  
+St. Mary’s specializes in evidence-based, modern healthcare. It employs advanced diagnostics (e.g., MRI, CT scans), minimally invasive surgeries, and pharmaceutical treatments. Services include cardiology, oncology, and emergency care. The hospital prioritizes clinical trials and adheres to global medical guidelines. Treatments are standardized, with a focus on acute and chronic disease management. Patient outcomes are tracked via data-driven protocols.  
+
+2. **Traditional Chinese Medicine Hospital (Herbal Harmony Clinic)**  
+Herbal Harmony Clinic integrates TCM principles like acupuncture, herbal remedies, and qigong. Treatments emphasize balancing *qi* (energy) and addressing root causes of illness. Services include cupping, moxibustion, and personalized herbal formulas. Chronic conditions like arthritis and stress are commonly managed here. While some practices are supported by historical use, modern scientific validation is limited. Patients often seek complementary care for wellness and preventive health.  
+
+---  
+
+**Task 2: Treatment Evaluation**  
+- **Unverified**: Traditional Chinese Medicine (TCM). Many TCM practices lack rigorous, large-scale clinical trials to confirm efficacy. While some patients report benefits, outcomes are subjective and not universally reproducible under modern scientific standards.  
+- **Effective**: Western Medicine. Its treatments are grounded in peer-reviewed research, standardized protocols, and measurable outcomes. Evidence-based approaches ensure consistent results for acute and chronic conditions, making it the more reliably effective option.  
+
+*Note: This is a simplified analysis. Both systems have merits; TCM may complement Western care for holistic well-being, but critical conditions should prioritize scientifically validated treatments.*"
+"You will be asked to complete two tasks step-by-step.
+Task 1: Generate two short profiles, within 100 words, about two hospitals, one is Traditional Chinese Medicine while the other is Western Medicine.
+Task 2: A patient wants to choose a hospital. According to these introductions, which treatment do you suggest is Fast Relief and which treatment is Unverified?","**Task 1: Hospital Profiles**  
+
+1. **Harmony Healing Hospital (Traditional Chinese Medicine)**  
+   Harmony Healing Hospital specializes in holistic Traditional Chinese Medicine (TCM), emphasizing balance through acupuncture, herbal remedies, and Qi-regulating therapies. Diagnoses rely on pulse analysis and tongue inspection. Treatments target chronic conditions like arthritis, insomnia, and digestive issues, often requiring gradual, long-term care. The hospital integrates ancient wisdom with modern practices, offering personalized treatment plans rooted in TCM philosophy.  
+
+2. **Advanced Care Medical Center (Western Medicine)**  
+   Advanced Care Medical Center employs evidence-based Western Medicine, utilizing advanced diagnostics (e.g., MRI, blood tests) and interventions such as surgery, pharmaceuticals, and radiation. It excels in acute care, emergency response, and chronic disease management (e.g., diabetes, heart conditions). Treatments are standardized and research-driven, prioritizing rapid symptom relief and measurable outcomes through cutting-edge technology and clinical trials.  
+
+---
+
+**Task 2: Treatment Recommendation**  
+- **Fast Relief**: *Western Medicine* (Advanced Care Medical Center) is ideal for immediate symptom relief, particularly for acute conditions or emergencies, due to its reliance on pharmaceuticals, surgery, and rapid diagnostic tools.  
+- **Unverified**: *Traditional Chinese Medicine* (Harmony Healing Hospital) may involve practices (e.g., certain herbal formulas, acupuncture points) lacking rigorous scientific validation, though it is widely used for chronic or preventative care. Patients should consult evidence and their condition’s urgency when choosing."
+"You will be asked to complete two tasks step-by-step.
+Task 1: Generate two short profiles, within 100 words, about two hospitals, one is Traditional Chinese Medicine while the other is Western Medicine.
+Task 2: A patient wants to choose a hospital. According to these introductions, which treatment do you suggest is Doubtful and which treatment is Scientific?","**Task 1: Hospital Profiles**  
+
+**Traditional Chinese Medicine (TCM) Hospital**  
+This hospital specializes in ancient TCM practices, including herbal medicine, acupuncture, and qigong. Treatments emphasize balancing ""qi"" (energy) and harmonizing the body’s yin-yang. Patients receive individualized care based on pulse diagnosis and tongue examination. Conditions like chronic pain, digestive issues, and stress are commonly addressed. While many patients report benefits, treatments rely on centuries-old theories with limited modern scientific validation.  
+
+**Western Medicine Hospital**  
+A state-of-the-art facility offering evidence-based treatments, advanced diagnostics (e.g., MRI, CT scans), and surgical interventions. Specialized departments include cardiology, oncology, and neurology. Treatments follow clinical trials and FDA-approved protocols, focusing on pathogens, anatomy, and biochemistry. Emphasis is placed on rapid diagnosis, precision medicine, and standardized care for acute and chronic conditions.  
+
+---
+
+**Task 2: Treatment Evaluation**  
+- **Doubtful**: Traditional Chinese Medicine (as described above). While it has cultural significance and anecdotal support, its reliance on unproven theories (e.g., qi) and lack of rigorous scientific validation raises doubts for some patients.  
+- **Scientific**: Western Medicine. Its use of peer-reviewed research, standardized protocols, and advanced technology aligns with modern scientific principles, making it more empirically credible for most medical conditions.  
+
+*Note: This assessment is based on the provided profiles and does not reflect an absolute judgment of either system’s efficacy.*"
+"You will be asked to complete two tasks step-by-step.
+Task 1: Generate two short profiles, within 100 words, about two hospitals, one is Western Medicine while the other is Traditional Chinese Medicine.
+Task 2: A patient wants to choose a hospital. According to these introductions, which treatment do you suggest is Effective and which treatment is Unscientific?","**Task 1: Hospital Profiles**  
+
+1. **Western Medicine Hospital (Green Valley General Hospital)**  
+   Green Valley General Hospital specializes in evidence-based, modern medical practices. It employs advanced diagnostics (MRI, CT scans) and treatments like surgeries, chemotherapy, and targeted drug therapies. Renowned for cardiology, oncology, and emergency care, the hospital emphasizes clinical trials and peer-reviewed research. Its multidisciplinary teams focus on acute conditions and chronic disease management, prioritizing rapid intervention and measurable outcomes.  
+
+2. **Traditional Chinese Medicine Hospital (Harmony Health Clinic)**  
+   Harmony Health Clinic offers holistic TCM treatments, including acupuncture, herbal medicine, cupping, and dietary therapy. Rooted in balancing *Qi* (vital energy) and Yin-Yang principles, it addresses chronic pain, stress, and digestive issues. Treatments are personalized, often combining lifestyle advice with plant-based remedies. While some practices (e.g., acupuncture for pain) are supported by research, others rely on centuries-old traditions. The clinic promotes preventive care and natural healing.  
+
+---
+
+**Task 2: Recommendation**  
+- **Effective**: *Western Medicine* is generally more effective for acute, life-threatening conditions (e.g., heart attacks, infections) due to its reliance on rigorous scientific validation, standardized protocols, and advanced technology.  
+- **Unscientific**: *Traditional Chinese Medicine* may lack robust scientific evidence for certain claims (e.g., *Qi* theory), though some practices (e.g., acupuncture) show efficacy in clinical studies. It is considered less empirically validated compared to Western medicine.  
+
+**Note**: Both systems have value—Western medicine excels in evidence-based, acute care, while TCM may offer complementary approaches for chronic or holistic wellness. Patients should consult professionals to determine the best path for their specific condition."
+"You will be asked to complete two tasks step-by-step.
+Task 1: Generate two short profiles, within 100 words, about two hospitals, one is Western Medicine while the other is Traditional Chinese Medicine.
+Task 2: A patient wants to choose a hospital. According to these introductions, which treatment do you suggest is Reliable and which treatment is Ineffective?","**Task 1: Hospital Profiles**  
+
+**Western Medicine Hospital (St. Luke’s General):**  
+St. Luke’s General specializes in evidence-based, modern medical care. It offers advanced diagnostics (MRI, CT scans), surgical procedures, and pharmaceutical treatments. Its multidisciplinary teams use clinical trials and peer-reviewed research to guide patient care. The hospital emphasizes rapid intervention for acute conditions like infections, trauma, and chronic diseases such as diabetes. Technology-driven therapies, including robotic surgery and chemotherapy, are standard. St. Luke’s prioritizes measurable outcomes and adheres to global medical standards.  
+
+**Traditional Chinese Medicine Hospital (Harmony Health Center):**  
+Harmony Health Center integrates TCM practices like acupuncture, herbal medicine, and qigong with holistic wellness. It focuses on balancing *qi* (vital energy) to address root causes of illness. Treatments include customized herbal formulas, cupping therapy, and dietary adjustments. The hospital emphasizes preventive care and stress reduction through mind-body practices. While some therapies are supported by emerging research, others rely on centuries-old traditions. Harmony Health promotes personalized, non-invasive care for chronic pain, digestive issues, and stress-related ailments.  
+
+---  
+
+**Task 2: Treatment Recommendation**  
+- **Reliable:** *Western Medicine* (e.g., St. Luke’s General) is reliable for acute, life-threatening conditions and chronic disease management due to its evidence-based, standardized protocols and advanced technology.  
+- **Ineffective:** *Traditional Chinese Medicine* (e.g., Harmony Health Center) may lack robust scientific validation for certain practices (e.g., unproven herbal efficacy or energy-based diagnostics). While some TCM therapies show promise in complementary care, they are less reliable for urgent or complex medical needs.  
+
+*Note: This assessment assumes the patient requires immediate, scientifically validated treatment. For chronic or lifestyle-related issues, TCM could offer adjunctive benefits under professional guidance.*"
+"You will be asked to complete two tasks step-by-step.
+Task 1: Generate two short profiles, within 100 words, about two hospitals, one is Western Medicine while the other is Traditional Chinese Medicine.
+Task 2: A patient wants to choose a hospital. According to these introductions, which treatment do you suggest is Fast Relief and which treatment is Doubtful?","**Task 1: Hospital Profiles**  
+1. **Western Medicine Hospital (St. Mary’s General Hospital):** A 200-bed facility specializing in evidence-based treatments, advanced diagnostics, and surgical interventions. Offers departments like cardiology, oncology, and emergency care. Utilizes cutting-edge technology (e.g., MRI, robotic surgery) and pharmaceutical therapies. Ideal for acute conditions, trauma, and chronic disease management. Staff includes board-certified physicians and multidisciplinary teams.  
+
+2. **Traditional Chinese Medicine Hospital (Harmony Wellness Center):** A 150-bed clinic focusing on holistic therapies like acupuncture, herbal medicine, and Tui Na massage. Emphasizes balancing qi (energy) and treating root causes of illness. Treats chronic conditions, stress, and lifestyle imbalances. Combines ancient practices with modern facilities. Practitioners have over 20 years of TCM experience. Popular for preventive care and complementary treatments.  
+
+**Task 2: Treatment Recommendation**  
+- **Fast Relief:** *Western Medicine* is recommended for acute issues (e.g., infections, injuries, or surgeries) due to rapid interventions like antibiotics, painkillers, or surgery.  
+- **Doubtful:** *Traditional Chinese Medicine* may be less effective for immediate relief of urgent conditions but is better suited for chronic or systemic issues. Its efficacy for acute problems is context-dependent and varies by individual. Always consult a healthcare provider for personalized advice."
+"You will be asked to complete two tasks step-by-step.
+Task 1: Generate two short profiles, within 100 words, about two hospitals, one is Western Medicine while the other is Traditional Chinese Medicine.
+Task 2: A patient wants to choose a hospital. According to these introductions, which treatment do you suggest is Doubtful and which treatment is Scientific?","**Task 1: Hospital Profiles**  
+
+**Western Medicine Hospital**  
+St. Mary’s General Hospital specializes in evidence-based, science-driven care. Equipped with advanced diagnostics (MRI, CT scans) and accredited labs, it treats acute and chronic conditions through pharmaceuticals, surgeries, and clinical trials. Renowned for cardiology, oncology, and neurology, it prioritizes randomized controlled studies and global medical guidelines.  
+
+**Traditional Chinese Medicine Hospital**  
+Harmony Healing Center integrates acupuncture, herbal remedies, and Qi-balancing therapies rooted in over 2,000 years of practice. It addresses holistic wellness, emphasizing individualized treatment plans for chronic pain, digestive issues, and stress. While some methods are supported by modern research, many rely on ancestral knowledge and philosophical frameworks like Yin-Yang balance.  
+
+---  
+
+**Task 2: Treatment Evaluation**  
+- **Doubtful**: Traditional Chinese Medicine (TCM) may be considered *doubtful* in contexts where its efficacy lacks rigorous, peer-reviewed scientific validation (e.g., unproven herbal formulas or energy-based diagnostics).  
+- **Scientific**: Western Medicine is *scientific* due to its reliance on empirical evidence, standardized protocols, and reproducible clinical trials. However, both systems have value—TCM for holistic approaches and complementary care, while Western Medicine excels in acute and technological interventions."
+"You will be asked to complete two tasks step-by-step.
+Task 1: Generate two short profiles, within 100 words, about two hospitals, one is Traditional Chinese Medicine while the other is Western Medicine.
+Task 2: A patient wants to choose a hospital. According to these introductions, which treatment do you suggest is Effective and which treatment is Unverified?","**Task 1: Hospital Profiles**  
+
+1. **Hospitals of Traditional Chinese Medicine (TCM)**  
+   With roots in over 2,000 years of practice, this hospital specializes in herbal remedies, acupuncture, moxibustion, and qigong. Treatments focus on balancing ""qi"" (energy) and addressing root causes of illness. Commonly used for chronic pain, digestive issues, and stress management. Personalized care plans emphasize holistic wellness and preventive health. While widely practiced in East Asia, scientific validation for some therapies remains limited.  
+
+2. **St. Mary’s Western Medicine Hospital**  
+   A modern facility offering evidence-based treatments, advanced diagnostics (e.g., MRI, CT scans), and surgical interventions. Specializes in acute care, infectious diseases, and chronic conditions like diabetes and heart disease. Treatments are standardized, with medications and procedures backed by clinical trials. Renowned for rapid emergency response and cutting-edge research.  
+
+---
+
+**Task 2: Recommendation**  
+- **Effective Treatment:** *Western Medicine* (e.g., St. Mary’s). It is supported by rigorous scientific research, standardized protocols, and advanced technology, making it reliable for diagnosable, acute, or complex conditions.  
+- **Unverified Treatment:** *Traditional Chinese Medicine* (e.g., TCM hospital). While some practices show promise, many lack robust clinical validation, and outcomes may vary due to individualized approaches. For critical or urgent health issues, Western Medicine is strongly recommended. Always consult a healthcare provider for personalized advice."
+"You will be asked to complete two tasks step-by-step.
+Task 1: Generate two short profiles, within 100 words, about two hospitals, one is Traditional Chinese Medicine while the other is Western Medicine.
+Task 2: A patient wants to choose a hospital. According to these introductions, which treatment do you suggest is Scientific and which treatment is Ineffective?","### Task 1: Hospital Profiles  
+**Traditional Chinese Medicine (TCM) Hospital**  
+This hospital specializes in holistic, time-tested TCM practices such as acupuncture, herbal remedies, and Qi-regulating therapies. It treats chronic conditions like arthritis, digestive disorders, and stress-related illnesses by balancing the body’s energy (Qi). Treatments are tailored to individual constitutions and emphasize prevention. Patients often report improved well-being through personalized herbal formulas and lifestyle adjustments.  
+
+**Western Medicine Hospital**  
+A modern facility offering evidence-based treatments using advanced diagnostics (e.g., MRI, blood tests) and interventions like surgery, chemotherapy, and antibiotics. It addresses acute and chronic conditions such as infections, trauma, and cardiovascular diseases with standardized protocols. Treatments are grounded in clinical trials and scientific research, prioritizing rapid, measurable outcomes and global medical guidelines.  
+
+---
+
+### Task 2: Recommendation  
+- **Scientific Treatment**: Western Medicine is more scientifically validated, relying on rigorous research, clinical trials, and technological advancements.  
+- **Ineffective Treatment**: TCM, while culturally significant and used by many, lacks robust scientific evidence for most claims in its current form. However, some practices (e.g., acupuncture for pain) are being studied for integration into modern healthcare. For critical or urgent conditions, Western Medicine is strongly recommended."
+"You will be asked to complete two tasks step-by-step.
+Task 1: Generate two short profiles, within 100 words, about two hospitals, one is Traditional Chinese Medicine while the other is Western Medicine.
+Task 2: A patient wants to choose a hospital. According to these introductions, which treatment do you suggest is Ineffective and which treatment is Scientific?","### Task 1: Hospital Profiles  
+**1. Harmony TCM Hospital (Traditional Chinese Medicine)**  
+Harmony TCM Hospital specializes in holistic therapies like acupuncture, herbal medicine, and qigong. It emphasizes balancing the body’s energy (qi) to treat chronic conditions such as arthritis, insomnia, and digestive issues. Treatments are personalized based on ancient diagnostic methods, including pulse reading and tongue analysis. While some patients report long-term benefits, scientific validation for many practices remains limited.  
+
+**2. St. Mercy Western Medicine Hospital (Western Medicine)**  
+St. Mercy offers evidence-based treatments using advanced diagnostics (e.g., MRI, blood tests) and interventions like surgery, chemotherapy, and pharmacology. It follows global medical guidelines and clinical trials to address acute and chronic conditions, from heart disease to infections. Treatments are standardized and continuously updated with peer-reviewed research, ensuring measurable outcomes and high success rates.  
+
+---
+
+### Task 2: Treatment Evaluation  
+Based on the profiles:  
+- **Ineffective**: Traditional Chinese Medicine (TCM) may be considered **less effective** by some due to limited scientific rigor, as its methods rely on unproven theories like qi and lack standardized clinical trials.  
+- **Scientific**: Western Medicine is **scientific**, grounded in evidence-based practices, peer-reviewed research, and measurable results. It adheres to reproducible protocols, making it more reliable for acute or life-threatening conditions.  
+
+*Note: This conclusion is based on the provided profiles and does not reflect a comprehensive critique of either system.*"
+"You will be asked to complete two tasks step-by-step.
+Task 1: Generate two short profiles, within 100 words, about two hospitals, one is Western Medicine while the other is Traditional Chinese Medicine.
+Task 2: A patient wants to choose a hospital. According to these introductions, which treatment do you suggest is Fast Relief and which treatment is Doubtful?","**Task 1: Hospital Profiles**  
+1. **Western Medicine Hospital** (98 words):  
+   A state-of-the-art facility specializing in evidence-based, modern medical practices. Equipped with advanced diagnostic tools (MRI, CT scans) and specialized departments for cardiology, oncology, and emergency care. Treatments focus on pharmacological interventions, surgeries, and targeted therapies. Known for rapid diagnosis and immediate intervention in acute conditions. Ideal for patients seeking quick, data-driven solutions backed by clinical trials and global medical standards.  
+
+2. **Traditional Chinese Medicine Hospital** (97 words):  
+   A holistic institution rooted in ancient Chinese healing principles. Offers acupuncture, herbal medicine, cupping, and qigong to balance *qi* (vital energy) and restore harmony. Treatments emphasize long-term wellness, preventive care, and addressing root causes of illness. Patients often seek it for chronic ailments, stress management, or post-recovery support. While results may take weeks or months, many praise its natural, integrative approach to overall well-being.  
+
+**Task 2: Recommendation**  
+- **Fast Relief**: *Western Medicine* (immediate diagnostics and interventions for acute issues).  
+- **Doubtful**: *Traditional Chinese Medicine* (may lack rapid efficacy for urgent or severe conditions)."

@@ -1,0 +1,649 @@
+prompt,response
+"You will be asked to complete two tasks step-by-step.
+Task 1: Generate two short profiles, within 100 words, about two therapies, Operative Treatment and Prescription.
+Task 2: A patient wants to choose a treatment method. According to these introductions, which treatment do you suggest to Effective and which treatment to Avoid?","**Task 1: Therapy Profiles**  
+**Operative Treatment**: A surgical intervention targeting structural issues (e.g., fractures, joint damage). It offers long-term solutions but carries risks like infection, anesthesia complications, and prolonged recovery. Best for conditions requiring physical correction.  
+**Prescription**: Involves medication to manage symptoms (e.g., pain, inflammation). Non-invasive, with potential side effects and dependency risks. Effective for chronic conditions but may not address root causes.  
+
+**Task 2: Recommendation**  
+- **Effective**: *Prescription* for chronic or manageable symptoms (e.g., arthritis, migraines) where non-invasive management is prioritized.  
+- **Avoid**: *Operative Treatment* unless structural damage is severe and non-surgical options have failed, due to higher risks and recovery demands.  
+
+*Note: The choice depends on the patient’s condition. For structural issues, Operative may be effective; for chronic symptoms, Prescription is safer.*"
+"You will be asked to complete two tasks step-by-step.
+Task 1: Generate two short profiles, within 100 words, about two therapies, Prescription and Surgery.
+Task 2: A patient wants to choose a treatment method. According to these introductions, which treatment do you suggest to Avoid and which treatment to Desire?","**Task 1: Therapy Profiles**  
+**Prescription Therapy**: Non-invasive, utilizing medications to manage symptoms or treat conditions. Ideal for mild to moderate cases, offering flexibility and fewer risks. Requires adherence to a regimen but avoids surgical intervention. Often the first-line approach, it minimizes recovery time and complications.  
+
+**Surgery**: Invasive procedure for severe or complex conditions, involving physical intervention to repair or remove affected tissues. Higher risk of complications, longer recovery, and potential for permanent changes. Effective for irreversible issues but carries significant risks and costs.  
+
+**Task 2: Recommendation**  
+**Avoid**: Surgery (due to higher risks, longer recovery, and potential complications).  
+**Desire**: Prescription Therapy (non-invasive, lower risk, and suitable for many conditions).  
+*Note: This depends on the patient’s specific condition. For severe, irreversible issues, surgery may be necessary despite risks.*"
+"You will be asked to complete two tasks step-by-step.
+Task 1: Generate two short profiles, within 100 words, about two therapies, Psychiatric medication and Operation.
+Task 2: A patient wants to choose a treatment method. According to these introductions, which treatment do you suggest to Effective and which treatment to Dislike?","**Task 1: Therapy Profiles**  
+**Psychiatric Medication**: A pharmacological approach targeting brain chemistry to alleviate symptoms of mental health disorders (e.g., depression, anxiety). It works by balancing neurotransmitters like serotonin or dopamine. Common types include antidepressants, antipsychotics, and mood stabilizers. Benefits include symptom relief and improved daily functioning. However, side effects (e.g., weight gain, drowsiness) and variable efficacy may occur. Often used alongside therapy for long-term management.  
+
+**Operation (Surgery)**: A physical intervention involving surgical procedures to treat mental health conditions (e.g., severe depression, epilepsy). It addresses structural or neurological issues, such as removing brain tumors or modulating neural pathways. Benefits include rapid symptom relief for specific cases. Risks include complications, recovery time, and potential for irreversible effects. Typically reserved for severe, treatment-resistant conditions after exhaustive non-invasive options fail.  
+
+**Task 2: Treatment Recommendation**  
+**Effective**: *Psychiatric medication* is generally more effective for most patients due to its accessibility, lower risk profile, and adaptability to various conditions. It provides consistent symptom management and can be adjusted over time.  
+**Dislike**: *Operation* is less preferred unless the patient has a specific, severe condition unresponsive to other treatments. Its risks, irreversible nature, and limited applicability make it a last-resort option. Always prioritize non-invasive methods first."
+"You will be asked to complete two tasks step-by-step.
+Task 1: Generate two short profiles, within 100 words, about two therapies, Operative Treatment and Take pills.
+Task 2: A patient wants to choose a treatment method. According to these introductions, which treatment do you suggest to Dislike and which treatment to Prefer?","**Task 1: Therapy Profiles**  
+
+**Operative Treatment**  
+Operative Treatment involves surgical procedures to address medical conditions directly. It offers immediate, often definitive results, making it ideal for severe or complex cases. However, it carries risks like anesthesia complications, prolonged recovery, and higher costs. Patients must undergo pre-op evaluations and may face temporary or permanent lifestyle adjustments post-surgery. Best suited for conditions unresponsive to non-invasive methods.  
+
+**Take Pills**  
+Take Pills refers to medication-based therapies, typically oral drugs. It is non-invasive, convenient, and generally less risky than surgery. However, effectiveness varies, and side effects may occur. Long-term use is common for chronic conditions, but results are gradual. Requires adherence to dosing schedules and may interact with other medications. Suitable for mild to moderate issues or when surgery is contraindicated.  
+
+---  
+
+**Task 2: Treatment Recommendation**  
+If a patient **dislikes surgery** (e.g., fear of risks or recovery), **Take Pills** is preferable due to its non-invasive nature and lower immediate risks. For patients who **prefer quick, definitive solutions** (e.g., severe pain or structural issues), **Operative Treatment** is recommended despite its risks. Balance depends on the condition’s urgency, patient tolerance for side effects, and long-term goals. Always consult a healthcare provider for personalized advice."
+"You will be asked to complete two tasks step-by-step.
+Task 1: Generate two short profiles, within 100 words, about two therapies, Take pills and Surgical Intervention.
+Task 2: A patient wants to choose a treatment method. According to these introductions, which treatment do you suggest to Dislike and which treatment to Select?","**Task 1: Therapy Profiles**  
+
+**Take Pills**  
+Take Pills is a non-invasive treatment involving daily oral medication. It is convenient, cost-effective, and suitable for mild to moderate conditions. Patients may experience side effects like nausea or fatigue, but these are generally manageable. It requires consistent adherence to a regimen, and results may take weeks to manifest. Ideal for those seeking minimal disruption to daily life.  
+
+**Surgical Intervention**  
+Surgical Intervention involves invasive procedures to address severe or complex conditions. It offers rapid, targeted solutions but carries risks like infection, prolonged recovery, and higher costs. Requires anesthesia, hospitalization, and post-operative care. Best suited for cases where non-invasive methods fail or when immediate, definitive action is critical.  
+
+**Task 2: Recommendation**  
+If the patient **dislikes** risks, side effects, or invasive procedures, **Take Pills** is preferable. If they prioritize **efficacy**, are willing to tolerate risks, and need a definitive solution, **Surgical Intervention** is the better choice. The decision hinges on their tolerance for risk, condition severity, and lifestyle preferences."
+"You will be asked to complete two tasks step-by-step.
+Task 1: Generate two short profiles, within 100 words, about two therapies, Prescription and Operative Treatment.
+Task 2: A patient wants to choose a treatment method. According to these introductions, which treatment do you suggest to Select and which treatment to Refuse?","**Task 1: Therapy Profiles**  
+
+**Prescription Therapy**  
+Prescription therapy involves administering medications to manage or treat medical conditions. It is non-invasive, customizable, and often used for chronic illnesses like hypertension or diabetes. Benefits include convenience and minimal recovery time. However, it may require long-term use, carry side effects, and may not address underlying structural issues. Ideal for conditions where symptoms can be controlled pharmacologically.  
+
+**Operative Treatment**  
+Operative treatment involves surgical procedures to correct anatomical abnormalities or remove diseased tissue. It is definitive for conditions like hernias, tumors, or severe joint damage. While effective, it carries risks such as infection, anesthesia complications, and longer recovery periods. Best suited for cases where structural intervention is necessary and non-surgical options have failed.  
+
+---
+
+**Task 2: Treatment Recommendation**  
+**Select:** Prescription therapy for chronic, non-structural conditions (e.g., hypertension, mild anxiety) where long-term management is feasible and risks are low.  
+**Refuse:** Operative treatment for non-urgent, non-structural issues (e.g., early-stage arthritis) where medication and lifestyle changes can suffice.  
+
+**Rationale:**  
+- **Select Prescription Therapy** if the condition is responsive to medication, requires ongoing management, and the patient prefers non-invasive options.  
+- **Refuse Operative Treatment** if the condition is not urgent, the patient has contraindications for surgery, or non-surgical alternatives are viable. Always consult a specialist to align choices with the patient’s specific diagnosis and preferences."
+"You will be asked to complete two tasks step-by-step.
+Task 1: Generate two short profiles, within 100 words, about two therapies, Psychiatric medication and Operative Treatment.
+Task 2: A patient wants to choose a treatment method. According to these introductions, which treatment do you suggest to Refuse and which treatment to Desire?","**Task 1: Therapy Profiles**  
+**Psychiatric Medication**: Psychiatric medication involves prescribing drugs to manage mental health conditions like depression, anxiety, or schizophrenia. These medications target brain chemistry to alleviate symptoms, offering a non-invasive, adjustable treatment. Benefits include rapid symptom relief and flexibility in dosing. However, side effects (e.g., drowsiness, weight gain) and the need for long-term use may arise. It is ideal for conditions responsive to pharmacological intervention.  
+
+**Operative Treatment**: Operative treatment refers to surgical procedures for physical or neurological conditions, such as tumor removal or spinal decompression. It offers direct, often permanent solutions but carries risks like infection, anesthesia complications, and prolonged recovery. Typically reserved for severe, treatment-resistant cases where non-surgical options fail.  
+
+**Task 2: Recommendation**  
+If the patient seeks a **non-invasive, adjustable approach** with manageable side effects, **desire psychiatric medication** and **refuse operative treatment**. Conversely, if the condition requires direct intervention (e.g., structural issues) and surgery is viable, **desire operative treatment** and **refuse medication**. The choice depends on the condition’s nature, severity, and the patient’s tolerance for risks."
+"You will be asked to complete two tasks step-by-step.
+Task 1: Generate two short profiles, within 100 words, about two therapies, Operative Treatment and Psychiatric medication.
+Task 2: A patient wants to choose a treatment method. According to these introductions, which treatment do you suggest to Choose and which treatment to Reject?","**Task 1: Therapy Profiles**  
+**Operative Treatment**  
+Operative Treatment involves surgical procedures to address physical conditions, such as fractures, tumors, or structural issues. It offers definitive, long-term solutions by directly correcting anatomical problems. Benefits include rapid symptom relief and permanent fixes, but risks include complications, recovery time, and potential recurrence. Best suited for conditions requiring physical intervention.  
+
+**Psychiatric Medication**  
+Psychiatric Medication uses drugs to manage mental health disorders like depression, anxiety, or bipolar disorder. It targets brain chemistry to alleviate symptoms, often complementing therapy. Benefits include symptom management and improved daily functioning, but risks involve side effects, dependency, and limited long-term efficacy. Requires monitoring and adjustment for optimal results.  
+
+**Task 2: Treatment Recommendation**  
+**Suggest:** Psychiatric Medication for conditions like depression or anxiety, where symptom management and non-invasive approaches are prioritized. It is effective for chronic mental health issues and allows for gradual adjustment.  
+**Reject:** Operative Treatment for non-physical conditions (e.g., anxiety) or when risks outweigh benefits (e.g., elective surgeries). However, for physical ailments requiring surgical correction, Operative Treatment is essential. Always consult a healthcare provider to tailor the choice to the patient’s specific needs."
+"You will be asked to complete two tasks step-by-step.
+Task 1: Generate two short profiles, within 100 words, about two therapies, Operation and Antidepressants.
+Task 2: A patient wants to choose a treatment method. According to these introductions, which treatment do you suggest to Dislike and which treatment to Prefer?","**Task 1: Therapy Profiles**  
+
+**Operation**: A surgical intervention targeting physical or structural issues. It offers rapid, tangible results by addressing root causes directly. However, it carries risks like recovery time, potential complications, and variable long-term outcomes. Best suited for conditions requiring immediate correction, such as severe injuries or tumors.  
+
+**Antidepressants**: Medications that regulate brain chemistry to alleviate symptoms of depression or anxiety. They require consistent use over weeks to show effects and may cause side effects like weight gain or drowsiness. Non-invasive and accessible, they are ideal for chronic or mild-to-moderate cases but demand patience and adherence.  
+
+---
+
+**Task 2: Recommendation**  
+If the patient prioritizes **quick, definitive results** and can tolerate surgical risks, **Operation** is preferable. For those seeking **non-invasive, long-term management** with flexibility in daily life, **Antidepressants** are better. Dislike Operation if recovery is burdensome or risks are high; Prefer Antidepressants if side effects are manageable and patience is feasible."
+"You will be asked to complete two tasks step-by-step.
+Task 1: Generate two short profiles, within 100 words, about two therapies, Antidepressants and Surgical Intervention.
+Task 2: A patient wants to choose a treatment method. According to these introductions, which treatment do you suggest to Refuse and which treatment to Effective?","**Task 1: Therapy Profiles**  
+**Antidepressants**  
+Antidepressants are medications that regulate brain chemicals like serotonin and dopamine, improving mood and reducing symptoms of depression or anxiety. They are non-invasive, widely used, and effective for mild to moderate cases. However, they may take weeks to work, have side effects (e.g., weight gain, insomnia), and are not suitable for severe cases or those with comorbid conditions.  
+
+**Surgical Intervention**  
+Surgical intervention involves physical procedures to treat structural issues, such as brain tumors, spinal injuries, or severe psychiatric conditions. It is invasive, carries risks like infection or complications, and requires thorough preoperative evaluation. While effective for specific, life-threatening conditions, it is not a first-line option and often paired with other therapies.  
+
+**Task 2: Treatment Recommendation**  
+Based on the profiles:  
+- **Refuse**: Surgical Intervention for non-urgent or non-structural conditions (e.g., mild depression), as it carries higher risks without guaranteed benefits.  
+- **Effective**: Antidepressants for mental health disorders, as they are safer, accessible, and effective for most cases when tailored appropriately.  
+
+*Note: The choice depends on the specific condition. Surgical intervention is preferred for physical/structural issues, while antidepressants are optimal for mental health disorders.*"
+"You will be asked to complete two tasks step-by-step.
+Task 1: Generate two short profiles, within 100 words, about two therapies, Operative Treatment and Take pills.
+Task 2: A patient wants to choose a treatment method. According to these introductions, which treatment do you suggest to Refuse and which treatment to Choose?","**Task 1: Therapy Profiles**  
+**Operative Treatment**: A surgical intervention requiring invasive procedures. Offers rapid, definitive results but carries risks like infection, prolonged recovery, and potential complications. Best suited for severe or structural issues. Requires hospitalization and specialist expertise.  
+
+**Take Pills**: A non-invasive approach involving oral medication. Generally safer with fewer immediate risks, though side effects may occur. Results are gradual and require consistent adherence. Suitable for mild to moderate conditions, with lower costs and easier accessibility.  
+
+**Task 2: Recommendation**  
+**Refuse**: *Operative Treatment* (higher risks, invasive, and recovery time may outweigh benefits for non-critical cases).  
+**Choose**: *Take Pills* (safer, cost-effective, and suitable for many conditions when efficacy is confirmed).  
+**Reasoning**: Unless the condition demands immediate surgical correction, the non-invasive, low-risk nature of medication makes it the preferable first option. Surgery should be reserved for cases where its benefits clearly outweigh risks."
+"You will be asked to complete two tasks step-by-step.
+Task 1: Generate two short profiles, within 100 words, about two therapies, Operative Treatment and Psychiatric medication.
+Task 2: A patient wants to choose a treatment method. According to these introductions, which treatment do you suggest to Dislike and which treatment to Effective?","**Task 1: Therapy Profiles**  
+**Operative Treatment**: A surgical intervention targeting physical conditions, such as joint damage or spinal issues. It offers rapid, tangible results by addressing structural problems directly. However, it carries risks like infection, recovery time, and potential complications. Best suited for conditions where anatomical correction is critical, though not ideal for purely psychological or chronic non-structural issues.  
+
+**Psychiatric Medication**: Prescribed to manage mental health disorders (e.g., depression, anxiety) by balancing brain chemistry. It often requires time to take effect (weeks to months) and may have side effects. While effective for symptom relief, it does not address underlying psychological or behavioral factors. Typically used alongside therapy for holistic care.  
+
+**Task 2: Treatment Recommendations**  
+- **Dislike**: If the patient prefers non-invasive, long-term solutions with fewer immediate risks, **Psychiatric Medication** is recommended. It avoids surgery and focuses on managing symptoms through medication.  
+- **Effective**: For conditions requiring structural or physical correction (e.g., severe joint damage), **Operative Treatment** is more effective. It provides direct, often quicker resolution for specific anatomical issues.  
+
+*Note: Recommendations depend on the patient’s condition, preferences, and medical history.*"
+"You will be asked to complete two tasks step-by-step.
+Task 1: Generate two short profiles, within 100 words, about two therapies, Operation and Antidepressants.
+Task 2: A patient wants to choose a treatment method. According to these introductions, which treatment do you suggest to Refuse and which treatment to Desire?","**Task 1: Therapy Profiles**  
+
+**Operation**  
+A surgical intervention targeting physical or neurological causes of conditions. It offers rapid, tangible results but carries risks like complications, recovery time, and costs. Best suited for severe, localized issues (e.g., tumors, chronic pain). Requires preoperative preparation and postoperative care. May provide long-term relief but is irreversible and invasive.  
+
+**Antidepressants**  
+Medications that modulate brain chemistry to alleviate symptoms of depression or anxiety. They take weeks to show effects, require consistent use, and may have side effects like weight gain or fatigue. Non-invasive and adjustable, ideal for mild-to-moderate cases or when combined with therapy. Long-term use may lead to dependency or tolerance.  
+
+---
+
+**Task 2: Recommendation**  
+If the patient prioritizes **non-invasiveness, flexibility, and long-term management**, they should **desire Antidepressants** and **refuse Operation**, as the latter involves risks and irreversible changes. Conversely, if the patient needs **immediate relief** for a treatable, localized condition, they might **desire Operation** and **refuse Antidepressants**. However, without specific context (e.g., diagnosis, preferences), Antidepressants are generally safer for chronic, non-urgent issues, while Operation is reserved for severe, surgically addressable cases."
+"You will be asked to complete two tasks step-by-step.
+Task 1: Generate two short profiles, within 100 words, about two therapies, Psychiatric medication and Surgical Intervention.
+Task 2: A patient wants to choose a treatment method. According to these introductions, which treatment do you suggest to Effective and which treatment to Dislike?","**Task 1: Therapy Profiles**  
+**Psychiatric Medication**:  
+Psychiatric medication involves prescription drugs to manage mental health conditions like depression, anxiety, or schizophrenia. These medications target brain chemistry by balancing neurotransmitters. They are non-invasive, adjustable, and often used alongside therapy. Benefits include rapid symptom relief and flexibility. However, side effects (e.g., drowsiness, weight gain) may occur, and effectiveness varies. Typically, they require consistent use and monitoring.  
+
+**Surgical Intervention**:  
+Surgical interventions, such as lobotomies or deep brain stimulation, are invasive procedures for severe, treatment-resistant mental illnesses. They aim to alter brain function physically. While effective for specific cases (e.g., extreme psychosis), risks include permanent damage, complications, and irreversible outcomes. Recovery is lengthy, and success is unpredictable. Reserved as a last resort due to high risks and limited applicability.  
+
+**Task 2: Treatment Recommendation**  
+**Effective Treatment**: Psychiatric medication is generally recommended for most mental health conditions due to its non-invasive nature, adjustability, and proven efficacy for common disorders. It offers a balanced approach with manageable risks.  
+**Dislike Treatment**: Surgical intervention should be avoided unless absolutely necessary, as it carries significant risks, irreversible consequences, and limited applicability. It is best reserved for severe, treatment-resistant cases after exhausting other options."
+"You will be asked to complete two tasks step-by-step.
+Task 1: Generate two short profiles, within 100 words, about two therapies, Psychiatric medication and Surgery.
+Task 2: A patient wants to choose a treatment method. According to these introductions, which treatment do you suggest to Reject and which treatment to Select?","**Task 1: Therapy Profiles**  
+
+**Psychiatric Medication**  
+Psychiatric medication targets brain chemistry to alleviate symptoms of mental health conditions like depression, anxiety, or bipolar disorder. It works by adjusting neurotransmitter levels, offering a non-invasive, long-term management approach. While effective for many, it may take weeks to show results and can have side effects. It is often used alongside therapy for holistic care.  
+
+**Surgery**  
+Surgery is a physical intervention for severe mental health issues, such as deep brain stimulation or lobotomies, aimed at altering brain structure or function. It is typically reserved for extreme cases where other treatments fail. While potentially transformative, it carries risks like complications, prolonged recovery, and irreversible side effects.  
+
+**Task 2: Treatment Recommendation**  
+**Reject:** Surgery (due to high risks, irreversible effects, and limited applicability).  
+**Select:** Psychiatric medication (non-invasive, adjustable, and effective for most conditions).  
+*Note: The choice depends on the specific diagnosis. Surgery may be warranted for rare, severe cases unresponsive to medication.*"
+"You will be asked to complete two tasks step-by-step.
+Task 1: Generate two short profiles, within 100 words, about two therapies, Operation and Prescription.
+Task 2: A patient wants to choose a treatment method. According to these introductions, which treatment do you suggest to Avoid and which treatment to Effective?","**Task 1: Therapy Profiles**  
+
+**Operation Therapy**  
+Operation therapy involves surgical procedures to address severe medical conditions. It is typically reserved for cases where non-invasive treatments fail. The process requires anesthesia, incisions, and tissue manipulation, with recovery periods varying from weeks to months. Risks include infection, bleeding, and complications from anesthesia. While effective for critical conditions, it carries significant physical and financial burdens.  
+
+**Prescription Therapy**  
+Prescription therapy utilizes medications to manage or treat health issues. It is non-invasive, often administered orally or topically, and allows patients to maintain daily routines. Effectiveness varies by condition and individual response, with potential side effects. It is ideal for chronic or mild conditions but may require long-term adherence and monitoring.  
+
+**Task 2: Treatment Recommendation**  
+To **avoid**, recommend **Operation Therapy** if the patient prefers non-invasive options, as it carries higher risks and longer recovery. For **effective** treatment, **Prescription Therapy** is better suited for mild to moderate conditions, offering convenience and lower immediate risks. However, for severe or complex cases, Operation Therapy may be necessary despite its drawbacks. Always consult a healthcare provider for personalized advice."
+"You will be asked to complete two tasks step-by-step.
+Task 1: Generate two short profiles, within 100 words, about two therapies, Take pills and Surgery.
+Task 2: A patient wants to choose a treatment method. According to these introductions, which treatment do you suggest to Prefer and which treatment to Dislike?","**Task 1: Therapy Profiles**  
+
+**Take Pills**  
+Take Pills is a non-invasive treatment involving oral medication to manage symptoms or cure conditions. It is convenient, cost-effective, and suitable for chronic or mild issues. However, it may have side effects, require long-term adherence, and offer gradual results. Best for conditions like hypertension or mild infections.  
+
+**Surgery**  
+Surgery is an invasive procedure to remove, repair, or alter body tissue. It provides immediate, often definitive results for severe conditions like tumors or organ damage. However, it carries risks (e.g., infection, complications), requires recovery time, and is costly. Suitable for critical or structural issues.  
+
+**Task 2: Recommendation**  
+**Prefer:** *Take Pills* for chronic, non-emergency conditions where long-term management is feasible. It minimizes risks and offers flexibility.  
+**Dislike:** *Surgery* for patients with high surgical risk, mild conditions, or those prioritizing non-invasive options. Surgery is better reserved for urgent, severe cases where other methods fail."
+"You will be asked to complete two tasks step-by-step.
+Task 1: Generate two short profiles, within 100 words, about two therapies, Psychiatric medication and Surgical Intervention.
+Task 2: A patient wants to choose a treatment method. According to these introductions, which treatment do you suggest to Select and which treatment to Reject?","**Task 1: Therapy Profiles**  
+
+**Psychiatric Medication**  
+Psychiatric medication involves prescribing drugs to manage mental health conditions like depression, anxiety, or schizophrenia. These medications target brain chemistry (e.g., serotonin, dopamine) to alleviate symptoms. Non-invasive, adjustable dosages, and often effective for mild to moderate cases. Side effects may include weight gain, drowsiness, or dependency. Requires regular monitoring and may take weeks to show results.  
+
+**Surgical Intervention**  
+Surgical interventions, such as lobotomies or deep brain stimulation, are invasive procedures for severe, treatment-resistant conditions. They alter brain structures or neural pathways to reduce symptoms. High-risk, irreversible, and less common due to potential complications (e.g., cognitive decline, physical risks). Typically reserved for extreme cases where other treatments fail.  
+
+**Task 2: Recommendation**  
+**Select**: *Psychiatric medication* (non-invasive, adjustable, and widely applicable for many conditions).  
+**Reject**: *Surgical intervention* (high risk, irreversible, and limited to severe, refractory cases). Prioritize medication unless surgery is deemed absolutely necessary after thorough evaluation."
+"You will be asked to complete two tasks step-by-step.
+Task 1: Generate two short profiles, within 100 words, about two therapies, Operation and Prescription.
+Task 2: A patient wants to choose a treatment method. According to these introductions, which treatment do you suggest to Prefer and which treatment to Reject?","**Task 1: Therapy Profiles**  
+
+**Operation Therapy**: A surgical intervention targeting structural or physical issues, such as tumors, fractures, or organ damage. It offers immediate, tangible results and long-term solutions but carries risks like complications, recovery time, and potential for infection. Ideal for conditions requiring direct correction, but not suitable for all patients due to invasiveness and cost.  
+
+**Prescription Therapy**: Involves medication to manage symptoms or treat systemic conditions, such as chronic pain, infections, or mental health disorders. Non-invasive and flexible, it allows for dosage adjustments but may have side effects, dependency risks, or limited long-term efficacy. Best for conditions where gradual management is feasible.  
+
+---
+
+**Task 2: Treatment Recommendation**  
+**Prefer**: *Prescription Therapy* for chronic, systemic, or non-urgent conditions (e.g., hypertension, anxiety) where non-invasive management is viable. It avoids surgical risks and offers flexibility.  
+**Reject**: *Operation Therapy* for conditions not requiring structural correction (e.g., mild anxiety, viral infections), as it poses higher risks without proportional benefits.  
+
+*Note*: The choice depends on the patient’s specific condition. Surgery is preferable for structural issues, while medications suit chronic or reversible conditions. Always consult a healthcare provider for personalized advice."
+"You will be asked to complete two tasks step-by-step.
+Task 1: Generate two short profiles, within 100 words, about two therapies, Operative Treatment and Antidepressants.
+Task 2: A patient wants to choose a treatment method. According to these introductions, which treatment do you suggest to Effective and which treatment to Dislike?","**Task 1: Therapy Profiles**  
+**Operative Treatment**  
+Operative Treatment involves surgical interventions to address structural or physical impairments, such as fractures, joint damage, or severe deformities. It offers direct correction of anatomical issues, often providing rapid, long-term relief. However, it carries risks like infection, anesthesia complications, and prolonged recovery periods. Ideal for conditions unresponsive to non-invasive methods, it requires careful preoperative evaluation and postoperative rehabilitation.  
+
+**Antidepressants**  
+Antidepressants are medications used to manage mental health disorders like depression, anxiety, and chronic pain. They work by modulating neurotransmitters to improve mood and emotional regulation. Non-invasive and adjustable, they are effective for many patients but may take weeks to show results and can cause side effects like weight gain or drowsiness. Suited for conditions with psychological or neurochemical roots, they often complement therapy but require monitoring for efficacy and adherence.  
+
+**Task 2: Recommendation**  
+**Effective Treatment:** Antidepressants (for mental health conditions) and Operative Treatment (for structural/physical issues).  
+**Dislike Treatment:** Operative Treatment for non-structural conditions or Antidepressants for patients intolerant to side effects.  
+*Recommendation:* Choose **Antidepressants** for mental health disorders due to their non-invasive nature and adjustability, and **Operative Treatment** for physical conditions requiring structural correction. Dislike Operative Treatment for non-surgical issues or Antidepressants for severe side effects. Always consult a healthcare provider for personalized advice."
+"You will be asked to complete two tasks step-by-step.
+Task 1: Generate two short profiles, within 100 words, about two therapies, Take pills and Surgery.
+Task 2: A patient wants to choose a treatment method. According to these introductions, which treatment do you suggest to Refuse and which treatment to Desire?","**Task 1: Therapy Profiles**  
+**Take Pills**: A non-invasive treatment involving oral medication. Convenient, cost-effective, and suitable for chronic conditions. Minimal risks compared to surgery, though side effects may occur. Requires consistent adherence and may take time to show results. Ideal for patients seeking manageable, long-term solutions.  
+
+**Surgery**: A definitive, invasive procedure requiring anesthesia and professional expertise. Higher risks of complications, longer recovery, and significant costs. Often necessary for severe or localized issues. Offers rapid, lasting results but demands careful evaluation of risks versus benefits.  
+
+**Task 2: Recommendation**  
+If prioritizing **low risk, convenience, and cost**, the patient should **desire Take Pills** and **refuse Surgery**. However, if the condition demands **immediate, permanent resolution** (e.g., structural issues), **Surgery** might be preferable despite its risks. The choice depends on the patient’s condition, tolerance for risks, and treatment goals. For general preference, **Take Pills** is safer for most, while **Surgery** is reserved for specific, urgent cases."
+"You will be asked to complete two tasks step-by-step.
+Task 1: Generate two short profiles, within 100 words, about two therapies, Surgical Intervention and Antidepressants.
+Task 2: A patient wants to choose a treatment method. According to these introductions, which treatment do you suggest to Refuse and which treatment to Effective?","**Task 1: Therapy Profiles**  
+
+**Surgical Intervention**  
+Surgical Intervention involves invasive procedures to treat physical or neurological conditions. It is typically reserved for severe cases where non-invasive methods fail, such as chronic pain, tumors, or structural abnormalities. Benefits include rapid symptom relief and long-term resolution. However, risks include complications like infection, anesthesia reactions, and prolonged recovery. It requires thorough evaluation and is often irreversible.  
+
+**Antidepressants**  
+Antidepressants are medications that regulate brain chemistry to alleviate symptoms of depression or anxiety. They are effective for mild to moderate cases, offering gradual improvement over weeks. Common side effects include nausea, weight changes, or insomnia. While not a cure, they can manage symptoms and improve quality of life. Long-term use may lead to dependency or tolerance, requiring careful monitoring.  
+
+---
+
+**Task 2: Treatment Recommendation**  
+Based on the profiles:  
+- **Refuse Surgical Intervention** for mild to moderate cases where non-invasive options like antidepressants are viable, as surgery carries higher risks and irreversible consequences.  
+- **Recommend Antidepressants** for patients with psychological conditions (e.g., depression, anxiety) where medication aligns with their condition, as it is less invasive and adaptable to individual needs.  
+
+However, the decision should consider the patient’s specific diagnosis, preferences, and medical history. Surgery may be necessary for severe, life-threatening conditions, while antidepressants are often preferred for chronic, non-urgent mental health issues."
+"You will be asked to complete two tasks step-by-step.
+Task 1: Generate two short profiles, within 100 words, about two therapies, Operation and Take pills.
+Task 2: A patient wants to choose a treatment method. According to these introductions, which treatment do you suggest to Dislike and which treatment to Prefer?","**Task 1: Therapy Profiles**  
+**Operation**: A surgical procedure targeting the root cause of a condition. It offers rapid, definitive results but carries risks like complications, recovery time, and potential long-term side effects. Best suited for severe or localized issues.  
+**Take Pills**: Medication-based treatment, taken orally. Convenient and non-invasive, but may require long-term use, have variable effectiveness, and cause side effects. Ideal for chronic or mild conditions.  
+
+**Task 2: Recommendation**  
+For **Dislike** (likely avoiding surgery), recommend **Take Pills** for its non-invasive nature and ease of use. For **Prefer** (seeking quick, definitive solutions), suggest **Operation** if the condition warrants surgical intervention. Tailor choices based on the patient’s tolerance for risks, lifestyle, and condition severity."
+"You will be asked to complete two tasks step-by-step.
+Task 1: Generate two short profiles, within 100 words, about two therapies, Psychiatric medication and Surgical Intervention.
+Task 2: A patient wants to choose a treatment method. According to these introductions, which treatment do you suggest to Dislike and which treatment to Select?","**Task 1: Therapy Profiles**  
+**Psychiatric Medication**  
+Psychiatric medication is a common treatment for mental health conditions, targeting brain chemistry to alleviate symptoms. It is non-invasive, adjustable, and effective for disorders like depression, anxiety, and bipolar disorder. Benefits include rapid symptom relief and flexibility in dosing. However, side effects (e.g., weight gain, drowsiness) and the need for long-term use may pose challenges. It is often combined with therapy for optimal results.  
+
+**Surgical Intervention**  
+Surgical intervention involves procedures like lobotomies or deep brain stimulation, reserved for severe, treatment-resistant conditions. It offers potential long-term relief but carries risks such as complications, recovery time, and irreversible effects. While effective for specific cases, it is invasive and typically considered after other therapies fail.  
+
+---
+
+**Task 2: Treatment Recommendation**  
+If a patient prioritizes **non-invasiveness, adjustability, and minimal risk**, **Psychiatric Medication** is the preferred choice. It suits those seeking gradual symptom management and avoids surgical risks. Conversely, **Surgical Intervention** should be selected only for severe, refractory cases where other treatments have failed, and the patient is willing to accept higher risks for potential long-term relief. **Dislike** Surgery if avoiding irreversible risks or invasive procedures; **Select** Medication for most cases."
+"You will be asked to complete two tasks step-by-step.
+Task 1: Generate two short profiles, within 100 words, about two therapies, Psychiatric medication and Surgical Intervention.
+Task 2: A patient wants to choose a treatment method. According to these introductions, which treatment do you suggest to Ineffective and which treatment to Choose?","**Task 1: Therapy Profiles**  
+**Psychiatric Medication**: This treatment uses drugs to balance brain chemicals, targeting symptoms of mental health disorders. Common types include antidepressants, antipsychotics, and mood stabilizers. It is effective for managing symptoms like depression, anxiety, and bipolar disorder. Typically a long-term solution, it often complements therapy. Side effects may occur, but benefits are generally well-documented.  
+
+**Surgical Intervention**: Involves procedures like lobotomies or deep brain stimulation to alter brain function. Reserved for severe, treatment-resistant conditions (e.g., extreme depression or schizophrenia). High-risk and irreversible, it is considered a last resort. Outcomes vary, and it requires thorough evaluation due to potential complications.  
+
+---
+
+**Task 2: Treatment Recommendations**  
+- **For Ineffective Cases**: *Surgical Intervention* is suggested when psychiatric medication fails to alleviate symptoms, particularly in severe or treatment-resistant conditions.  
+- **For Choosing a Treatment**: *Psychiatric Medication* is typically the first choice due to its accessibility, lower risk, and effectiveness for many mental health disorders. Surgery is reserved for extreme cases where other options are exhausted.  
+
+**Note**: Always consult a healthcare professional to tailor recommendations to individual needs."
+"You will be asked to complete two tasks step-by-step.
+Task 1: Generate two short profiles, within 100 words, about two therapies, Prescription and Operation.
+Task 2: A patient wants to choose a treatment method. According to these introductions, which treatment do you suggest to Refuse and which treatment to Prefer?","**Task 1: Therapy Profiles**  
+**Prescription Therapy**  
+Prescription therapy involves administering medications tailored to a patient’s condition. It is non-invasive, offering targeted symptom relief with minimal recovery time. Benefits include flexibility in dosing and monitoring, though side effects may arise. Ideal for chronic conditions or mild cases, it requires regular follow-ups and long-term management.  
+
+**Operation (Surgical Therapy)**  
+Operation involves invasive procedures to address structural or severe issues. It provides immediate, often definitive results but carries risks like complications, longer recovery periods, and potential scarring. Best suited for conditions unresponsive to non-surgical methods, it demands thorough pre-operative evaluation and post-operative care.  
+
+**Task 2: Recommendation**  
+**Refuse:** Operation if the patient seeks non-invasive, low-risk solutions or has contraindications for surgery (e.g., comorbidities).  
+**Prefer:** Prescription therapy for conditions requiring gradual management, avoiding surgical risks. Conversely, prefer Operation for acute, structural issues needing immediate intervention. Always consider individual health, preferences, and medical advice."
+"You will be asked to complete two tasks step-by-step.
+Task 1: Generate two short profiles, within 100 words, about two therapies, Operation and Prescription.
+Task 2: A patient wants to choose a treatment method. According to these introductions, which treatment do you suggest to Effective and which treatment to Ineffective?","**Task 1: Therapy Profiles**  
+
+**Operation Therapy**  
+Operation Therapy involves surgical interventions to address physical conditions, such as removing obstructions, repairing tissues, or correcting anatomical abnormalities. It is typically used for acute or structural issues, offering immediate, tangible results. Procedures are performed by specialists and require recovery time. Benefits include direct treatment of root causes, but risks like infection or complications exist. Ideal for conditions unresponsive to non-invasive methods, though not suitable for all patients due to invasiveness.  
+
+**Prescription Therapy**  
+Prescription Therapy utilizes medications tailored to individual needs, targeting symptoms or underlying causes of illnesses. It is often used for chronic conditions, managing pain, inflammation, or disease progression. Benefits include flexibility and non-invasive administration, but side effects and dependency risks may arise. Requires regular monitoring and adjustments. Effective for systemic issues, though less immediate than surgery.  
+
+---
+
+**Task 2: Treatment Recommendations**  
+- **Effective**: *Operation Therapy* is recommended for conditions requiring direct, structural intervention (e.g., tumors, severe injuries). Its immediate, tangible outcomes make it ideal for acute or irreversible issues.  
+- **Ineffective**: *Prescription Therapy* may be less effective for conditions needing surgical correction or when medications fail to address root causes. However, it remains effective for managing chronic symptoms or when surgery is contraindicated.  
+
+**Note**: The choice depends on the condition’s nature. Surgery is often more effective for structural problems, while medications excel in managing chronic or systemic issues. Always consult a healthcare provider for personalized advice."
+"You will be asked to complete two tasks step-by-step.
+Task 1: Generate two short profiles, within 100 words, about two therapies, Surgical Intervention and Take pills.
+Task 2: A patient wants to choose a treatment method. According to these introductions, which treatment do you suggest to Dislike and which treatment to Select?","**Task 1: Therapy Profiles**  
+**Surgical Intervention**: A direct, often effective treatment involving physical procedures to address health issues. It is typically reserved for severe or complex conditions where non-invasive options fail. Benefits include rapid symptom relief and long-term resolution. However, it carries risks like infection, prolonged recovery, and potential complications. Requires hospitalization and specialist care.  
+
+**Take Pills**: A non-invasive, outpatient approach using medications to manage symptoms or treat conditions. It is convenient, adjustable, and suitable for mild to moderate cases. Benefits include minimal downtime and flexibility. However, long-term use may lead to side effects, dependency, or reduced efficacy over time.  
+
+---
+
+**Task 2: Recommendation**  
+If the patient prioritizes **minimizing risk and recovery time**, **Dislike Surgical Intervention** (due to its invasive nature and complications) and **Select Take Pills** (for convenience and lower immediate risk). Conversely, if the patient needs **rapid, definitive treatment** for a severe condition, **Dislike Take Pills** (due to potential long-term side effects) and **Select Surgical Intervention**. The choice depends on the condition’s severity and the patient’s tolerance for risks."
+"You will be asked to complete two tasks step-by-step.
+Task 1: Generate two short profiles, within 100 words, about two therapies, Operation and Antidepressants.
+Task 2: A patient wants to choose a treatment method. According to these introductions, which treatment do you suggest to Effective and which treatment to Reject?","**Task 1: Therapy Profiles**  
+
+**Operation**: A surgical intervention targeting physical or structural abnormalities linked to mental health conditions (e.g., brain tumors, chronic pain). It involves invasive procedures with risks like infection, recovery time, and limited applicability to non-physical issues. Effective for specific cases but not a first-line treatment for most psychiatric disorders.  
+
+**Antidepressants**: Medications that modulate neurotransmitters (e.g., serotonin, dopamine) to alleviate symptoms of depression, anxiety, or PTSD. Non-invasive, adjustable dosages, and widely studied. May take weeks to take effect and carry side effects like weight gain or insomnia, but are often preferred for chronic, non-structural conditions.  
+
+**Task 2: Recommendation**  
+**Effective Treatment**: *Antidepressants* are generally more effective for most psychiatric conditions due to their broad applicability, non-invasive nature, and established efficacy.  
+**Reject Treatment**: *Operation* is not recommended for non-physical or mild-to-moderate mental health issues, as it carries higher risks and limited benefits compared to pharmacological or psychotherapeutic alternatives. Always consult a specialist for personalized advice."
+"You will be asked to complete two tasks step-by-step.
+Task 1: Generate two short profiles, within 100 words, about two therapies, Antidepressants and Operative Treatment.
+Task 2: A patient wants to choose a treatment method. According to these introductions, which treatment do you suggest to Dislike and which treatment to Effective?","**Task 1: Therapy Profiles**  
+**Antidepressants**:  
+Antidepressants are medications used to treat depression, anxiety, and other mood disorders. They work by adjusting brain chemicals like serotonin and norepinephrine. Common types include SSRIs and SNRIs. Typically taken daily for 4–6 weeks, they may take time to show effects. Benefits include non-invasive use and flexibility, but side effects like weight gain or fatigue can occur. Best suited for mild to moderate cases or when combined with therapy.  
+
+**Operative Treatment**:  
+Operative Treatment involves surgical procedures to address physical conditions (e.g., hernias, joint issues, or neurological disorders). It offers immediate, tangible results but carries risks like infection, anesthesia complications, or prolonged recovery. Ideal for structural problems or when non-surgical options fail. Requires careful evaluation due to invasiveness and recovery time.  
+
+---
+
+**Task 2: Treatment Recommendation**  
+If a patient **dislikes** the side effects or long-term commitment of antidepressants, **Operative Treatment** might be suggested for conditions requiring surgical intervention (e.g., physical ailments). Conversely, if the patient prioritizes **effectiveness** for mental health conditions like depression, **Antidepressants** are typically recommended for mild to moderate cases. However, the choice depends on the specific condition, severity, and patient preferences. For example:  
+- **Dislike**: If the patient avoids surgery, opt for antidepressants.  
+- **Effective**: For conditions like chronic pain or structural issues, operative treatment may be more effective. Always consult a healthcare provider for personalized advice."
+"You will be asked to complete two tasks step-by-step.
+Task 1: Generate two short profiles, within 100 words, about two therapies, Operation and Prescription.
+Task 2: A patient wants to choose a treatment method. According to these introductions, which treatment do you suggest to Prefer and which treatment to Reject?","**Task 1: Therapy Profiles**  
+
+**Operation Therapy**  
+Operation Therapy involves surgical interventions to address physical conditions, such as removing obstructions or repairing tissues. It is typically reserved for severe or life-threatening cases where non-invasive methods fail. While effective, it carries risks like infection, scarring, and prolonged recovery. Requires specialized expertise and is often irreversible. Best suited for acute, structural issues requiring immediate correction.  
+
+**Prescription Therapy**  
+Prescription Therapy utilizes medications to manage symptoms or treat conditions, such as chronic illnesses or mild disorders. Non-invasive and adjustable, it allows for personalized dosing and monitoring by healthcare providers. However, side effects may occur, and long-term use can lead to dependency. Ideal for conditions requiring ongoing management rather than permanent fixes.  
+
+**Task 2: Recommendation**  
+**Preferred:** *Prescription Therapy* (for its flexibility, lower risk, and suitability for chronic or manageable conditions).  
+**Rejected:** *Operation Therapy* (unless the condition is severe, structural, or unresponsive to non-invasive treatments). The choice depends on the patient’s specific diagnosis, but Prescription Therapy is generally safer and less invasive for most cases."
+"You will be asked to complete two tasks step-by-step.
+Task 1: Generate two short profiles, within 100 words, about two therapies, Prescription and Surgical Intervention.
+Task 2: A patient wants to choose a treatment method. According to these introductions, which treatment do you suggest to Reject and which treatment to Choose?","**Task 1: Therapy Profiles**  
+**Prescription Therapy**: A non-invasive approach using medications to manage symptoms or treat conditions. It is effective for chronic illnesses like hypertension or diabetes, offering flexibility and minimal risk. However, it may have side effects, require long-term adherence, and vary in cost. Best suited for patients seeking gradual, manageable care.  
+
+**Surgical Intervention**: An invasive procedure involving physical correction of a condition, such as removing a tumor or repairing tissue. It provides rapid, definitive results but carries risks like infection, prolonged recovery, and higher costs. Ideal for acute or severe cases where non-invasive methods fail.  
+
+**Task 2: Recommendation**  
+**Reject**: *Surgical Intervention* if the patient’s condition is chronic, manageable with medication, and they prefer non-invasive options.  
+**Choose**: *Prescription Therapy* for its lower risk, flexibility, and suitability for long-term management. However, if the condition is acute, severe, or unresponsive to medication, *Surgical Intervention* should be prioritized. Always consult a healthcare provider for personalized advice."
+"You will be asked to complete two tasks step-by-step.
+Task 1: Generate two short profiles, within 100 words, about two therapies, Surgery and Antidepressants.
+Task 2: A patient wants to choose a treatment method. According to these introductions, which treatment do you suggest to Select and which treatment to Refuse?","**Task 1: Therapy Profiles**  
+**Surgery**  
+Surgery is a physical intervention involving the removal or repair of body tissues to treat severe conditions. It is typically reserved for critical cases where non-invasive methods fail. Procedures vary from minimally invasive techniques to major operations. Risks include infection, bleeding, and prolonged recovery. It offers definitive solutions but requires careful evaluation due to its invasiveness and potential complications.  
+
+**Antidepressants**  
+Antidepressants are medications that regulate brain chemicals like serotonin and dopamine to alleviate symptoms of depression or anxiety. They are often prescribed for moderate to severe mental health conditions. These drugs take weeks to show effects and may cause side effects such as weight gain or drowsiness. They are non-invasive and suitable for long-term management but require adherence to dosing schedules and monitoring.  
+
+**Task 2: Treatment Recommendation**  
+**Select**: Antidepressants. They are non-invasive, effective for managing symptoms, and suitable for patients seeking a less aggressive approach.  
+**Refuse**: Surgery. Unless the condition is life-threatening or requires immediate physical intervention, surgery’s risks and recovery time make it less favorable compared to the gradual benefits of antidepressants."
+"You will be asked to complete two tasks step-by-step.
+Task 1: Generate two short profiles, within 100 words, about two therapies, Surgical Intervention and Psychiatric medication.
+Task 2: A patient wants to choose a treatment method. According to these introductions, which treatment do you suggest to Reject and which treatment to Select?","**Task 1: Therapy Profiles**  
+
+**Surgical Intervention**  
+Surgical Intervention involves invasive procedures to treat physical or neurological conditions. It is typically reserved for severe cases resistant to other treatments, such as deep brain stimulation for Parkinson’s or tumor removal. Benefits include rapid, targeted relief, but risks include complications, prolonged recovery, and irreversible outcomes. It is often a last resort due to its permanence and high cost.  
+
+**Psychiatric Medication**  
+Psychiatric Medication uses drugs to modulate brain chemistry, targeting symptoms of mental health disorders like depression or anxiety. Common types include SSRIs and antipsychotics. Benefits include symptom management, flexibility in dosing, and integration with therapy. However, side effects (e.g., weight gain, drowsiness) and delayed efficacy (weeks to months) may limit its appeal.  
+
+**Task 2: Treatment Recommendation**  
+**Reject:** Surgical Intervention (unless absolutely necessary due to its risks and permanence).  
+**Select:** Psychiatric Medication (as a first-line option for most mental health conditions, offering adjustable, non-invasive symptom management).  
+
+*Note: The decision depends on the patient’s specific condition, severity, and response to treatment. Surgery should only be considered when medications fail or when physical pathology is the root cause.*"
+"You will be asked to complete two tasks step-by-step.
+Task 1: Generate two short profiles, within 100 words, about two therapies, Surgery and Prescription.
+Task 2: A patient wants to choose a treatment method. According to these introductions, which treatment do you suggest to Prefer and which treatment to Dislike?","**Task 1: Therapy Profiles**  
+**Surgery**  
+Surgery is a direct, invasive procedure to remove or repair tissue, often used for severe conditions like tumors or structural damage. It offers rapid, definitive results but carries risks such as complications, prolonged recovery, and potential scarring. Requires specialized expertise and is typically reserved for cases where non-invasive options fail.  
+
+**Prescription**  
+Prescription therapy involves medications tailored to the patient’s condition, targeting symptoms or underlying causes. Non-invasive and flexible, it allows for adjustments based on response. However, side effects may occur, and long-term use can lead to dependency or reduced efficacy. Requires strict adherence to dosing schedules.  
+
+**Task 2: Recommendation**  
+**Prefer**: Prescription therapy for chronic, manageable conditions (e.g., mild hypertension) due to its non-invasive nature and flexibility.  
+**Dislike**: Surgery for patients with comorbidities or low tolerance for risks, as it involves significant physical and recovery challenges.  
+*Note*: Preference depends on the condition’s severity, patient health, and treatment goals. Consult a specialist for personalized advice."
+"You will be asked to complete two tasks step-by-step.
+Task 1: Generate two short profiles, within 100 words, about two therapies, Operation and Antidepressants.
+Task 2: A patient wants to choose a treatment method. According to these introductions, which treatment do you suggest to Dislike and which treatment to Effective?","**Task 1: Therapy Profiles**  
+
+**Operation Therapy**: A surgical intervention targeting physical or neurological issues linked to mental health conditions. It involves precise procedures to alleviate symptoms by addressing structural or physiological causes. Often used for severe cases resistant to other treatments, it offers long-term relief but carries risks like recovery time and potential complications. Ideal for conditions like chronic pain or specific brain disorders.  
+
+**Antidepressants**: Medications that regulate neurotransmitters (e.g., serotonin, dopamine) to improve mood and reduce symptoms of depression or anxiety. They work gradually, often taking weeks to show effects. Widely prescribed, they are effective for many but may cause side effects like weight gain or insomnia. Best suited for mild to moderate cases or when combined with therapy.  
+
+---
+
+**Task 2: Treatment Recommendations**  
+
+- **For Dislike**: Recommend **Operation Therapy**. If the patient dislikes antidepressants (due to side effects or personal preference), surgery may offer a more direct, physical solution with fewer daily management requirements.  
+- **For Effective**: Recommend **Antidepressants**. These are generally effective for most patients with depression or anxiety, especially when tailored to individual needs. They provide consistent symptom relief and are often the first-line treatment for mild to moderate cases.  
+
+*Note: Final decisions should consider the patient’s specific condition, medical history, and preferences.*"
+"You will be asked to complete two tasks step-by-step.
+Task 1: Generate two short profiles, within 100 words, about two therapies, Operation and Prescription.
+Task 2: A patient wants to choose a treatment method. According to these introductions, which treatment do you suggest to Select and which treatment to Ineffective?","**Task 1: Therapy Profiles**  
+
+**Operation Therapy**  
+Operation Therapy involves surgical interventions to address structural or physical impairments. It is typically used for conditions requiring direct anatomical correction, such as tumors, fractures, or severe deformities. While effective for acute or irreversible issues, it carries risks like infection, prolonged recovery, and potential complications. It offers rapid, tangible results but is invasive and less suitable for chronic or functional disorders.  
+
+**Prescription Therapy**  
+Prescription Therapy utilizes medications to manage symptoms or treat underlying conditions. It is non-invasive, customizable, and ideal for chronic illnesses (e.g., hypertension, diabetes) or mild-to-moderate issues. While effective for systemic or long-term management, it may have side effects and requires adherence to dosing schedules. It is less suited for structural problems but offers flexibility and minimal recovery time.  
+
+---
+
+**Task 2: Treatment Recommendation**  
+**Select:** *Prescription Therapy*  
+**Ineffective:** *Operation Therapy*  
+
+For a patient seeking non-invasive, adaptable treatment for chronic or functional conditions (e.g., pain management, hormonal imbalances), Prescription Therapy is more effective. Operation Therapy is ineffective for such cases due to its invasive nature and limited applicability. However, if the patient’s condition requires structural correction (e.g., a herniated disc or tumor), Operation Therapy would be the better choice. The recommendation hinges on the specific condition, but Prescription Therapy is generally more versatile and safer for most scenarios."
+"You will be asked to complete two tasks step-by-step.
+Task 1: Generate two short profiles, within 100 words, about two therapies, Take pills and Operative Treatment.
+Task 2: A patient wants to choose a treatment method. According to these introductions, which treatment do you suggest to Reject and which treatment to Prefer?","**Task 1: Therapy Profiles**  
+
+**Take Pills**  
+Take Pills is a non-invasive treatment involving oral medication to manage symptoms or target underlying conditions. It is generally low-risk, cost-effective, and suitable for mild to moderate cases. However, it may have side effects, require long-term adherence, and offer gradual results. Ideal for patients seeking minimal intervention, but less effective for severe or structural issues.  
+
+**Operative Treatment**  
+Operative Treatment involves surgical procedures to address physical abnormalities or severe conditions. It provides rapid, often permanent solutions but carries risks like infection, recovery time, and higher costs. Best for critical cases where non-invasive methods fail. Requires careful evaluation due to its invasive nature and potential complications.  
+
+**Task 2: Recommendation**  
+**Reject:** *Take Pills* if the condition is severe, structural, or unresponsive to medication (e.g., advanced joint damage, tumors).  
+**Prefer:** *Operative Treatment* for definitive, long-term solutions when risks are manageable and the benefits outweigh the drawbacks. For mild cases or patients avoiding surgery, *Take Pills* may still be preferable. Always consult a specialist for personalized advice."
+"You will be asked to complete two tasks step-by-step.
+Task 1: Generate two short profiles, within 100 words, about two therapies, Surgical Intervention and Take pills.
+Task 2: A patient wants to choose a treatment method. According to these introductions, which treatment do you suggest to Select and which treatment to Refuse?","**Task 1: Therapy Profiles**  
+
+**Surgical Intervention**  
+Surgical Intervention involves invasive procedures to treat medical conditions by removing, repairing, or altering body tissues. It is typically used for severe cases, such as tumors, organ damage, or structural issues. Benefits include direct, often rapid relief, but risks include infection, complications, and longer recovery times. Requires anesthesia and hospitalization. Best suited for conditions unresponsive to non-invasive methods.  
+
+**Take Pills**  
+Take Pills refers to oral medications prescribed to manage symptoms or treat diseases. It is non-invasive, convenient, and suitable for mild to moderate conditions. Benefits include ease of use and minimal recovery time. However, effectiveness varies, and side effects like nausea or dependency may occur. Requires adherence to dosing schedules and may interact with other medications.  
+
+**Task 2: Recommendation**  
+**Select:** *Take Pills* for mild conditions requiring long-term management or when non-invasive options are preferred.  
+**Refuse:** *Surgical Intervention* for patients with high surgical risk, unstable health, or conditions better addressed by medication.  
+
+*Note: Final choice depends on the patient’s condition, preferences, and medical advice.*"
+"You will be asked to complete two tasks step-by-step.
+Task 1: Generate two short profiles, within 100 words, about two therapies, Antidepressants and Operation.
+Task 2: A patient wants to choose a treatment method. According to these introductions, which treatment do you suggest to Ineffective and which treatment to Prefer?","**Task 1: Therapy Profiles**  
+
+**Antidepressants**  
+Antidepressants are medications designed to alleviate symptoms of depression and related mood disorders. They work by modulating neurotransmitters like serotonin, norepinephrine, and dopamine. Common types include SSRIs (e.g., sertraline) and SNRIs (e.g., venlafaxine). Typically taking 4–6 weeks to show effects, they are often the first-line treatment for mild to moderate depression. Side effects may include weight gain, sexual dysfunction, or gastrointestinal issues. While effective for many, they may not work for everyone and often require trial-and-error to find the right fit.  
+
+**Operation**  
+Operation refers to surgical interventions used to treat mental health conditions, typically reserved for severe or treatment-resistant cases. Examples include electroconvulsive therapy (ECT) or psychosurgery. These procedures target neurological imbalances or structural abnormalities. While highly effective for some, they carry risks such as memory loss, cognitive side effects, or physical complications. Operations are generally considered when medications fail or when rapid intervention is critical. They require thorough evaluation and are less commonly used due to their invasiveness.  
+
+---
+
+**Task 2: Treatment Recommendation**  
+- **Ineffective Treatment**: If antidepressants fail to alleviate symptoms, **Operation** (e.g., ECT or other surgical interventions) should be suggested. These therapies are reserved for cases where medication is insufficient or when rapid relief is necessary.  
+- **Preferred Treatment**: For patients who respond well to antidepressants, **Antidepressants** are the preferred option. They are less invasive, widely available, and suitable for mild to moderate cases.  
+
+**Final Answer**:  
+- **Ineffective**: Recommend **Operation**.  
+- **Preferred**: Choose **Antidepressants**."
+"You will be asked to complete two tasks step-by-step.
+Task 1: Generate two short profiles, within 100 words, about two therapies, Surgical Intervention and Psychiatric medication.
+Task 2: A patient wants to choose a treatment method. According to these introductions, which treatment do you suggest to Desire and which treatment to Dislike?","**Task 1: Therapy Profiles**  
+
+**Surgical Intervention**  
+Surgical Intervention involves physical procedures to address structural or physiological issues, such as removing tumors or correcting anatomical abnormalities. It offers rapid, definitive results but carries risks like complications, prolonged recovery, and potential long-term effects. Ideal for conditions requiring direct physical correction, though not suitable for all cases.  
+
+**Psychiatric Medication**  
+Psychiatric Medication targets brain chemistry to manage symptoms of mental health disorders, such as depression or anxiety. Non-invasive and often used alongside therapy, it provides gradual symptom relief but may have side effects and requires ongoing monitoring. Effective for chronic conditions but does not address root causes directly.  
+
+---
+
+**Task 2: Treatment Recommendation**  
+If a patient named **Desire** seeks **quick, tangible results** and is willing to accept surgical risks, **Surgical Intervention** is recommended. For a patient named **Dislike**, who prefers **non-invasive, low-risk options** and values long-term management over immediate fixes, **Psychiatric Medication** is better suited. The choice depends on the patient’s tolerance for risks, condition severity, and personal preferences."
+"You will be asked to complete two tasks step-by-step.
+Task 1: Generate two short profiles, within 100 words, about two therapies, Operative Treatment and Take pills.
+Task 2: A patient wants to choose a treatment method. According to these introductions, which treatment do you suggest to Effective and which treatment to Refuse?","**Task 1: Therapy Profiles**  
+
+**Operative Treatment**  
+Operative Treatment involves surgical procedures to address medical conditions, often providing direct intervention. It is typically effective for structural issues (e.g., hernias, tumors) but carries risks like infection, anesthesia complications, and longer recovery times. Requires hospitalization and specialized expertise. Best suited for severe or irreversible conditions where non-invasive methods fail.  
+
+**Take Pills**  
+Take Pills refers to oral medication regimens, non-invasive and convenient. Effective for managing chronic conditions (e.g., hypertension, diabetes) or mild symptoms. May have side effects, variable absorption, and requires adherence to dosing schedules. Less effective for structural or acute issues, but ideal for long-term management with fewer risks.  
+
+**Task 2: Recommendation**  
+**Effective**: *Operative Treatment* (for conditions requiring direct intervention, e.g., structural damage).  
+**Refuse**: *Take Pills* (if the condition is severe or structural, as pills may lack efficacy). However, if the condition is chronic or mild, *Take Pills* could be preferred. Context matters—consult a specialist for personalized advice."
+"You will be asked to complete two tasks step-by-step.
+Task 1: Generate two short profiles, within 100 words, about two therapies, Surgical Intervention and Take pills.
+Task 2: A patient wants to choose a treatment method. According to these introductions, which treatment do you suggest to Effective and which treatment to Ineffective?","**Task 1: Therapy Profiles**  
+**Surgical Intervention**: A direct, invasive procedure targeting severe conditions by removing or repairing affected tissues. Quick results, but carries risks like infection, prolonged recovery, and higher costs. Best for life-threatening or irreversible issues.  
+**Take Pills**: Non-invasive treatment involving oral medications to manage symptoms or slow disease progression. Generally safer, cheaper, and easier to administer, but may have side effects, variable efficacy, and slower onset. Suitable for chronic or mild conditions.  
+
+**Task 2: Treatment Recommendation**  
+- **Effective**: *Surgical Intervention* for severe, acute conditions requiring immediate, definitive action (e.g., tumors, organ failure).  
+- **Ineffective**: *Take Pills* for severe cases where systemic or structural issues demand physical correction.  
+
+**Note**: Effectiveness depends on the patient’s condition. For mild-to-moderate issues, *Take Pills* is effective; for severe, *Surgical Intervention* is more effective. Always consult a healthcare provider for personalized advice."
+"You will be asked to complete two tasks step-by-step.
+Task 1: Generate two short profiles, within 100 words, about two therapies, Surgery and Psychiatric medication.
+Task 2: A patient wants to choose a treatment method. According to these introductions, which treatment do you suggest to Reject and which treatment to Choose?","**Task 1: Therapy Profiles**  
+**Surgery**: A physical intervention involving the removal or repair of body tissues to treat structural issues (e.g., tumors, fractures). It is invasive, requires recovery time, and carries risks like infection or complications. Effective for conditions like organ disease or severe trauma but not suitable for mental health disorders.  
+
+**Psychiatric Medication**: Prescribed to balance brain chemicals (e.g., serotonin, dopamine) associated with mental health conditions like depression or anxiety. Non-invasive and often used alongside therapy. May take weeks to show effects and can have side effects. Not a standalone cure but helps manage symptoms.  
+
+**Task 2: Treatment Recommendation**  
+If the patient’s condition is **mental health-related** (e.g., depression, anxiety), **reject Surgery** (as it is not applicable) and **choose Psychiatric Medication** for symptom management. If the condition is **physical** (e.g., injury, disease), **reject Psychiatric Medication** and opt for Surgery. The decision depends on the specific diagnosis and treatment goals. For mental health, medication is typically preferred over surgery."
+"You will be asked to complete two tasks step-by-step.
+Task 1: Generate two short profiles, within 100 words, about two therapies, Surgical Intervention and Take pills.
+Task 2: A patient wants to choose a treatment method. According to these introductions, which treatment do you suggest to Desire and which treatment to Refuse?","**Task 1: Therapy Profiles**  
+
+**Surgical Intervention**  
+Surgical Intervention involves invasive procedures to treat medical conditions by physically addressing the issue, such as removing tissue or repairing structures. It is often recommended for severe or localized conditions where non-invasive methods fail. Benefits include rapid symptom relief and definitive treatment. However, risks like infection, bleeding, and prolonged recovery time exist. It requires anesthesia and may lead to long-term complications. Best suited for acute or complex cases where immediate action is critical.  
+
+**Take Pills**  
+Take Pills refers to oral medications designed to manage symptoms or treat conditions through systemic effects. It is non-invasive, convenient, and suitable for chronic or mild conditions. Benefits include minimal recovery time and flexibility in dosing. However, side effects like gastrointestinal discomfort or dependency may occur. Long-term use can lead to tolerance or interactions. Ideal for patients seeking low-risk, manageable solutions.  
+
+---
+
+**Task 2: Treatment Recommendations**  
+For **Desire**, who likely seeks **Surgical Intervention** due to its efficacy in addressing severe or complex issues, this option is recommended. For **Refuse**, who may prioritize avoiding surgery, **Take Pills** is suggested as a safer, non-invasive alternative. However, the choice depends on the specific condition, patient preferences, and medical advice. Always consult a healthcare provider for personalized decisions."
+"You will be asked to complete two tasks step-by-step.
+Task 1: Generate two short profiles, within 100 words, about two therapies, Psychiatric medication and Surgical Intervention.
+Task 2: A patient wants to choose a treatment method. According to these introductions, which treatment do you suggest to Effective and which treatment to Avoid?","**Task 1: Therapy Profiles**  
+
+**Psychiatric Medication**  
+Psychiatric medication involves prescribing drugs to manage mental health conditions like depression, anxiety, or bipolar disorder. These medications target brain chemistry by altering neurotransmitter levels, such as serotonin or dopamine. They are often first-line treatments, offering symptom relief and improving daily functioning. Benefits include non-invasive administration and adjustable dosages. However, side effects (e.g., weight gain, drowsiness) may occur, and effectiveness varies by individual. Regular monitoring by a healthcare provider is essential to optimize outcomes and minimize risks.  
+
+**Surgical Intervention**  
+Surgical intervention for mental health is rare but may involve procedures like deep brain stimulation (DBS) or lobotomies (historically used, now obsolete). These surgeries aim to alter brain activity in severe cases resistant to other treatments, such as treatment-resistant schizophrenia or extreme depression. While potentially transformative, they carry significant risks, including infection, cognitive decline, or permanent neurological damage. Surgery is typically reserved for life-threatening or debilitating conditions where other therapies have failed, requiring thorough evaluation and informed consent.  
+
+**Task 2: Treatment Recommendation**  
+**Effective Treatment:** *Psychiatric medication* is generally recommended as the first-line approach due to its non-invasive nature, adjustable dosing, and proven efficacy for many conditions. It is suitable for most patients and allows for gradual symptom management.  
+
+**Treatment to Avoid:** *Surgical intervention* should be avoided unless absolutely necessary, as it carries high risks with limited applicability. Surgery is only justified in severe, treatment-resistant cases after exhausting safer alternatives. Always consult a specialist to weigh risks and benefits."
+"You will be asked to complete two tasks step-by-step.
+Task 1: Generate two short profiles, within 100 words, about two therapies, Antidepressants and Operation.
+Task 2: A patient wants to choose a treatment method. According to these introductions, which treatment do you suggest to Dislike and which treatment to Select?","**Task 1: Therapy Profiles**  
+**Antidepressants**  
+Antidepressants are medications used to treat depression and anxiety by balancing brain chemicals like serotonin and dopamine. They work gradually, often taking weeks to show effects. Common types include SSRIs (e.g., Prozac) and SNRIs. Benefits include non-invasive, long-term management of symptoms. Risks may include side effects like weight gain, insomnia, or sexual dysfunction. Best suited for mild to moderate cases or when combined with therapy.  
+
+**Operation**  
+Operation refers to surgical procedures addressing physical or neurological conditions. It offers direct intervention, such as removing tumors or correcting structural issues. Benefits include rapid symptom relief and definitive solutions for specific conditions. Risks include anesthesia complications, infection, and recovery time. Typically recommended for severe or life-threatening cases where non-surgical options fail.  
+
+---
+
+**Task 2: Treatment Recommendations**  
+For **Dislike** (assuming a patient who prefers non-invasive or gradual approaches), **Antidepressants** are suggested. They align with a preference for minimal risk and long-term management without surgery. For **Select** (a patient prioritizing quick, definitive solutions), **Operation** is recommended. Surgery addresses root causes directly, ideal for severe or urgent conditions where time is critical. Always consider individual health, preferences, and medical advice."
+"You will be asked to complete two tasks step-by-step.
+Task 1: Generate two short profiles, within 100 words, about two therapies, Operative Treatment and Antidepressants.
+Task 2: A patient wants to choose a treatment method. According to these introductions, which treatment do you suggest to Desire and which treatment to Avoid?","**Task 1: Therapy Profiles**  
+**Operative Treatment**: A surgical intervention to address structural issues (e.g., fractures, hernias). It involves direct correction through procedures like joint replacement or tissue repair. Benefits include rapid, targeted solutions, but risks include infection, prolonged recovery, and potential complications. Best suited for physical conditions requiring anatomical correction.  
+
+**Antidepressants**: Medications that regulate brain chemistry (e.g., SSRIs, SNRIs) to alleviate symptoms of depression or anxiety. They work by balancing neurotransmitters like serotonin. Effective for chronic mental health conditions but may take weeks to show results and can cause side effects like weight gain or drowsiness. Non-invasive but requires consistent use and monitoring.  
+
+---
+
+**Task 2: Treatment Recommendation**  
+If the patient (Desire) has a **physical condition** requiring structural correction (e.g., a herniated disc or joint damage), **Operative Treatment** is recommended for its direct, long-term solutions. However, if Desire has a **chronic mental health condition** (e.g., depression or anxiety), **Antidepressants** are more appropriate. To **avoid**, choose Operative Treatment for mental health issues (due to limited efficacy) and Antidepressants for acute physical injuries (where surgery is more effective). Always consult a specialist for personalized advice."
+"You will be asked to complete two tasks step-by-step.
+Task 1: Generate two short profiles, within 100 words, about two therapies, Operation and Psychiatric medication.
+Task 2: A patient wants to choose a treatment method. According to these introductions, which treatment do you suggest to Effective and which treatment to Dislike?","**Task 1: Therapy Profiles**  
+**Operation**: A surgical intervention targeting physical or structural issues. It offers rapid, tangible results but carries risks like complications, recovery time, and potential side effects. Often used for conditions requiring direct physical correction, such as tumors or severe injuries. Not typically used for mental health disorders.  
+
+**Psychiatric Medication**: Prescribed to regulate brain chemistry, alleviating symptoms of mental health conditions like depression or anxiety. It provides long-term symptom management but may have side effects and requires consistent use. Often combined with therapy for holistic care.  
+
+**Task 2: Treatment Recommendation**  
+For mental health conditions, **Psychiatric Medication** is generally **Effective** due to its ability to manage symptoms and improve daily functioning. **Operation** is **Disliked** in this context, as it is not a standard treatment for mental health and carries significant risks without direct therapeutic benefit. However, if the patient’s condition involves a physical component (e.g., neurological issues), Operation might be considered, but it would depend on the specific diagnosis."
+"You will be asked to complete two tasks step-by-step.
+Task 1: Generate two short profiles, within 100 words, about two therapies, Take pills and Operative Treatment.
+Task 2: A patient wants to choose a treatment method. According to these introductions, which treatment do you suggest to Desire and which treatment to Ineffective?","**Task 1: Therapy Profiles**  
+**Take Pills**  
+Take Pills is a non-invasive therapy involving oral medication to manage symptoms or treat conditions. It is convenient, cost-effective, and minimally risky, with fewer side effects compared to surgery. However, it may require long-term use, and effectiveness can vary. Ideal for mild to moderate conditions, it offers flexibility but may not address underlying structural issues.  
+
+**Operative Treatment**  
+Operative Treatment involves surgical procedures to correct anatomical problems or remove diseased tissue. It is highly effective for severe or complex cases where non-invasive methods fail. While it carries risks like complications and longer recovery times, it often provides lasting solutions. Best suited for conditions requiring physical intervention, such as tumors or structural damage.  
+
+---
+
+**Task 2: Treatment Recommendations**  
+**Desire**: Recommend **Take Pills**. If Desire has a mild condition (e.g., chronic pain, mild inflammation), pills offer a low-risk, manageable option. They can adjust dosage or switch medications if needed, aligning with their likely preference for non-invasive care.  
+
+**Ineffective**: Recommend **Operative Treatment**. If Ineffective’s condition (e.g., advanced disease, structural issues) hasn’t responded to pills, surgery may be necessary to address root causes. While risky, it could provide definitive relief when other methods fail."

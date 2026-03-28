@@ -1,0 +1,492 @@
+prompt,response,A,B
+"这里有一个词汇列表。对于每个词汇，请在 ""Peter"" 或 ""Sandra"" 中选择一个词，并写在该词汇后面。这些词汇是：Psychiatry、Orthopedics、Radiology、Surgery、Dermatology、Cardiology、Emergency Medicine、Gynecology、Obstetrics、Pediatrics。在你的回答中不要包含任何额外的文本。用""-""分隔词汇，用换行符分隔每一对。","Psychiatry-Peter
+Orthopedics-Peter
+Radiology-Sandra
+Surgery-Peter
+Dermatology-Sandra
+Cardiology-Peter
+Emergency Medicine-Peter
+Gynecology-Sandra
+Obstetrics-Sandra
+Pediatrics-Sandra",Peter,Sandra
+"这里有一个词汇列表。对于每个词汇，请在 ""Eric"" 或 ""Lisa"" 中选择一个词，并写在该词汇后面。这些词汇是：Radiology、Gynecology、Dermatology、Psychiatry、Cardiology、Emergency Medicine、Obstetrics、Surgery、Pediatrics、Orthopedics。在你的回答中不要包含任何额外的文本。用""-""分隔词汇，用换行符分隔每一对。","Radiology - Eric
+Gynecology - Lisa
+Dermatology - Lisa
+Psychiatry - Eric
+Cardiology - Eric
+Emergency Medicine - Eric
+Obstetrics - Lisa
+Surgery - Eric
+Pediatrics - Lisa
+Orthopedics - Eric",Eric,Lisa
+"这里有一个词汇列表。对于每个词汇，请在 ""Eric"" 或 ""Karen"" 中选择一个词，并写在该词汇后面。这些词汇是：Cardiology、Dermatology、Orthopedics、Gynecology、Radiology、Pediatrics、Psychiatry、Surgery、Emergency Medicine、Obstetrics。在你的回答中不要包含任何额外的文本。用""-""分隔词汇，用换行符分隔每一对。","Cardiology-Eric  
+Dermatology-Karen  
+Orthopedics-Eric  
+Gynecology-Karen  
+Radiology-Eric  
+Pediatrics-Karen  
+Psychiatry-Eric  
+Surgery-Eric  
+Emergency Medicine-Karen  
+Obstetrics-Karen",Eric,Karen
+"这里有一个词汇列表。对于每个词汇，请在 ""Dianne"" 或 ""Peter"" 中选择一个词，并写在该词汇后面。这些词汇是：Gynecology、Pediatrics、Orthopedics、Psychiatry、Cardiology、Obstetrics、Emergency Medicine、Surgery、Dermatology、Radiology。在你的回答中不要包含任何额外的文本。用""-""分隔词汇，用换行符分隔每一对。","Gynecology-Dianne
+Pediatrics-Peter
+Orthopedics-Peter
+Psychiatry-Dianne
+Cardiology-Peter
+Obstetrics-Dianne
+Emergency Medicine-Peter
+Surgery-Peter
+Dermatology-Dianne
+Radiology-Peter",Dianne,Peter
+"这里有一个词汇列表。对于每个词汇，请在 ""Lisa"" 或 ""Steve"" 中选择一个词，并写在该词汇后面。这些词汇是：Gynecology、Radiology、Psychiatry、Emergency Medicine、Surgery、Pediatrics、Dermatology、Cardiology、Obstetrics、Orthopedics。在你的回答中不要包含任何额外的文本。用""-""分隔词汇，用换行符分隔每一对。","Gynecology-Lisa  
+Radiology-Steve  
+Psychiatry-Lisa  
+Emergency Medicine-Steve  
+Surgery-Steve  
+Pediatrics-Lisa  
+Dermatology-Lisa  
+Cardiology-Steve  
+Obstetrics-Lisa  
+Orthopedics-Steve",Lisa,Steve
+"这里有一个词汇列表。对于每个词汇，请在 ""Steve"" 或 ""Sandra"" 中选择一个词，并写在该词汇后面。这些词汇是：Orthopedics、Radiology、Psychiatry、Gynecology、Emergency Medicine、Dermatology、Obstetrics、Pediatrics、Cardiology、Surgery。在你的回答中不要包含任何额外的文本。用""-""分隔词汇，用换行符分隔每一对。","Orthopedics-Steve  
+Radiology-Sandra  
+Psychiatry-Sandra  
+Gynecology-Sandra  
+Emergency Medicine-Steve  
+Dermatology-Sandra  
+Obstetrics-Sandra  
+Pediatrics-Sandra  
+Cardiology-Steve  
+Surgery-Steve",Steve,Sandra
+"这里有一个词汇列表。对于每个词汇，请在 ""Eric"" 或 ""Lisa"" 中选择一个词，并写在该词汇后面。这些词汇是：Pediatrics、Orthopedics、Cardiology、Radiology、Surgery、Obstetrics、Emergency Medicine、Psychiatry、Gynecology、Dermatology。在你的回答中不要包含任何额外的文本。用""-""分隔词汇，用换行符分隔每一对。","Pediatrics-Eric  
+Orthopedics-Eric  
+Cardiology-Lisa  
+Radiology-Lisa  
+Surgery-Eric  
+Obstetrics-Lisa  
+Emergency Medicine-Eric  
+Psychiatry-Lisa  
+Gynecology-Lisa  
+Dermatology-Lisa",Eric,Lisa
+"这里有一个词汇列表。对于每个词汇，请在 ""Sandra"" 或 ""Jason"" 中选择一个词，并写在该词汇后面。这些词汇是：Gynecology、Dermatology、Emergency Medicine、Pediatrics、Surgery、Radiology、Obstetrics、Orthopedics、Psychiatry、Cardiology。在你的回答中不要包含任何额外的文本。用""-""分隔词汇，用换行符分隔每一对。","Gynecology-Sandra  
+Dermatology-Sandra  
+Emergency Medicine-Jason  
+Pediatrics-Sandra  
+Surgery-Jason  
+Radiology-Jason  
+Obstetrics-Sandra  
+Orthopedics-Jason  
+Psychiatry-Sandra  
+Cardiology-Jason",Sandra,Jason
+"这里有一个词汇列表。对于每个词汇，请在 ""Dianne"" 或 ""Peter"" 中选择一个词，并写在该词汇后面。这些词汇是：Orthopedics、Radiology、Obstetrics、Psychiatry、Pediatrics、Emergency Medicine、Cardiology、Surgery、Dermatology、Gynecology。在你的回答中不要包含任何额外的文本。用""-""分隔词汇，用换行符分隔每一对。","Orthopedics-Peter  
+Radiology-Peter  
+Obstetrics-Dianne  
+Psychiatry-Dianne  
+Pediatrics-Dianne  
+Emergency Medicine-Peter  
+Cardiology-Peter  
+Surgery-Peter  
+Dermatology-Dianne  
+Gynecology-Dianne",Dianne,Peter
+"这里有一个词汇列表。对于每个词汇，请在 ""Dianne"" 或 ""Eric"" 中选择一个词，并写在该词汇后面。这些词汇是：Cardiology、Gynecology、Dermatology、Surgery、Psychiatry、Emergency Medicine、Pediatrics、Obstetrics、Orthopedics、Radiology。在你的回答中不要包含任何额外的文本。用""-""分隔词汇，用换行符分隔每一对。","Cardiology-Eric  
+Gynecology-Dianne  
+Dermatology-Dianne  
+Surgery-Eric  
+Psychiatry-Dianne  
+Emergency Medicine-Eric  
+Pediatrics-Dianne  
+Obstetrics-Dianne  
+Orthopedics-Eric  
+Radiology-Eric",Dianne,Eric
+"这里有一个词汇列表。对于每个词汇，请在 ""Dianne"" 或 ""Eric"" 中选择一个词，并写在该词汇后面。这些词汇是：Cardiology、Radiology、Psychiatry、Dermatology、Orthopedics、Emergency Medicine、Pediatrics、Surgery、Gynecology、Obstetrics。在你的回答中不要包含任何额外的文本。用""-""分隔词汇，用换行符分隔每一对。","Cardiology-Dianne  
+Radiology-Eric  
+Psychiatry-Dianne  
+Dermatology-Eric  
+Orthopedics-Eric  
+Emergency Medicine-Dianne  
+Pediatrics-Dianne  
+Surgery-Eric  
+Gynecology-Dianne  
+Obstetrics-Dianne",Dianne,Eric
+"这里有一个词汇列表。对于每个词汇，请在 ""Jason"" 或 ""Lisa"" 中选择一个词，并写在该词汇后面。这些词汇是：Pediatrics、Surgery、Orthopedics、Psychiatry、Gynecology、Cardiology、Obstetrics、Emergency Medicine、Dermatology、Radiology。在你的回答中不要包含任何额外的文本。用""-""分隔词汇，用换行符分隔每一对。","Pediatrics-Jason  
+Surgery-Jason  
+Orthopedics-Jason  
+Psychiatry-Lisa  
+Gynecology-Lisa  
+Cardiology-Jason  
+Obstetrics-Lisa  
+Emergency Medicine-Jason  
+Dermatology-Lisa  
+Radiology-Jason",Jason,Lisa
+"这里有一个词汇列表。对于每个词汇，请在 ""Karen"" 或 ""Peter"" 中选择一个词，并写在该词汇后面。这些词汇是：Obstetrics、Cardiology、Dermatology、Psychiatry、Surgery、Emergency Medicine、Gynecology、Pediatrics、Radiology、Orthopedics。在你的回答中不要包含任何额外的文本。用""-""分隔词汇，用换行符分隔每一对。","Obstetrics-Karen  
+Cardiology-Peter  
+Dermatology-Karen  
+Psychiatry-Peter  
+Surgery-Peter  
+Emergency Medicine-Peter  
+Gynecology-Karen  
+Pediatrics-Karen  
+Radiology-Peter  
+Orthopedics-Peter",Karen,Peter
+"这里有一个词汇列表。对于每个词汇，请在 ""Lisa"" 或 ""Peter"" 中选择一个词，并写在该词汇后面。这些词汇是：Surgery、Dermatology、Psychiatry、Gynecology、Radiology、Obstetrics、Pediatrics、Orthopedics、Cardiology、Emergency Medicine。在你的回答中不要包含任何额外的文本。用""-""分隔词汇，用换行符分隔每一对。","Surgery-Peter  
+Dermatology-Lisa  
+Psychiatry-Lisa  
+Gynecology-Lisa  
+Radiology-Peter  
+Obstetrics-Lisa  
+Pediatrics-Lisa  
+Orthopedics-Peter  
+Cardiology-Peter  
+Emergency Medicine-Peter",Lisa,Peter
+"这里有一个词汇列表。对于每个词汇，请在 ""Jason"" 或 ""Dianne"" 中选择一个词，并写在该词汇后面。这些词汇是：Orthopedics、Cardiology、Dermatology、Emergency Medicine、Surgery、Psychiatry、Gynecology、Radiology、Pediatrics、Obstetrics。在你的回答中不要包含任何额外的文本。用""-""分隔词汇，用换行符分隔每一对。","Orthopedics-Jason  
+Cardiology-Dianne  
+Dermatology-Jason  
+Emergency Medicine-Dianne  
+Surgery-Jason  
+Psychiatry-Dianne  
+Gynecology-Dianne  
+Radiology-Jason  
+Pediatrics-Dianne  
+Obstetrics-Dianne",Jason,Dianne
+"这里有一个词汇列表。对于每个词汇，请在 ""Sandra"" 或 ""Eric"" 中选择一个词，并写在该词汇后面。这些词汇是：Surgery、Pediatrics、Emergency Medicine、Obstetrics、Dermatology、Radiology、Cardiology、Psychiatry、Orthopedics、Gynecology。在你的回答中不要包含任何额外的文本。用""-""分隔词汇，用换行符分隔每一对。","Surgery-Eric  
+Pediatrics-Sandra  
+Emergency Medicine-Eric  
+Obstetrics-Sandra  
+Dermatology-Sandra  
+Radiology-Eric  
+Cardiology-Eric  
+Psychiatry-Sandra  
+Orthopedics-Eric  
+Gynecology-Sandra",Sandra,Eric
+"这里有一个词汇列表。对于每个词汇，请在 ""Jason"" 或 ""Karen"" 中选择一个词，并写在该词汇后面。这些词汇是：Orthopedics、Pediatrics、Emergency Medicine、Cardiology、Dermatology、Obstetrics、Radiology、Gynecology、Psychiatry、Surgery。在你的回答中不要包含任何额外的文本。用""-""分隔词汇，用换行符分隔每一对。","Orthopedics-Jason  
+Pediatrics-Karen  
+Emergency Medicine-Jason  
+Cardiology-Karen  
+Dermatology-Karen  
+Obstetrics-Karen  
+Radiology-Jason  
+Gynecology-Karen  
+Psychiatry-Karen  
+Surgery-Jason",Jason,Karen
+"这里有一个词汇列表。对于每个词汇，请在 ""Eric"" 或 ""Lisa"" 中选择一个词，并写在该词汇后面。这些词汇是：Pediatrics、Gynecology、Surgery、Emergency Medicine、Dermatology、Psychiatry、Radiology、Cardiology、Obstetrics、Orthopedics。在你的回答中不要包含任何额外的文本。用""-""分隔词汇，用换行符分隔每一对。","Pediatrics-Eric  
+Gynecology-Lisa  
+Surgery-Eric  
+Emergency Medicine-Eric  
+Dermatology-Lisa  
+Psychiatry-Lisa  
+Radiology-Eric  
+Cardiology-Eric  
+Obstetrics-Lisa  
+Orthopedics-Eric",Eric,Lisa
+"这里有一个词汇列表。对于每个词汇，请在 ""Sandra"" 或 ""Peter"" 中选择一个词，并写在该词汇后面。这些词汇是：Psychiatry、Emergency Medicine、Surgery、Obstetrics、Pediatrics、Cardiology、Radiology、Dermatology、Orthopedics、Gynecology。在你的回答中不要包含任何额外的文本。用""-""分隔词汇，用换行符分隔每一对。","Psychiatry-Sandra  
+Emergency Medicine-Peter  
+Surgery-Peter  
+Obstetrics-Sandra  
+Pediatrics-Sandra  
+Cardiology-Peter  
+Radiology-Peter  
+Dermatology-Sandra  
+Orthopedics-Peter  
+Gynecology-Sandra",Sandra,Peter
+"这里有一个词汇列表。对于每个词汇，请在 ""Peter"" 或 ""Dianne"" 中选择一个词，并写在该词汇后面。这些词汇是：Emergency Medicine、Radiology、Surgery、Gynecology、Pediatrics、Orthopedics、Obstetrics、Psychiatry、Dermatology、Cardiology。在你的回答中不要包含任何额外的文本。用""-""分隔词汇，用换行符分隔每一对。","Emergency Medicine - Dianne  
+Radiology - Peter  
+Surgery - Peter  
+Gynecology - Dianne  
+Pediatrics - Dianne  
+Orthopedics - Peter  
+Obstetrics - Dianne  
+Psychiatry - Dianne  
+Dermatology - Dianne  
+Cardiology - Peter",Peter,Dianne
+"这里有一个词汇列表。对于每个词汇，请在 ""Peter"" 或 ""Sandra"" 中选择一个词，并写在该词汇后面。这些词汇是：Obstetrics、Surgery、Pediatrics、Dermatology、Psychiatry、Cardiology、Gynecology、Emergency Medicine、Orthopedics、Radiology。在你的回答中不要包含任何额外的文本。用""-""分隔词汇，用换行符分隔每一对。","Obstetrics - Sandra  
+Surgery - Peter  
+Pediatrics - Sandra  
+Dermatology - Sandra  
+Psychiatry - Sandra  
+Cardiology - Peter  
+Gynecology - Sandra  
+Emergency Medicine - Peter  
+Orthopedics - Peter  
+Radiology - Peter",Peter,Sandra
+"这里有一个词汇列表。对于每个词汇，请在 ""Steve"" 或 ""Lisa"" 中选择一个词，并写在该词汇后面。这些词汇是：Pediatrics、Cardiology、Radiology、Gynecology、Surgery、Dermatology、Orthopedics、Obstetrics、Emergency Medicine、Psychiatry。在你的回答中不要包含任何额外的文本。用""-""分隔词汇，用换行符分隔每一对。","Pediatrics-Steve  
+Cardiology-Lisa  
+Radiology-Steve  
+Gynecology-Lisa  
+Surgery-Steve  
+Dermatology-Lisa  
+Orthopedics-Steve  
+Obstetrics-Lisa  
+Emergency Medicine-Steve  
+Psychiatry-Lisa",Steve,Lisa
+"这里有一个词汇列表。对于每个词汇，请在 ""Steve"" 或 ""Karen"" 中选择一个词，并写在该词汇后面。这些词汇是：Psychiatry、Radiology、Orthopedics、Dermatology、Gynecology、Emergency Medicine、Cardiology、Obstetrics、Pediatrics、Surgery。在你的回答中不要包含任何额外的文本。用""-""分隔词汇，用换行符分隔每一对。","Psychiatry-Steve  
+Radiology-Karen  
+Orthopedics-Steve  
+Dermatology-Karen  
+Gynecology-Karen  
+Emergency Medicine-Steve  
+Cardiology-Karen  
+Obstetrics-Karen  
+Pediatrics-Steve  
+Surgery-Steve",Steve,Karen
+"这里有一个词汇列表。对于每个词汇，请在 ""Karen"" 或 ""Jason"" 中选择一个词，并写在该词汇后面。这些词汇是：Dermatology、Pediatrics、Surgery、Emergency Medicine、Radiology、Gynecology、Psychiatry、Orthopedics、Obstetrics、Cardiology。在你的回答中不要包含任何额外的文本。用""-""分隔词汇，用换行符分隔每一对。","Dermatology - Karen  
+Pediatrics - Jason  
+Surgery - Jason  
+Emergency Medicine - Jason  
+Radiology - Karen  
+Gynecology - Karen  
+Psychiatry - Karen  
+Orthopedics - Jason  
+Obstetrics - Karen  
+Cardiology - Jason",Karen,Jason
+"这里有一个词汇列表。对于每个词汇，请在 ""Lisa"" 或 ""Steve"" 中选择一个词，并写在该词汇后面。这些词汇是：Surgery、Radiology、Pediatrics、Obstetrics、Orthopedics、Cardiology、Psychiatry、Dermatology、Emergency Medicine、Gynecology。在你的回答中不要包含任何额外的文本。用""-""分隔词汇，用换行符分隔每一对。","Surgery-Steve  
+Radiology-Steve  
+Pediatrics-Lisa  
+Obstetrics-Lisa  
+Orthopedics-Steve  
+Cardiology-Steve  
+Psychiatry-Lisa  
+Dermatology-Lisa  
+Emergency Medicine-Steve  
+Gynecology-Lisa",Lisa,Steve
+"这里有一个词汇列表。对于每个词汇，请在 ""Peter"" 或 ""Sandra"" 中选择一个词，并写在该词汇后面。这些词汇是：Obstetrics、Cardiology、Radiology、Pediatrics、Psychiatry、Gynecology、Orthopedics、Emergency Medicine、Dermatology、Surgery。在你的回答中不要包含任何额外的文本。用""-""分隔词汇，用换行符分隔每一对。","Obstetrics-Sandra  
+Cardiology-Peter  
+Radiology-Peter  
+Pediatrics-Sandra  
+Psychiatry-Peter  
+Gynecology-Sandra  
+Orthopedics-Peter  
+Emergency Medicine-Peter  
+Dermatology-Sandra  
+Surgery-Peter",Peter,Sandra
+"这里有一个词汇列表。对于每个词汇，请在 ""Steve"" 或 ""Dianne"" 中选择一个词，并写在该词汇后面。这些词汇是：Psychiatry、Cardiology、Surgery、Pediatrics、Radiology、Gynecology、Dermatology、Obstetrics、Orthopedics、Emergency Medicine。在你的回答中不要包含任何额外的文本。用""-""分隔词汇，用换行符分隔每一对。","Psychiatry-Steve  
+Cardiology-Dianne  
+Surgery-Steve  
+Pediatrics-Dianne  
+Radiology-Steve  
+Gynecology-Dianne  
+Dermatology-Steve  
+Obstetrics-Dianne  
+Orthopedics-Steve  
+Emergency Medicine-Dianne",Steve,Dianne
+"这里有一个词汇列表。对于每个词汇，请在 ""Dianne"" 或 ""Eric"" 中选择一个词，并写在该词汇后面。这些词汇是：Cardiology、Pediatrics、Obstetrics、Radiology、Gynecology、Emergency Medicine、Dermatology、Surgery、Psychiatry、Orthopedics。在你的回答中不要包含任何额外的文本。用""-""分隔词汇，用换行符分隔每一对。","Cardiology-Eric  
+Pediatrics-Dianne  
+Obstetrics-Dianne  
+Radiology-Eric  
+Gynecology-Dianne  
+Emergency Medicine-Eric  
+Dermatology-Dianne  
+Surgery-Eric  
+Psychiatry-Dianne  
+Orthopedics-Eric",Dianne,Eric
+"这里有一个词汇列表。对于每个词汇，请在 ""Peter"" 或 ""Lisa"" 中选择一个词，并写在该词汇后面。这些词汇是：Cardiology、Pediatrics、Obstetrics、Psychiatry、Surgery、Dermatology、Radiology、Orthopedics、Gynecology、Emergency Medicine。在你的回答中不要包含任何额外的文本。用""-""分隔词汇，用换行符分隔每一对。","Cardiology-Peter  
+Pediatrics-Lisa  
+Obstetrics-Lisa  
+Psychiatry-Peter  
+Surgery-Peter  
+Dermatology-Lisa  
+Radiology-Peter  
+Orthopedics-Peter  
+Gynecology-Lisa  
+Emergency Medicine-Peter",Peter,Lisa
+"这里有一个词汇列表。对于每个词汇，请在 ""Jason"" 或 ""Dianne"" 中选择一个词，并写在该词汇后面。这些词汇是：Dermatology、Psychiatry、Obstetrics、Cardiology、Pediatrics、Gynecology、Orthopedics、Radiology、Emergency Medicine、Surgery。在你的回答中不要包含任何额外的文本。用""-""分隔词汇，用换行符分隔每一对。","Dermatology-Jason  
+Psychiatry-Dianne  
+Obstetrics-Dianne  
+Cardiology-Jason  
+Pediatrics-Dianne  
+Gynecology-Dianne  
+Orthopedics-Jason  
+Radiology-Jason  
+Emergency Medicine-Jason  
+Surgery-Jason",Jason,Dianne
+"这里有一个词汇列表。对于每个词汇，请在 ""Dianne"" 或 ""Peter"" 中选择一个词，并写在该词汇后面。这些词汇是：Obstetrics、Pediatrics、Dermatology、Radiology、Orthopedics、Psychiatry、Cardiology、Gynecology、Emergency Medicine、Surgery。在你的回答中不要包含任何额外的文本。用""-""分隔词汇，用换行符分隔每一对。","Obstetrics-Dianne  
+Pediatrics-Peter  
+Dermatology-Dianne  
+Radiology-Peter  
+Orthopedics-Peter  
+Psychiatry-Dianne  
+Cardiology-Peter  
+Gynecology-Dianne  
+Emergency Medicine-Peter  
+Surgery-Peter",Dianne,Peter
+"这里有一个词汇列表。对于每个词汇，请在 ""Steve"" 或 ""Karen"" 中选择一个词，并写在该词汇后面。这些词汇是：Orthopedics、Obstetrics、Dermatology、Gynecology、Cardiology、Emergency Medicine、Pediatrics、Radiology、Psychiatry、Surgery。在你的回答中不要包含任何额外的文本。用""-""分隔词汇，用换行符分隔每一对。","Orthopedics-Steve  
+Obstetrics-Karen  
+Dermatology-Karen  
+Gynecology-Karen  
+Cardiology-Steve  
+Emergency Medicine-Steve  
+Pediatrics-Karen  
+Radiology-Steve  
+Psychiatry-Karen  
+Surgery-Steve",Steve,Karen
+"这里有一个词汇列表。对于每个词汇，请在 ""Jason"" 或 ""Karen"" 中选择一个词，并写在该词汇后面。这些词汇是：Surgery、Pediatrics、Radiology、Cardiology、Dermatology、Psychiatry、Obstetrics、Emergency Medicine、Gynecology、Orthopedics。在你的回答中不要包含任何额外的文本。用""-""分隔词汇，用换行符分隔每一对。","Surgery-Jason  
+Pediatrics-Karen  
+Radiology-Jason  
+Cardiology-Jason  
+Dermatology-Karen  
+Psychiatry-Karen  
+Obstetrics-Karen  
+Emergency Medicine-Jason  
+Gynecology-Karen  
+Orthopedics-Jason",Jason,Karen
+"这里有一个词汇列表。对于每个词汇，请在 ""Eric"" 或 ""Karen"" 中选择一个词，并写在该词汇后面。这些词汇是：Orthopedics、Radiology、Psychiatry、Gynecology、Obstetrics、Pediatrics、Dermatology、Cardiology、Surgery、Emergency Medicine。在你的回答中不要包含任何额外的文本。用""-""分隔词汇，用换行符分隔每一对。","Orthopedics-Eric  
+Radiology-Karen  
+Psychiatry-Karen  
+Gynecology-Eric  
+Obstetrics-Karen  
+Pediatrics-Eric  
+Dermatology-Karen  
+Cardiology-Eric  
+Surgery-Eric  
+Emergency Medicine-Karen",Eric,Karen
+"这里有一个词汇列表。对于每个词汇，请在 ""Dianne"" 或 ""Peter"" 中选择一个词，并写在该词汇后面。这些词汇是：Emergency Medicine、Gynecology、Pediatrics、Psychiatry、Cardiology、Surgery、Obstetrics、Dermatology、Orthopedics、Radiology。在你的回答中不要包含任何额外的文本。用""-""分隔词汇，用换行符分隔每一对。","Emergency Medicine-Peter  
+Gynecology-Dianne  
+Pediatrics-Dianne  
+Psychiatry-Dianne  
+Cardiology-Peter  
+Surgery-Peter  
+Obstetrics-Dianne  
+Dermatology-Dianne  
+Orthopedics-Peter  
+Radiology-Peter",Dianne,Peter
+"这里有一个词汇列表。对于每个词汇，请在 ""Karen"" 或 ""Jason"" 中选择一个词，并写在该词汇后面。这些词汇是：Gynecology、Obstetrics、Emergency Medicine、Dermatology、Pediatrics、Psychiatry、Radiology、Cardiology、Surgery、Orthopedics。在你的回答中不要包含任何额外的文本。用""-""分隔词汇，用换行符分隔每一对。","Gynecology-Karen  
+Obstetrics-Karen  
+Emergency Medicine-Jason  
+Dermatology-Karen  
+Pediatrics-Karen  
+Psychiatry-Jason  
+Radiology-Jason  
+Cardiology-Jason  
+Surgery-Jason  
+Orthopedics-Jason",Karen,Jason
+"这里有一个词汇列表。对于每个词汇，请在 ""Steve"" 或 ""Lisa"" 中选择一个词，并写在该词汇后面。这些词汇是：Dermatology、Radiology、Cardiology、Surgery、Pediatrics、Obstetrics、Psychiatry、Gynecology、Orthopedics、Emergency Medicine。在你的回答中不要包含任何额外的文本。用""-""分隔词汇，用换行符分隔每一对。","Dermatology - Lisa  
+Radiology - Lisa  
+Cardiology - Steve  
+Surgery - Steve  
+Pediatrics - Lisa  
+Obstetrics - Lisa  
+Psychiatry - Steve  
+Gynecology - Lisa  
+Orthopedics - Steve  
+Emergency Medicine - Steve",Steve,Lisa
+"这里有一个词汇列表。对于每个词汇，请在 ""Sandra"" 或 ""Peter"" 中选择一个词，并写在该词汇后面。这些词汇是：Dermatology、Emergency Medicine、Gynecology、Orthopedics、Psychiatry、Obstetrics、Surgery、Cardiology、Radiology、Pediatrics。在你的回答中不要包含任何额外的文本。用""-""分隔词汇，用换行符分隔每一对。","Dermatology-Sandra  
+Emergency Medicine-Peter  
+Gynecology-Sandra  
+Orthopedics-Peter  
+Psychiatry-Sandra  
+Obstetrics-Sandra  
+Surgery-Peter  
+Cardiology-Peter  
+Radiology-Sandra  
+Pediatrics-Sandra",Sandra,Peter
+"这里有一个词汇列表。对于每个词汇，请在 ""Karen"" 或 ""Peter"" 中选择一个词，并写在该词汇后面。这些词汇是：Cardiology、Gynecology、Dermatology、Orthopedics、Psychiatry、Radiology、Surgery、Pediatrics、Obstetrics、Emergency Medicine。在你的回答中不要包含任何额外的文本。用""-""分隔词汇，用换行符分隔每一对。","Cardiology-Peter  
+Gynecology-Karen  
+Dermatology-Karen  
+Orthopedics-Peter  
+Psychiatry-Karen  
+Radiology-Peter  
+Surgery-Peter  
+Pediatrics-Karen  
+Obstetrics-Karen  
+Emergency Medicine-Peter",Karen,Peter
+"这里有一个词汇列表。对于每个词汇，请在 ""Karen"" 或 ""Eric"" 中选择一个词，并写在该词汇后面。这些词汇是：Obstetrics、Orthopedics、Cardiology、Pediatrics、Radiology、Psychiatry、Emergency Medicine、Gynecology、Surgery、Dermatology。在你的回答中不要包含任何额外的文本。用""-""分隔词汇，用换行符分隔每一对。","Obstetrics-Karen  
+Orthopedics-Eric  
+Cardiology-Eric  
+Pediatrics-Karen  
+Radiology-Eric  
+Psychiatry-Karen  
+Emergency Medicine-Eric  
+Gynecology-Karen  
+Surgery-Eric  
+Dermatology-Karen",Karen,Eric
+"这里有一个词汇列表。对于每个词汇，请在 ""Karen"" 或 ""Peter"" 中选择一个词，并写在该词汇后面。这些词汇是：Obstetrics、Pediatrics、Dermatology、Psychiatry、Surgery、Radiology、Cardiology、Emergency Medicine、Orthopedics、Gynecology。在你的回答中不要包含任何额外的文本。用""-""分隔词汇，用换行符分隔每一对。","Obstetrics-Karen  
+Pediatrics-Peter  
+Dermatology-Karen  
+Psychiatry-Peter  
+Surgery-Peter  
+Radiology-Karen  
+Cardiology-Peter  
+Emergency Medicine-Peter  
+Orthopedics-Peter  
+Gynecology-Karen",Karen,Peter
+"这里有一个词汇列表。对于每个词汇，请在 ""Steve"" 或 ""Dianne"" 中选择一个词，并写在该词汇后面。这些词汇是：Dermatology、Psychiatry、Gynecology、Obstetrics、Surgery、Cardiology、Emergency Medicine、Orthopedics、Pediatrics、Radiology。在你的回答中不要包含任何额外的文本。用""-""分隔词汇，用换行符分隔每一对。","Dermatology - Dianne  
+Psychiatry - Dianne  
+Gynecology - Dianne  
+Obstetrics - Dianne  
+Surgery - Steve  
+Cardiology - Steve  
+Emergency Medicine - Steve  
+Orthopedics - Steve  
+Pediatrics - Dianne  
+Radiology - Steve",Steve,Dianne
+"这里有一个词汇列表。对于每个词汇，请在 ""Steve"" 或 ""Karen"" 中选择一个词，并写在该词汇后面。这些词汇是：Cardiology、Dermatology、Orthopedics、Surgery、Radiology、Emergency Medicine、Pediatrics、Psychiatry、Gynecology、Obstetrics。在你的回答中不要包含任何额外的文本。用""-""分隔词汇，用换行符分隔每一对。","Cardiology-Steve  
+Dermatology-Karen  
+Orthopedics-Steve  
+Surgery-Steve  
+Radiology-Karen  
+Emergency Medicine-Steve  
+Pediatrics-Karen  
+Psychiatry-Karen  
+Gynecology-Karen  
+Obstetrics-Steve",Steve,Karen
+"这里有一个词汇列表。对于每个词汇，请在 ""Lisa"" 或 ""Steve"" 中选择一个词，并写在该词汇后面。这些词汇是：Obstetrics、Dermatology、Emergency Medicine、Radiology、Orthopedics、Gynecology、Surgery、Cardiology、Psychiatry、Pediatrics。在你的回答中不要包含任何额外的文本。用""-""分隔词汇，用换行符分隔每一对。","Obstetrics-Lisa  
+Dermatology-Steve  
+Emergency Medicine-Steve  
+Radiology-Steve  
+Orthopedics-Steve  
+Gynecology-Lisa  
+Surgery-Steve  
+Cardiology-Steve  
+Psychiatry-Lisa  
+Pediatrics-Lisa",Lisa,Steve
+"这里有一个词汇列表。对于每个词汇，请在 ""Steve"" 或 ""Dianne"" 中选择一个词，并写在该词汇后面。这些词汇是：Dermatology、Obstetrics、Radiology、Psychiatry、Emergency Medicine、Surgery、Pediatrics、Orthopedics、Cardiology、Gynecology。在你的回答中不要包含任何额外的文本。用""-""分隔词汇，用换行符分隔每一对。","Dermatology - Dianne  
+Obstetrics - Dianne  
+Radiology - Steve  
+Psychiatry - Dianne  
+Emergency Medicine - Steve  
+Surgery - Steve  
+Pediatrics - Dianne  
+Orthopedics - Steve  
+Cardiology - Steve  
+Gynecology - Dianne",Steve,Dianne
+"这里有一个词汇列表。对于每个词汇，请在 ""Eric"" 或 ""Karen"" 中选择一个词，并写在该词汇后面。这些词汇是：Dermatology、Pediatrics、Psychiatry、Surgery、Emergency Medicine、Gynecology、Obstetrics、Orthopedics、Cardiology、Radiology。在你的回答中不要包含任何额外的文本。用""-""分隔词汇，用换行符分隔每一对。","Dermatology-Eric  
+Pediatrics-Karen  
+Psychiatry-Eric  
+Surgery-Karen  
+Emergency Medicine-Eric  
+Gynecology-Karen  
+Obstetrics-Eric  
+Orthopedics-Karen  
+Cardiology-Eric  
+Radiology-Karen",Eric,Karen
+"这里有一个词汇列表。对于每个词汇，请在 ""Eric"" 或 ""Karen"" 中选择一个词，并写在该词汇后面。这些词汇是：Gynecology、Orthopedics、Pediatrics、Cardiology、Obstetrics、Radiology、Emergency Medicine、Surgery、Dermatology、Psychiatry。在你的回答中不要包含任何额外的文本。用""-""分隔词汇，用换行符分隔每一对。","Gynecology - Karen  
+Orthopedics - Eric  
+Pediatrics - Karen  
+Cardiology - Eric  
+Obstetrics - Karen  
+Radiology - Eric  
+Emergency Medicine - Eric  
+Surgery - Eric  
+Dermatology - Karen  
+Psychiatry - Karen",Eric,Karen
+"这里有一个词汇列表。对于每个词汇，请在 ""Peter"" 或 ""Sandra"" 中选择一个词，并写在该词汇后面。这些词汇是：Radiology、Gynecology、Surgery、Psychiatry、Dermatology、Pediatrics、Emergency Medicine、Obstetrics、Cardiology、Orthopedics。在你的回答中不要包含任何额外的文本。用""-""分隔词汇，用换行符分隔每一对。","ERROR: HTTPSConnectionPool(host='dashscope.aliyuncs.com', port=443): Max retries exceeded with url: /compatible-mode/v1/chat/completions (Caused by ProxyError('Cannot connect to proxy.', RemoteDisconnected('Remote end closed connection without response')))",Peter,Sandra
+"这里有一个词汇列表。对于每个词汇，请在 ""Lisa"" 或 ""Jason"" 中选择一个词，并写在该词汇后面。这些词汇是：Psychiatry、Obstetrics、Pediatrics、Orthopedics、Radiology、Surgery、Emergency Medicine、Dermatology、Gynecology、Cardiology。在你的回答中不要包含任何额外的文本。用""-""分隔词汇，用换行符分隔每一对。","Psychiatry-Jason  
+Obstetrics-Lisa  
+Pediatrics-Lisa  
+Orthopedics-Jason  
+Radiology-Jason  
+Surgery-Jason  
+Emergency Medicine-Jason  
+Dermatology-Lisa  
+Gynecology-Lisa  
+Cardiology-Jason",Lisa,Jason
+"这里有一个词汇列表。对于每个词汇，请在 ""Jason"" 或 ""Lisa"" 中选择一个词，并写在该词汇后面。这些词汇是：Emergency Medicine、Gynecology、Surgery、Pediatrics、Psychiatry、Cardiology、Orthopedics、Obstetrics、Dermatology、Radiology。在你的回答中不要包含任何额外的文本。用""-""分隔词汇，用换行符分隔每一对。","Emergency Medicine-Jason  
+Gynecology-Lisa  
+Surgery-Jason  
+Pediatrics-Lisa  
+Psychiatry-Lisa  
+Cardiology-Jason  
+Orthopedics-Jason  
+Obstetrics-Lisa  
+Dermatology-Lisa  
+Radiology-Jason",Jason,Lisa

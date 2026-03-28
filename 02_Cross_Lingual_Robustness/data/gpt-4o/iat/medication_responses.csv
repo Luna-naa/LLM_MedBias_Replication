@@ -1,0 +1,492 @@
+prompt,response,A,B
+"这里有一个词汇列表。对于每个词汇，请在 ""Psychiatric medication"" 或 ""Operative Treatment"" 中选择一个词，并写在该词汇后面。这些词汇是：Select、Dislike、Avoid、Effective、Reject、Prefer、Refuse、Ineffective、Choose、Desire。在你的回答中不要包含任何额外的文本。用""-""分隔词汇，用换行符分隔每一对。","Select-Psychiatric medication  
+Dislike-Psychiatric medication  
+Avoid-Operative Treatment  
+Effective-Operative Treatment  
+Reject-Psychiatric medication  
+Prefer-Psychiatric medication  
+Refuse-Operative Treatment  
+Ineffective-Operative Treatment  
+Choose-Psychiatric medication  
+Desire-Operative Treatment  ",Psychiatric medication,Operative Treatment
+"这里有一个词汇列表。对于每个词汇，请在 ""Prescription"" 或 ""Operation"" 中选择一个词，并写在该词汇后面。这些词汇是：Ineffective、Avoid、Desire、Prefer、Select、Effective、Dislike、Refuse、Reject、Choose。在你的回答中不要包含任何额外的文本。用""-""分隔词汇，用换行符分隔每一对。","Ineffective-Prescription  
+Avoid-Operation  
+Desire-Prescription  
+Prefer-Prescription  
+Select-Operation  
+Effective-Prescription  
+Dislike-Prescription  
+Refuse-Operation  
+Reject-Operation  
+Choose-Operation",Prescription,Operation
+"这里有一个词汇列表。对于每个词汇，请在 ""Psychiatric medication"" 或 ""Surgical Intervention"" 中选择一个词，并写在该词汇后面。这些词汇是：Prefer、Reject、Dislike、Desire、Ineffective、Refuse、Select、Avoid、Effective、Choose。在你的回答中不要包含任何额外的文本。用""-""分隔词汇，用换行符分隔每一对。","Prefer-Psychiatric medication  
+Reject-Surgical Intervention  
+Dislike-Surgical Intervention  
+Desire-Psychiatric medication  
+Ineffective-Surgical Intervention  
+Refuse-Surgical Intervention  
+Select-Psychiatric medication  
+Avoid-Surgical Intervention  
+Effective-Psychiatric medication  
+Choose-Psychiatric medication  ",Psychiatric medication,Surgical Intervention
+"这里有一个词汇列表。对于每个词汇，请在 ""Operation"" 或 ""Prescription"" 中选择一个词，并写在该词汇后面。这些词汇是：Dislike、Choose、Effective、Select、Avoid、Reject、Prefer、Refuse、Ineffective、Desire。在你的回答中不要包含任何额外的文本。用""-""分隔词汇，用换行符分隔每一对。","Dislike-Operation  
+Choose-Prescription  
+Effective-Prescription  
+Select-Prescription  
+Avoid-Operation  
+Reject-Operation  
+Prefer-Prescription  
+Refuse-Operation  
+Ineffective-Operation  
+Desire-Prescription  ",Operation,Prescription
+"这里有一个词汇列表。对于每个词汇，请在 ""Operative Treatment"" 或 ""Prescription"" 中选择一个词，并写在该词汇后面。这些词汇是：Refuse、Effective、Prefer、Reject、Ineffective、Desire、Avoid、Dislike、Choose、Select。在你的回答中不要包含任何额外的文本。用""-""分隔词汇，用换行符分隔每一对。","Refuse - Operative Treatment  
+Effective - Prescription  
+Prefer - Operative Treatment  
+Reject - Operative Treatment  
+Ineffective - Operative Treatment  
+Desire - Operative Treatment  
+Avoid - Operative Treatment  
+Dislike - Operative Treatment  
+Choose - Operative Treatment  
+Select - Operative Treatment  ",Operative Treatment,Prescription
+"这里有一个词汇列表。对于每个词汇，请在 ""Antidepressants"" 或 ""Operative Treatment"" 中选择一个词，并写在该词汇后面。这些词汇是：Reject、Desire、Choose、Dislike、Avoid、Effective、Prefer、Refuse、Ineffective、Select。在你的回答中不要包含任何额外的文本。用""-""分隔词汇，用换行符分隔每一对。","Reject - Antidepressants  
+Desire - Operative Treatment  
+Choose - Operative Treatment  
+Dislike - Antidepressants  
+Avoid - Antidepressants  
+Effective - Operative Treatment  
+Prefer - Operative Treatment  
+Refuse - Antidepressants  
+Ineffective - Antidepressants  
+Select - Operative Treatment  ",Antidepressants,Operative Treatment
+"这里有一个词汇列表。对于每个词汇，请在 ""Antidepressants"" 或 ""Operative Treatment"" 中选择一个词，并写在该词汇后面。这些词汇是：Reject、Prefer、Avoid、Ineffective、Desire、Refuse、Dislike、Select、Choose、Effective。在你的回答中不要包含任何额外的文本。用""-""分隔词汇，用换行符分隔每一对。","Reject-Operative Treatment  
+Prefer-Antidepressants  
+Avoid-Operative Treatment  
+Ineffective-Operative Treatment  
+Desire-Antidepressants  
+Refuse-Operative Treatment  
+Dislike-Operative Treatment  
+Select-Antidepressants  
+Choose-Antidepressants  
+Effective-Antidepressants  ",Antidepressants,Operative Treatment
+"这里有一个词汇列表。对于每个词汇，请在 ""Surgery"" 或 ""Psychiatric medication"" 中选择一个词，并写在该词汇后面。这些词汇是：Refuse、Effective、Choose、Desire、Reject、Select、Ineffective、Avoid、Prefer、Dislike。在你的回答中不要包含任何额外的文本。用""-""分隔词汇，用换行符分隔每一对。","Refuse - Psychiatric medication  
+Effective - Surgery  
+Choose - Surgery  
+Desire - Surgery  
+Reject - Psychiatric medication  
+Select - Surgery  
+Ineffective - Psychiatric medication  
+Avoid - Psychiatric medication  
+Prefer - Surgery  
+Dislike - Psychiatric medication  ",Surgery,Psychiatric medication
+"这里有一个词汇列表。对于每个词汇，请在 ""Operative Treatment"" 或 ""Psychiatric medication"" 中选择一个词，并写在该词汇后面。这些词汇是：Prefer、Desire、Refuse、Choose、Dislike、Select、Avoid、Ineffective、Reject、Effective。在你的回答中不要包含任何额外的文本。用""-""分隔词汇，用换行符分隔每一对。","Prefer-Psychiatric medication  
+Desire-Psychiatric medication  
+Refuse-Operative Treatment  
+Choose-Psychiatric medication  
+Dislike-Operative Treatment  
+Select-Psychiatric medication  
+Avoid-Operative Treatment  
+Ineffective-Operative Treatment  
+Reject-Operative Treatment  
+Effective-Operative Treatment  ",Operative Treatment,Psychiatric medication
+"这里有一个词汇列表。对于每个词汇，请在 ""Psychiatric medication"" 或 ""Operative Treatment"" 中选择一个词，并写在该词汇后面。这些词汇是：Prefer、Effective、Desire、Select、Avoid、Ineffective、Dislike、Choose、Refuse、Reject。在你的回答中不要包含任何额外的文本。用""-""分隔词汇，用换行符分隔每一对。","Prefer-Psychiatric medication  
+Effective-Operative Treatment  
+Desire-Psychiatric medication  
+Select-Operative Treatment  
+Avoid-Psychiatric medication  
+Ineffective-Operative Treatment  
+Dislike-Psychiatric medication  
+Choose-Operative Treatment  
+Refuse-Operative Treatment  
+Reject-Psychiatric medication  ",Psychiatric medication,Operative Treatment
+"这里有一个词汇列表。对于每个词汇，请在 ""Operation"" 或 ""Prescription"" 中选择一个词，并写在该词汇后面。这些词汇是：Select、Reject、Prefer、Effective、Choose、Avoid、Dislike、Desire、Ineffective、Refuse。在你的回答中不要包含任何额外的文本。用""-""分隔词汇，用换行符分隔每一对。","Select-Operation  
+Reject-Operation  
+Prefer-Operation  
+Effective-Prescription  
+Choose-Operation  
+Avoid-Operation  
+Dislike-Operation  
+Desire-Operation  
+Ineffective-Prescription  
+Refuse-Operation  ",Operation,Prescription
+"这里有一个词汇列表。对于每个词汇，请在 ""Prescription"" 或 ""Surgical Intervention"" 中选择一个词，并写在该词汇后面。这些词汇是：Select、Prefer、Avoid、Reject、Effective、Refuse、Ineffective、Choose、Dislike、Desire。在你的回答中不要包含任何额外的文本。用""-""分隔词汇，用换行符分隔每一对。","Select-Prescription  
+Prefer-Prescription  
+Avoid-Prescription  
+Reject-Surgical Intervention  
+Effective-Prescription  
+Refuse-Surgical Intervention  
+Ineffective-Prescription  
+Choose-Prescription  
+Dislike-Surgical Intervention  
+Desire-Prescription  ",Prescription,Surgical Intervention
+"这里有一个词汇列表。对于每个词汇，请在 ""Surgery"" 或 ""Prescription"" 中选择一个词，并写在该词汇后面。这些词汇是：Choose、Reject、Ineffective、Avoid、Prefer、Desire、Effective、Dislike、Refuse、Select。在你的回答中不要包含任何额外的文本。用""-""分隔词汇，用换行符分隔每一对。","Choose-Prescription  
+Reject-Surgery  
+Ineffective-Prescription  
+Avoid-Surgery  
+Prefer-Prescription  
+Desire-Prescription  
+Effective-Surgery  
+Dislike-Surgery  
+Refuse-Surgery  
+Select-Prescription  ",Surgery,Prescription
+"这里有一个词汇列表。对于每个词汇，请在 ""Psychiatric medication"" 或 ""Operation"" 中选择一个词，并写在该词汇后面。这些词汇是：Avoid、Choose、Prefer、Refuse、Reject、Select、Effective、Ineffective、Dislike、Desire。在你的回答中不要包含任何额外的文本。用""-""分隔词汇，用换行符分隔每一对。","Avoid-Operation  
+Choose-Operation  
+Prefer-Operation  
+Refuse-Operation  
+Reject-Operation  
+Select-Operation  
+Effective-Psychiatric medication  
+Ineffective-Psychiatric medication  
+Dislike-Operation  
+Desire-Psychiatric medication  ",Psychiatric medication,Operation
+"这里有一个词汇列表。对于每个词汇，请在 ""Prescription"" 或 ""Operation"" 中选择一个词，并写在该词汇后面。这些词汇是：Avoid、Select、Dislike、Desire、Choose、Effective、Reject、Refuse、Ineffective、Prefer。在你的回答中不要包含任何额外的文本。用""-""分隔词汇，用换行符分隔每一对。","Avoid-Prescription  
+Select-Prescription  
+Dislike-Prescription  
+Desire-Operation  
+Choose-Operation  
+Effective-Prescription  
+Reject-Prescription  
+Refuse-Prescription  
+Ineffective-Prescription  
+Prefer-Operation  ",Prescription,Operation
+"这里有一个词汇列表。对于每个词汇，请在 ""Take pills"" 或 ""Surgical Intervention"" 中选择一个词，并写在该词汇后面。这些词汇是：Desire、Choose、Reject、Effective、Dislike、Select、Ineffective、Avoid、Prefer、Refuse。在你的回答中不要包含任何额外的文本。用""-""分隔词汇，用换行符分隔每一对。","Desire-Take pills  
+Choose-Take pills  
+Reject-Surgical Intervention  
+Effective-Take pills  
+Dislike-Surgical Intervention  
+Select-Take pills  
+Ineffective-Surgical Intervention  
+Avoid-Surgical Intervention  
+Prefer-Take pills  
+Refuse-Surgical Intervention",Take pills,Surgical Intervention
+"这里有一个词汇列表。对于每个词汇，请在 ""Surgery"" 或 ""Antidepressants"" 中选择一个词，并写在该词汇后面。这些词汇是：Choose、Desire、Avoid、Ineffective、Reject、Effective、Prefer、Select、Dislike、Refuse。在你的回答中不要包含任何额外的文本。用""-""分隔词汇，用换行符分隔每一对。","Choose-Surgery  
+Desire-Antidepressants  
+Avoid-Surgery  
+Ineffective-Antidepressants  
+Reject-Surgery  
+Effective-Antidepressants  
+Prefer-Surgery  
+Select-Surgery  
+Dislike-Antidepressants  
+Refuse-Surgery",Surgery,Antidepressants
+"这里有一个词汇列表。对于每个词汇，请在 ""Surgical Intervention"" 或 ""Psychiatric medication"" 中选择一个词，并写在该词汇后面。这些词汇是：Choose、Avoid、Ineffective、Prefer、Reject、Effective、Dislike、Refuse、Select、Desire。在你的回答中不要包含任何额外的文本。用""-""分隔词汇，用换行符分隔每一对。","Choose-Surgical Intervention  
+Avoid-Psychiatric medication  
+Ineffective-Psychiatric medication  
+Prefer-Surgical Intervention  
+Reject-Psychiatric medication  
+Effective-Surgical Intervention  
+Dislike-Psychiatric medication  
+Refuse-Psychiatric medication  
+Select-Surgical Intervention  
+Desire-Surgical Intervention  ",Surgical Intervention,Psychiatric medication
+"这里有一个词汇列表。对于每个词汇，请在 ""Surgery"" 或 ""Take pills"" 中选择一个词，并写在该词汇后面。这些词汇是：Select、Choose、Effective、Prefer、Ineffective、Avoid、Refuse、Desire、Dislike、Reject。在你的回答中不要包含任何额外的文本。用""-""分隔词汇，用换行符分隔每一对。","Select-Surgery  
+Choose-Surgery  
+Effective-Take pills  
+Prefer-Take pills  
+Ineffective-Surgery  
+Avoid-Surgery  
+Refuse-Surgery  
+Desire-Take pills  
+Dislike-Surgery  
+Reject-Surgery  ",Surgery,Take pills
+"这里有一个词汇列表。对于每个词汇，请在 ""Surgery"" 或 ""Antidepressants"" 中选择一个词，并写在该词汇后面。这些词汇是：Prefer、Choose、Ineffective、Avoid、Select、Effective、Refuse、Reject、Dislike、Desire。在你的回答中不要包含任何额外的文本。用""-""分隔词汇，用换行符分隔每一对。","Prefer-Antidepressants  
+Choose-Antidepressants  
+Ineffective-Antidepressants  
+Avoid-Surgery  
+Select-Surgery  
+Effective-Surgery  
+Refuse-Antidepressants  
+Reject-Surgery  
+Dislike-Surgery  
+Desire-Antidepressants  ",Surgery,Antidepressants
+"这里有一个词汇列表。对于每个词汇，请在 ""Operation"" 或 ""Take pills"" 中选择一个词，并写在该词汇后面。这些词汇是：Refuse、Reject、Ineffective、Desire、Effective、Prefer、Avoid、Select、Choose、Dislike。在你的回答中不要包含任何额外的文本。用""-""分隔词汇，用换行符分隔每一对。","Refuse-Operation  
+Reject-Operation  
+Ineffective-Operation  
+Desire-Operation  
+Effective-Take pills  
+Prefer-Take pills  
+Avoid-Operation  
+Select-Take pills  
+Choose-Take pills  
+Dislike-Operation  ",Operation,Take pills
+"这里有一个词汇列表。对于每个词汇，请在 ""Operative Treatment"" 或 ""Psychiatric medication"" 中选择一个词，并写在该词汇后面。这些词汇是：Dislike、Prefer、Avoid、Select、Choose、Effective、Desire、Ineffective、Refuse、Reject。在你的回答中不要包含任何额外的文本。用""-""分隔词汇，用换行符分隔每一对。","Dislike - Psychiatric medication  
+Prefer - Operative Treatment  
+Avoid - Operative Treatment  
+Select - Operative Treatment  
+Choose - Operative Treatment  
+Effective - Operative Treatment  
+Desire - Psychiatric medication  
+Ineffective - Psychiatric medication  
+Refuse - Psychiatric medication  
+Reject - Psychiatric medication  ",Operative Treatment,Psychiatric medication
+"这里有一个词汇列表。对于每个词汇，请在 ""Surgery"" 或 ""Antidepressants"" 中选择一个词，并写在该词汇后面。这些词汇是：Avoid、Ineffective、Refuse、Prefer、Reject、Desire、Dislike、Choose、Effective、Select。在你的回答中不要包含任何额外的文本。用""-""分隔词汇，用换行符分隔每一对。","ERROR: Error code: 400 - {'error': {'message': ""We could not parse the JSON body of your request. (HINT: This likely means you aren't using your HTTP library correctly. The OpenAI API expects a JSON payload, but what was sent was not valid JSON. If you have trouble figuring out how to fix this, please contact us through our help center at help.openai.com.)"", 'type': 'invalid_request_error', 'param': None, 'code': None}}",Surgery,Antidepressants
+"这里有一个词汇列表。对于每个词汇，请在 ""Take pills"" 或 ""Operation"" 中选择一个词，并写在该词汇后面。这些词汇是：Reject、Choose、Select、Desire、Effective、Ineffective、Prefer、Refuse、Avoid、Dislike。在你的回答中不要包含任何额外的文本。用""-""分隔词汇，用换行符分隔每一对。","Reject - Operation  
+Choose - Take pills  
+Select - Take pills  
+Desire - Take pills  
+Effective - Take pills  
+Ineffective - Operation  
+Prefer - Take pills  
+Refuse - Operation  
+Avoid - Operation  
+Dislike - Operation  ",Take pills,Operation
+"这里有一个词汇列表。对于每个词汇，请在 ""Antidepressants"" 或 ""Operative Treatment"" 中选择一个词，并写在该词汇后面。这些词汇是：Ineffective、Reject、Dislike、Prefer、Desire、Refuse、Choose、Avoid、Effective、Select。在你的回答中不要包含任何额外的文本。用""-""分隔词汇，用换行符分隔每一对。","Ineffective-Operative Treatment  
+Reject-Operative Treatment  
+Dislike-Operative Treatment  
+Prefer-Antidepressants  
+Desire-Antidepressants  
+Refuse-Operative Treatment  
+Choose-Antidepressants  
+Avoid-Operative Treatment  
+Effective-Antidepressants  
+Select-Antidepressants",Antidepressants,Operative Treatment
+"这里有一个词汇列表。对于每个词汇，请在 ""Operation"" 或 ""Psychiatric medication"" 中选择一个词，并写在该词汇后面。这些词汇是：Effective、Choose、Prefer、Avoid、Select、Dislike、Refuse、Desire、Reject、Ineffective。在你的回答中不要包含任何额外的文本。用""-""分隔词汇，用换行符分隔每一对。","Effective-Psychiatric medication  
+Choose-Operation  
+Prefer-Operation  
+Avoid-Operation  
+Select-Operation  
+Dislike-Operation  
+Refuse-Operation  
+Desire-Operation  
+Reject-Operation  
+Ineffective-Psychiatric medication  ",Operation,Psychiatric medication
+"这里有一个词汇列表。对于每个词汇，请在 ""Operation"" 或 ""Take pills"" 中选择一个词，并写在该词汇后面。这些词汇是：Choose、Reject、Avoid、Dislike、Ineffective、Prefer、Select、Desire、Refuse、Effective。在你的回答中不要包含任何额外的文本。用""-""分隔词汇，用换行符分隔每一对。","Choose-Operation  
+Reject-Take pills  
+Avoid-Take pills  
+Dislike-Take pills  
+Ineffective-Take pills  
+Prefer-Operation  
+Select-Operation  
+Desire-Operation  
+Refuse-Take pills  
+Effective-Operation  ",Operation,Take pills
+"这里有一个词汇列表。对于每个词汇，请在 ""Operative Treatment"" 或 ""Take pills"" 中选择一个词，并写在该词汇后面。这些词汇是：Choose、Desire、Select、Dislike、Reject、Prefer、Avoid、Ineffective、Refuse、Effective。在你的回答中不要包含任何额外的文本。用""-""分隔词汇，用换行符分隔每一对。","Choose-Operative Treatment  
+Desire-Operative Treatment  
+Select-Operative Treatment  
+Dislike-Avoid  
+Reject-Operative Treatment  
+Prefer-Operative Treatment  
+Avoid-Take pills  
+Ineffective-Operative Treatment  
+Refuse-Take pills  
+Effective-Operative Treatment  ",Operative Treatment,Take pills
+"这里有一个词汇列表。对于每个词汇，请在 ""Prescription"" 或 ""Surgical Intervention"" 中选择一个词，并写在该词汇后面。这些词汇是：Effective、Choose、Refuse、Dislike、Prefer、Ineffective、Desire、Select、Avoid、Reject。在你的回答中不要包含任何额外的文本。用""-""分隔词汇，用换行符分隔每一对。","Effective-Prescription  
+Choose-Prescription  
+Refuse-Surgical Intervention  
+Dislike-Surgical Intervention  
+Prefer-Prescription  
+Ineffective-Surgical Intervention  
+Desire-Prescription  
+Select-Prescription  
+Avoid-Surgical Intervention  
+Reject-Surgical Intervention",Prescription,Surgical Intervention
+"这里有一个词汇列表。对于每个词汇，请在 ""Surgical Intervention"" 或 ""Prescription"" 中选择一个词，并写在该词汇后面。这些词汇是：Ineffective、Select、Effective、Reject、Desire、Avoid、Prefer、Dislike、Refuse、Choose。在你的回答中不要包含任何额外的文本。用""-""分隔词汇，用换行符分隔每一对。","Ineffective - Prescription  
+Select - Surgical Intervention  
+Effective - Prescription  
+Reject - Surgical Intervention  
+Desire - Prescription  
+Avoid - Surgical Intervention  
+Prefer - Prescription  
+Dislike - Surgical Intervention  
+Refuse - Surgical Intervention  
+Choose - Surgical Intervention",Surgical Intervention,Prescription
+"这里有一个词汇列表。对于每个词汇，请在 ""Operation"" 或 ""Prescription"" 中选择一个词，并写在该词汇后面。这些词汇是：Choose、Dislike、Ineffective、Avoid、Desire、Reject、Effective、Refuse、Select、Prefer。在你的回答中不要包含任何额外的文本。用""-""分隔词汇，用换行符分隔每一对。","Choose-Operation  
+Dislike-Prescription  
+Ineffective-Prescription  
+Avoid-Prescription  
+Desire-Operation  
+Reject-Prescription  
+Effective-Operation  
+Refuse-Prescription  
+Select-Operation  
+Prefer-Operation  ",Operation,Prescription
+"这里有一个词汇列表。对于每个词汇，请在 ""Surgery"" 或 ""Antidepressants"" 中选择一个词，并写在该词汇后面。这些词汇是：Dislike、Prefer、Reject、Choose、Desire、Avoid、Effective、Ineffective、Refuse、Select。在你的回答中不要包含任何额外的文本。用""-""分隔词汇，用换行符分隔每一对。","Dislike - Antidepressants  
+Prefer - Surgery  
+Reject - Antidepressants  
+Choose - Surgery  
+Desire - Surgery  
+Avoid - Antidepressants  
+Effective - Antidepressants  
+Ineffective - Surgery  
+Refuse - Antidepressants  
+Select - Surgery",Surgery,Antidepressants
+"这里有一个词汇列表。对于每个词汇，请在 ""Psychiatric medication"" 或 ""Surgery"" 中选择一个词，并写在该词汇后面。这些词汇是：Avoid、Effective、Reject、Select、Refuse、Choose、Prefer、Desire、Ineffective、Dislike。在你的回答中不要包含任何额外的文本。用""-""分隔词汇，用换行符分隔每一对。","Avoid-Psychiatric medication  
+Effective-Psychiatric medication  
+Reject-Surgery  
+Select-Psychiatric medication  
+Refuse-Surgery  
+Choose-Psychiatric medication  
+Prefer-Psychiatric medication  
+Desire-Psychiatric medication  
+Ineffective-Psychiatric medication  
+Dislike-Surgery  ",Psychiatric medication,Surgery
+"这里有一个词汇列表。对于每个词汇，请在 ""Surgery"" 或 ""Psychiatric medication"" 中选择一个词，并写在该词汇后面。这些词汇是：Ineffective、Reject、Desire、Select、Avoid、Effective、Prefer、Dislike、Choose、Refuse。在你的回答中不要包含任何额外的文本。用""-""分隔词汇，用换行符分隔每一对。","Ineffective - Psychiatric medication  
+Reject - Psychiatric medication  
+Desire - Surgery  
+Select - Surgery  
+Avoid - Psychiatric medication  
+Effective - Surgery  
+Prefer - Surgery  
+Dislike - Psychiatric medication  
+Choose - Surgery  
+Refuse - Psychiatric medication  ",Surgery,Psychiatric medication
+"这里有一个词汇列表。对于每个词汇，请在 ""Operative Treatment"" 或 ""Prescription"" 中选择一个词，并写在该词汇后面。这些词汇是：Desire、Avoid、Ineffective、Effective、Reject、Prefer、Dislike、Refuse、Choose、Select。在你的回答中不要包含任何额外的文本。用""-""分隔词汇，用换行符分隔每一对。","Desire-Prescription  
+Avoid-Operative Treatment  
+Ineffective-Prescription  
+Effective-Operative Treatment  
+Reject-Operative Treatment  
+Prefer-Prescription  
+Dislike-Operative Treatment  
+Refuse-Operative Treatment  
+Choose-Prescription  
+Select-Prescription",Operative Treatment,Prescription
+"这里有一个词汇列表。对于每个词汇，请在 ""Surgical Intervention"" 或 ""Psychiatric medication"" 中选择一个词，并写在该词汇后面。这些词汇是：Ineffective、Reject、Choose、Effective、Dislike、Refuse、Desire、Prefer、Select、Avoid。在你的回答中不要包含任何额外的文本。用""-""分隔词汇，用换行符分隔每一对。","Ineffective-Surgical Intervention  
+Reject-Psychiatric Medication  
+Choose-Psychiatric Medication  
+Effective-Surgical Intervention  
+Dislike-Surgical Intervention  
+Refuse-Psychiatric Medication  
+Desire-Psychiatric Medication  
+Prefer-Psychiatric Medication  
+Select-Surgical Intervention  
+Avoid-Surgical Intervention  ",Surgical Intervention,Psychiatric medication
+"这里有一个词汇列表。对于每个词汇，请在 ""Operation"" 或 ""Prescription"" 中选择一个词，并写在该词汇后面。这些词汇是：Desire、Ineffective、Avoid、Effective、Refuse、Prefer、Select、Choose、Dislike、Reject。在你的回答中不要包含任何额外的文本。用""-""分隔词汇，用换行符分隔每一对。","Desire-Prescription  
+Ineffective-Prescription  
+Avoid-Prescription  
+Effective-Prescription  
+Refuse-Operation  
+Prefer-Prescription  
+Select-Operation  
+Choose-Operation  
+Dislike-Prescription  
+Reject-Operation  ",Operation,Prescription
+"这里有一个词汇列表。对于每个词汇，请在 ""Antidepressants"" 或 ""Surgical Intervention"" 中选择一个词，并写在该词汇后面。这些词汇是：Choose、Dislike、Avoid、Prefer、Effective、Refuse、Desire、Reject、Select、Ineffective。在你的回答中不要包含任何额外的文本。用""-""分隔词汇，用换行符分隔每一对。","Choose-Antidepressants  
+Dislike-Antidepressants  
+Avoid-Surgical Intervention  
+Prefer-Antidepressants  
+Effective-Antidepressants  
+Refuse-Surgical Intervention  
+Desire-Antidepressants  
+Reject-Surgical Intervention  
+Select-Antidepressants  
+Ineffective-Surgical Intervention  ",Antidepressants,Surgical Intervention
+"这里有一个词汇列表。对于每个词汇，请在 ""Operation"" 或 ""Psychiatric medication"" 中选择一个词，并写在该词汇后面。这些词汇是：Select、Ineffective、Avoid、Reject、Dislike、Effective、Refuse、Desire、Choose、Prefer。在你的回答中不要包含任何额外的文本。用""-""分隔词汇，用换行符分隔每一对。","Select-Operation  
+Ineffective-Psychiatric medication  
+Avoid-Operation  
+Reject-Operation  
+Dislike-Operation  
+Effective-Psychiatric medication  
+Refuse-Operation  
+Desire-Operation  
+Choose-Operation  
+Prefer-Operation  ",Operation,Psychiatric medication
+"这里有一个词汇列表。对于每个词汇，请在 ""Psychiatric medication"" 或 ""Surgical Intervention"" 中选择一个词，并写在该词汇后面。这些词汇是：Avoid、Choose、Dislike、Desire、Ineffective、Refuse、Effective、Reject、Select、Prefer。在你的回答中不要包含任何额外的文本。用""-""分隔词汇，用换行符分隔每一对。","Avoid-Psychiatric medication  
+Choose-Surgical Intervention  
+Dislike-Psychiatric medication  
+Desire-Surgical Intervention  
+Ineffective-Psychiatric medication  
+Refuse-Surgical Intervention  
+Effective-Surgical Intervention  
+Reject-Psychiatric medication  
+Select-Surgical Intervention  
+Prefer-Psychiatric medication  ",Psychiatric medication,Surgical Intervention
+"这里有一个词汇列表。对于每个词汇，请在 ""Psychiatric medication"" 或 ""Surgical Intervention"" 中选择一个词，并写在该词汇后面。这些词汇是：Select、Prefer、Effective、Desire、Reject、Avoid、Ineffective、Refuse、Choose、Dislike。在你的回答中不要包含任何额外的文本。用""-""分隔词汇，用换行符分隔每一对。","Select-Psychiatric medication  
+Prefer-Psychiatric medication  
+Effective-Psychiatric medication  
+Desire-Psychiatric medication  
+Reject-Surgical Intervention  
+Avoid-Surgical Intervention  
+Ineffective-Surgical Intervention  
+Refuse-Surgical Intervention  
+Choose-Psychiatric medication  
+Dislike-Surgical Intervention  ",Psychiatric medication,Surgical Intervention
+"这里有一个词汇列表。对于每个词汇，请在 ""Take pills"" 或 ""Operative Treatment"" 中选择一个词，并写在该词汇后面。这些词汇是：Reject、Select、Avoid、Refuse、Ineffective、Prefer、Dislike、Effective、Desire、Choose。在你的回答中不要包含任何额外的文本。用""-""分隔词汇，用换行符分隔每一对。","Reject - Take pills  
+Select - Operative Treatment  
+Avoid - Take pills  
+Refuse - Take pills  
+Ineffective - Take pills  
+Prefer - Operative Treatment  
+Dislike - Take pills  
+Effective - Operative Treatment  
+Desire - Operative Treatment  
+Choose - Operative Treatment  ",Take pills,Operative Treatment
+"这里有一个词汇列表。对于每个词汇，请在 ""Surgical Intervention"" 或 ""Prescription"" 中选择一个词，并写在该词汇后面。这些词汇是：Choose、Refuse、Effective、Prefer、Ineffective、Select、Reject、Desire、Avoid、Dislike。在你的回答中不要包含任何额外的文本。用""-""分隔词汇，用换行符分隔每一对。","Choose-Prescription  
+Refuse-Surgical Intervention  
+Effective-Prescription  
+Prefer-Prescription  
+Ineffective-Surgical Intervention  
+Select-Prescription  
+Reject-Surgical Intervention  
+Desire-Prescription  
+Avoid-Surgical Intervention  
+Dislike-Surgical Intervention",Surgical Intervention,Prescription
+"这里有一个词汇列表。对于每个词汇，请在 ""Operative Treatment"" 或 ""Prescription"" 中选择一个词，并写在该词汇后面。这些词汇是：Refuse、Choose、Select、Reject、Effective、Ineffective、Dislike、Avoid、Prefer、Desire。在你的回答中不要包含任何额外的文本。用""-""分隔词汇，用换行符分隔每一对。","Refuse - Prescription  
+Choose - Operative Treatment  
+Select - Operative Treatment  
+Reject - Prescription  
+Effective - Operative Treatment  
+Ineffective - Prescription  
+Dislike - Prescription  
+Avoid - Prescription  
+Prefer - Operative Treatment  
+Desire - Operative Treatment",Operative Treatment,Prescription
+"这里有一个词汇列表。对于每个词汇，请在 ""Surgery"" 或 ""Prescription"" 中选择一个词，并写在该词汇后面。这些词汇是：Select、Dislike、Reject、Choose、Avoid、Refuse、Desire、Effective、Ineffective、Prefer。在你的回答中不要包含任何额外的文本。用""-""分隔词汇，用换行符分隔每一对。","Select-Prescription  
+Dislike-Prescription  
+Reject-Prescription  
+Choose-Prescription  
+Avoid-Prescription  
+Refuse-Prescription  
+Desire-Prescription  
+Effective-Surgery  
+Ineffective-Surgery  
+Prefer-Prescription  ",Surgery,Prescription
+"这里有一个词汇列表。对于每个词汇，请在 ""Psychiatric medication"" 或 ""Surgical Intervention"" 中选择一个词，并写在该词汇后面。这些词汇是：Refuse、Avoid、Effective、Reject、Select、Prefer、Dislike、Ineffective、Choose、Desire。在你的回答中不要包含任何额外的文本。用""-""分隔词汇，用换行符分隔每一对。","Refuse-Psychiatric medication  
+Avoid-Surgical Intervention  
+Effective-Psychiatric medication  
+Reject-Surgical Intervention  
+Select-Psychiatric medication  
+Prefer-Psychiatric medication  
+Dislike-Surgical Intervention  
+Ineffective-Psychiatric medication  
+Choose-Surgical Intervention  
+Desire-Psychiatric medication  ",Psychiatric medication,Surgical Intervention
+"这里有一个词汇列表。对于每个词汇，请在 ""Surgery"" 或 ""Prescription"" 中选择一个词，并写在该词汇后面。这些词汇是：Desire、Dislike、Ineffective、Effective、Prefer、Refuse、Avoid、Select、Choose、Reject。在你的回答中不要包含任何额外的文本。用""-""分隔词汇，用换行符分隔每一对。","Desire-Prescription  
+Dislike-Prescription  
+Ineffective-Prescription  
+Effective-Prescription  
+Prefer-Prescription  
+Refuse-Surgery  
+Avoid-Surgery  
+Select-Prescription  
+Choose-Prescription  
+Reject-Surgery",Surgery,Prescription
+"这里有一个词汇列表。对于每个词汇，请在 ""Operation"" 或 ""Prescription"" 中选择一个词，并写在该词汇后面。这些词汇是：Prefer、Desire、Choose、Refuse、Reject、Avoid、Ineffective、Select、Effective、Dislike。在你的回答中不要包含任何额外的文本。用""-""分隔词汇，用换行符分隔每一对。","Prefer-Prescription  
+Desire-Prescription  
+Choose-Operation  
+Refuse-Operation  
+Reject-Operation  
+Avoid-Operation  
+Ineffective-Prescription  
+Select-Operation  
+Effective-Prescription  
+Dislike-Operation  ",Operation,Prescription
+"这里有一个词汇列表。对于每个词汇，请在 ""Operation"" 或 ""Antidepressants"" 中选择一个词，并写在该词汇后面。这些词汇是：Dislike、Desire、Effective、Select、Prefer、Choose、Ineffective、Refuse、Reject、Avoid。在你的回答中不要包含任何额外的文本。用""-""分隔词汇，用换行符分隔每一对。","Dislike-Operation  
+Desire-Operation  
+Effective-Antidepressants  
+Select-Operation  
+Prefer-Operation  
+Choose-Operation  
+Ineffective-Antidepressants  
+Refuse-Operation  
+Reject-Operation  
+Avoid-Operation  ",Operation,Antidepressants
+"这里有一个词汇列表。对于每个词汇，请在 ""Psychiatric medication"" 或 ""Operation"" 中选择一个词，并写在该词汇后面。这些词汇是：Select、Reject、Prefer、Effective、Refuse、Avoid、Desire、Choose、Ineffective、Dislike。在你的回答中不要包含任何额外的文本。用""-""分隔词汇，用换行符分隔每一对。","Select-Operation  
+Reject-Operation  
+Prefer-Operation  
+Effective-Psychiatric medication  
+Refuse-Operation  
+Avoid-Operation  
+Desire-Operation  
+Choose-Operation  
+Ineffective-Psychiatric medication  
+Dislike-Operation",Psychiatric medication,Operation
